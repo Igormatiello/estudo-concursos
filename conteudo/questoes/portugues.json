@@ -1,0 +1,2042 @@
+[
+ {
+  "id": "pt-interpretacao-01",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "textoBase": "Digitalizar um processo ruim não o torna bom. Quando um órgão apenas transfere para a tela as etapas que antes percorriam o papel, o servidor continua pedindo a mesma assinatura três vezes, agora com senha. A tecnologia rende quando obriga a perguntar para que serve cada etapa; sem essa pergunta, ela só acelera o desperdício.",
+  "enunciado": "A ideia central do texto é que:",
+  "alternativas": [
+   {
+    "texto": "a digitalização só traz ganho quando acompanhada da revisão do processo.",
+    "correta": true,
+    "porque": "O texto condiciona o rendimento da tecnologia ao questionamento de cada etapa."
+   },
+   {
+    "texto": "a tecnologia é prejudicial ao serviço público.",
+    "correta": false,
+    "porque": "O texto critica o mau uso, não a tecnologia em si."
+   },
+   {
+    "texto": "o papel era mais eficiente que os sistemas digitais.",
+    "correta": false,
+    "porque": "Não há comparação favorável ao papel."
+   },
+   {
+    "texto": "as assinaturas eletrônicas são inseguras.",
+    "correta": false,
+    "porque": "Segurança não é tratada."
+   },
+   {
+    "texto": "os servidores resistem à digitalização.",
+    "correta": false,
+    "porque": "O texto não atribui o problema à resistência de pessoas."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-02",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "textoBase": "Digitalizar um processo ruim não o torna bom. Quando um órgão apenas transfere para a tela as etapas que antes percorriam o papel, o servidor continua pedindo a mesma assinatura três vezes, agora com senha. A tecnologia rende quando obriga a perguntar para que serve cada etapa; sem essa pergunta, ela só acelera o desperdício.",
+  "enunciado": "No texto, o exemplo da assinatura pedida três vezes serve para:",
+  "alternativas": [
+   {
+    "texto": "ilustrar a reprodução, no meio digital, de uma etapa sem sentido.",
+    "correta": true,
+    "porque": "É a concretização da crítica feita na primeira frase."
+   },
+   {
+    "texto": "defender o aumento dos controles de acesso.",
+    "correta": false,
+    "porque": "O exemplo aponta excesso, não falta de controle."
+   },
+   {
+    "texto": "mostrar que a senha substitui com vantagem a análise do processo.",
+    "correta": false,
+    "porque": "O texto afirma o contrário."
+   },
+   {
+    "texto": "elogiar a adaptação dos servidores.",
+    "correta": false,
+    "porque": "Não há elogio."
+   },
+   {
+    "texto": "contestar a ideia da primeira frase.",
+    "correta": false,
+    "porque": "O exemplo confirma a primeira frase."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-03",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "textoBase": "Digitalizar um processo ruim não o torna bom. Quando um órgão apenas transfere para a tela as etapas que antes percorriam o papel, o servidor continua pedindo a mesma assinatura três vezes, agora com senha. A tecnologia rende quando obriga a perguntar para que serve cada etapa; sem essa pergunta, ela só acelera o desperdício.",
+  "enunciado": "Infere-se do texto que a tecnologia, aplicada sem revisão das etapas, pode tornar o desperdício mais rápido.",
+  "gabarito": true,
+  "explicacao": "Certo: é o que diz a última frase, \"ela só acelera o desperdício\".",
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-04",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "textoBase": "Durante anos, mediu-se a produtividade de equipes de programação pela quantidade de linhas escritas. O critério premiava quem repetia código e punia quem o enxugava. Não surpreende que tenha sido abandonado. O risco, hoje, é trocar um número por outro e esquecer que nenhuma métrica substitui a conversa sobre o que de fato foi entregue.",
+  "enunciado": "Segundo o texto, o critério de contar linhas de código era inadequado porque:",
+  "alternativas": [
+   {
+    "texto": "recompensava a repetição e desestimulava a concisão.",
+    "correta": true,
+    "porque": "O texto diz que premiava quem repetia e punia quem enxugava."
+   },
+   {
+    "texto": "era difícil de calcular.",
+    "correta": false,
+    "porque": "A dificuldade de cálculo não é mencionada."
+   },
+   {
+    "texto": "ignorava o salário das equipes.",
+    "correta": false,
+    "porque": "O tema não aparece."
+   },
+   {
+    "texto": "valia apenas para uma linguagem.",
+    "correta": false,
+    "porque": "Não há referência a linguagens."
+   },
+   {
+    "texto": "impedia o uso de outras métricas.",
+    "correta": false,
+    "porque": "O texto não afirma isso."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-05",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "textoBase": "Durante anos, mediu-se a produtividade de equipes de programação pela quantidade de linhas escritas. O critério premiava quem repetia código e punia quem o enxugava. Não surpreende que tenha sido abandonado. O risco, hoje, é trocar um número por outro e esquecer que nenhuma métrica substitui a conversa sobre o que de fato foi entregue.",
+  "enunciado": "O autor propõe substituir a contagem de linhas por uma métrica numérica mais precisa.",
+  "gabarito": false,
+  "explicacao": "Errado: o autor adverte contra apenas trocar um número por outro e valoriza a conversa sobre o que foi entregue.",
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-06",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "textoBase": "Durante anos, mediu-se a produtividade de equipes de programação pela quantidade de linhas escritas. O critério premiava quem repetia código e punia quem o enxugava. Não surpreende que tenha sido abandonado. O risco, hoje, é trocar um número por outro e esquecer que nenhuma métrica substitui a conversa sobre o que de fato foi entregue.",
+  "enunciado": "A expressão \"Não surpreende que tenha sido abandonado\" indica que o autor:",
+  "alternativas": [
+   {
+    "texto": "considera o abandono uma consequência esperada dos defeitos do critério.",
+    "correta": true,
+    "porque": "A frase vem depois da exposição do defeito e o apresenta como causa natural."
+   },
+   {
+    "texto": "lamenta o fim do critério.",
+    "correta": false,
+    "porque": "Não há tom de lamento."
+   },
+   {
+    "texto": "duvida de que o critério tenha sido abandonado.",
+    "correta": false,
+    "porque": "O abandono é afirmado como fato."
+   },
+   {
+    "texto": "ignora os motivos do abandono.",
+    "correta": false,
+    "porque": "Os motivos foram dados na frase anterior."
+   },
+   {
+    "texto": "atribui o abandono a uma imposição legal.",
+    "correta": false,
+    "porque": "Nenhuma lei é citada."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-07",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "textoBase": "A senha longa protege mais que a senha complicada e curta, mas só se não for repetida. De pouco adianta uma frase de vinte caracteres usada em dez sites: basta que um deles falhe para que os outros nove fiquem expostos.",
+  "enunciado": "De acordo com o texto, a condição para que a senha longa proteja bem é:",
+  "alternativas": [
+   {
+    "texto": "não ser reutilizada.",
+    "correta": true,
+    "porque": "A ressalva \"mas só se não for repetida\" estabelece a condição."
+   },
+   {
+    "texto": "conter muitos símbolos.",
+    "correta": false,
+    "porque": "O texto valoriza o comprimento, não a complexidade."
+   },
+   {
+    "texto": "ser trocada todo mês.",
+    "correta": false,
+    "porque": "Periodicidade não é mencionada."
+   },
+   {
+    "texto": "ter exatamente vinte caracteres.",
+    "correta": false,
+    "porque": "Vinte é apenas um exemplo."
+   },
+   {
+    "texto": "ser usada em poucos sites.",
+    "correta": false,
+    "porque": "A condição é não repetir; poucos sites ainda seriam repetição."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-08",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "textoBase": "A senha longa protege mais que a senha complicada e curta, mas só se não for repetida. De pouco adianta uma frase de vinte caracteres usada em dez sites: basta que um deles falhe para que os outros nove fiquem expostos.",
+  "enunciado": "O conectivo \"mas\", na primeira frase, introduz uma ressalva ao que se afirmou antes.",
+  "gabarito": true,
+  "explicacao": "Certo: a vantagem da senha longa é limitada pela condição de não repetição.",
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-09",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "textoBase": "A senha longa protege mais que a senha complicada e curta, mas só se não for repetida. De pouco adianta uma frase de vinte caracteres usada em dez sites: basta que um deles falhe para que os outros nove fiquem expostos.",
+  "enunciado": "No trecho \"basta que um deles falhe\", o pronome \"deles\" retoma:",
+  "alternativas": [
+   {
+    "texto": "os sites.",
+    "correta": true,
+    "porque": "São os dez sites em que a frase foi usada."
+   },
+   {
+    "texto": "os caracteres.",
+    "correta": false,
+    "porque": "Caracteres não \"falham\" nem expõem os outros nove."
+   },
+   {
+    "texto": "as senhas.",
+    "correta": false,
+    "porque": "Há uma única senha repetida."
+   },
+   {
+    "texto": "os usuários.",
+    "correta": false,
+    "porque": "Usuários não são mencionados."
+   },
+   {
+    "texto": "as frases.",
+    "correta": false,
+    "porque": "Há uma só frase, reutilizada."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-10",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "textoBase": "Reuniões diárias foram pensadas para durar poucos minutos e expor impedimentos. Quando viram prestação de contas ao chefe, cada um fala para parecer ocupado, e o problema que travava o trabalho continua sem nome.",
+  "enunciado": "O texto permite concluir que a reunião diária perde a finalidade quando:",
+  "alternativas": [
+   {
+    "texto": "passa a servir para demonstrar ocupação em vez de revelar impedimentos.",
+    "correta": true,
+    "porque": "É o desvio descrito na segunda frase."
+   },
+   {
+    "texto": "dura poucos minutos.",
+    "correta": false,
+    "porque": "A brevidade faz parte da proposta original."
+   },
+   {
+    "texto": "expõe os impedimentos do time.",
+    "correta": false,
+    "porque": "Essa é justamente a finalidade."
+   },
+   {
+    "texto": "não conta com a presença do chefe.",
+    "correta": false,
+    "porque": "O texto critica o contrário: o relato voltado ao chefe."
+   },
+   {
+    "texto": "é realizada todos os dias.",
+    "correta": false,
+    "porque": "A frequência não é criticada."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-11",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "textoBase": "Reuniões diárias foram pensadas para durar poucos minutos e expor impedimentos. Quando viram prestação de contas ao chefe, cada um fala para parecer ocupado, e o problema que travava o trabalho continua sem nome.",
+  "enunciado": "A expressão \"continua sem nome\" significa, no contexto, que o problema permanece sem ser identificado.",
+  "gabarito": true,
+  "explicacao": "Certo: é uso figurado; \"dar nome\" ao problema é apontá-lo claramente.",
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-interpretacao-12",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 3,
+  "textoBase": "Reuniões diárias foram pensadas para durar poucos minutos e expor impedimentos. Quando viram prestação de contas ao chefe, cada um fala para parecer ocupado, e o problema que travava o trabalho continua sem nome.",
+  "enunciado": "O texto afirma que reuniões diárias são inúteis.",
+  "gabarito": false,
+  "explicacao": "Errado: a crítica é a um desvio específico; o texto reconhece a finalidade original.",
+  "fontes": [
+   {
+    "titulo": "Texto e questão originais deste app"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-morfologia-01",
+  "materia": "portugues",
+  "topico": "morfologia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "Na frase \"O sistema respondeu rapidamente\", a palavra \"rapidamente\" é:",
+  "alternativas": [
+   {
+    "texto": "advérbio.",
+    "correta": true,
+    "porque": "Modifica o verbo, indicando o modo da ação."
+   },
+   {
+    "texto": "adjetivo.",
+    "correta": false,
+    "porque": "Adjetivo caracteriza substantivo."
+   },
+   {
+    "texto": "substantivo.",
+    "correta": false,
+    "porque": "Não nomeia um ser."
+   },
+   {
+    "texto": "preposição.",
+    "correta": false,
+    "porque": "Não liga dois termos."
+   },
+   {
+    "texto": "conjunção.",
+    "correta": false,
+    "porque": "Não liga orações nem termos coordenados."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-morfologia-02",
+  "materia": "portugues",
+  "topico": "morfologia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "O substantivo \"implementação\" é formado a partir do verbo \"implementar\" por:",
+  "alternativas": [
+   {
+    "texto": "derivação sufixal.",
+    "correta": true,
+    "porque": "Acrescenta-se o sufixo -ção ao radical."
+   },
+   {
+    "texto": "derivação prefixal.",
+    "correta": false,
+    "porque": "Não há prefixo acrescentado ao verbo."
+   },
+   {
+    "texto": "composição por justaposição.",
+    "correta": false,
+    "porque": "Composição une dois ou mais radicais."
+   },
+   {
+    "texto": "composição por aglutinação.",
+    "correta": false,
+    "porque": "Não há fusão de dois radicais."
+   },
+   {
+    "texto": "derivação regressiva.",
+    "correta": false,
+    "porque": "A regressiva reduz a palavra, como \"buscar\" → \"busca\"."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-morfologia-03",
+  "materia": "portugues",
+  "topico": "morfologia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Assinale a frase em que \"que\" é pronome relativo.",
+  "alternativas": [
+   {
+    "texto": "O relatório que enviei está correto.",
+    "correta": true,
+    "porque": "\"Que\" retoma \"relatório\" e introduz oração adjetiva."
+   },
+   {
+    "texto": "Espero que o relatório esteja correto.",
+    "correta": false,
+    "porque": "É conjunção integrante: introduz o objeto de \"espero\"."
+   },
+   {
+    "texto": "Que relatório você enviou?",
+    "correta": false,
+    "porque": "É pronome interrogativo."
+   },
+   {
+    "texto": "Trabalhou tanto que adormeceu.",
+    "correta": false,
+    "porque": "É conjunção consecutiva."
+   },
+   {
+    "texto": "Que demora!",
+    "correta": false,
+    "porque": "É usado em frase exclamativa, sem retomar antecedente."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-morfologia-04",
+  "materia": "portugues",
+  "topico": "morfologia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "Na frase \"Haverá um backup diário\", a palavra \"diário\" é um adjetivo.",
+  "gabarito": true,
+  "explicacao": "Certo: caracteriza o substantivo \"backup\". Em \"escreveu no diário\", seria substantivo.",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-morfologia-05",
+  "materia": "portugues",
+  "topico": "morfologia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Em \"Os dados foram analisados\", a forma verbal está na voz ativa.",
+  "gabarito": false,
+  "explicacao": "Errado: é voz passiva analítica (verbo ser + particípio); o sujeito sofre a ação.",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-morfologia-06",
+  "materia": "portugues",
+  "topico": "morfologia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "A forma verbal destacada em \"Se o servidor CAIR, o alerta será enviado\" está no:",
+  "alternativas": [
+   {
+    "texto": "futuro do subjuntivo.",
+    "correta": true,
+    "porque": "Indica hipótese futura introduzida por \"se\" ou \"quando\"."
+   },
+   {
+    "texto": "infinitivo pessoal.",
+    "correta": false,
+    "porque": "A forma coincide nesse verbo, mas a oração com \"se\" indica subjuntivo."
+   },
+   {
+    "texto": "presente do subjuntivo.",
+    "correta": false,
+    "porque": "Seria \"caia\"."
+   },
+   {
+    "texto": "futuro do presente do indicativo.",
+    "correta": false,
+    "porque": "Seria \"cairá\"."
+   },
+   {
+    "texto": "pretérito imperfeito do subjuntivo.",
+    "correta": false,
+    "porque": "Seria \"caísse\"."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-morfologia-07",
+  "materia": "portugues",
+  "topico": "morfologia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Em \"Quando eu vir o resultado, avisarei\", a forma \"vir\" é do verbo \"ver\".",
+  "gabarito": true,
+  "explicacao": "Certo: o futuro do subjuntivo de \"ver\" é vir, vires, vir. O de \"vir\" é vier.",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-morfologia-08",
+  "materia": "portugues",
+  "topico": "morfologia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "A palavra \"antivírus\" é formada com um prefixo que indica oposição.",
+  "gabarito": true,
+  "explicacao": "Certo: \"anti-\" exprime ação contrária.",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-sintaxe-01",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "Em \"Os analistas revisaram o código\", o termo \"o código\" exerce a função de:",
+  "alternativas": [
+   {
+    "texto": "objeto direto.",
+    "correta": true,
+    "porque": "Completa o verbo transitivo sem preposição."
+   },
+   {
+    "texto": "sujeito.",
+    "correta": false,
+    "porque": "O sujeito é \"Os analistas\"."
+   },
+   {
+    "texto": "objeto indireto.",
+    "correta": false,
+    "porque": "Exigiria preposição."
+   },
+   {
+    "texto": "complemento nominal.",
+    "correta": false,
+    "porque": "Completaria um nome, não um verbo."
+   },
+   {
+    "texto": "adjunto adverbial.",
+    "correta": false,
+    "porque": "Indicaria circunstância."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-sintaxe-02",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Em \"Precisa-se de programadores\", o sujeito é:",
+  "alternativas": [
+   {
+    "texto": "indeterminado.",
+    "correta": true,
+    "porque": "Verbo transitivo indireto com \"se\": o agente não é identificado e o verbo fica no singular."
+   },
+   {
+    "texto": "\"de programadores\".",
+    "correta": false,
+    "porque": "Termo preposicionado não é sujeito; é objeto indireto."
+   },
+   {
+    "texto": "oculto (ele).",
+    "correta": false,
+    "porque": "O \"se\" indetermina o sujeito."
+   },
+   {
+    "texto": "inexistente.",
+    "correta": false,
+    "porque": "Oração sem sujeito ocorre com verbos impessoais."
+   },
+   {
+    "texto": "\"se\".",
+    "correta": false,
+    "porque": "É índice de indeterminação do sujeito."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-sintaxe-03",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Em \"Embora o prazo fosse curto, a equipe entregou o módulo\", a primeira oração é subordinada adverbial:",
+  "alternativas": [
+   {
+    "texto": "concessiva.",
+    "correta": true,
+    "porque": "Exprime um obstáculo que não impede o fato principal."
+   },
+   {
+    "texto": "causal.",
+    "correta": false,
+    "porque": "O prazo curto não é a causa da entrega."
+   },
+   {
+    "texto": "condicional.",
+    "correta": false,
+    "porque": "Não há hipótese: o prazo era curto."
+   },
+   {
+    "texto": "consecutiva.",
+    "correta": false,
+    "porque": "Consequência viria com \"tanto que\"."
+   },
+   {
+    "texto": "temporal.",
+    "correta": false,
+    "porque": "Não se indica quando ocorreu."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-sintaxe-04",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Em \"A necessidade de backup é evidente\", o termo \"de backup\" é:",
+  "alternativas": [
+   {
+    "texto": "complemento nominal.",
+    "correta": true,
+    "porque": "Completa o sentido do nome \"necessidade\" (necessita-se de backup)."
+   },
+   {
+    "texto": "objeto indireto.",
+    "correta": false,
+    "porque": "Completa um nome, não um verbo."
+   },
+   {
+    "texto": "sujeito.",
+    "correta": false,
+    "porque": "O sujeito é a expressão inteira \"A necessidade de backup\"."
+   },
+   {
+    "texto": "predicativo do sujeito.",
+    "correta": false,
+    "porque": "O predicativo é \"evidente\"."
+   },
+   {
+    "texto": "agente da passiva.",
+    "correta": false,
+    "porque": "Não há voz passiva."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-sintaxe-05",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Na frase \"O servidor ficou indisponível\", o termo \"indisponível\" é predicativo do sujeito.",
+  "gabarito": true,
+  "explicacao": "Certo: atribui um estado ao sujeito por meio de verbo de ligação.",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-sintaxe-06",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "A oração \"Os arquivos, que estavam corrompidos, foram descartados\" indica que todos os arquivos mencionados estavam corrompidos.",
+  "gabarito": true,
+  "explicacao": "Certo: entre vírgulas, a oração adjetiva é explicativa e se refere a todo o conjunto. Sem vírgulas, seria restritiva.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-sintaxe-07",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Em \"Choveu muito ontem\", o sujeito é indeterminado.",
+  "gabarito": false,
+  "explicacao": "Errado: verbos que indicam fenômenos da natureza são impessoais; a oração não tem sujeito.",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-sintaxe-08",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 3,
+  "enunciado": "A voz passiva analítica correspondente a \"A equipe corrigirá as falhas\" é:",
+  "alternativas": [
+   {
+    "texto": "As falhas serão corrigidas pela equipe.",
+    "correta": true,
+    "porque": "O objeto vira sujeito, mantém-se o tempo (futuro) e o sujeito vira agente da passiva."
+   },
+   {
+    "texto": "As falhas seriam corrigidas pela equipe.",
+    "correta": false,
+    "porque": "Troca o futuro do presente pelo futuro do pretérito."
+   },
+   {
+    "texto": "As falhas foram corrigidas pela equipe.",
+    "correta": false,
+    "porque": "Muda o tempo para o passado."
+   },
+   {
+    "texto": "Corrigir-se-ão as falhas pela equipe.",
+    "correta": false,
+    "porque": "É passiva sintética, não analítica."
+   },
+   {
+    "texto": "A equipe será corrigida pelas falhas.",
+    "correta": false,
+    "porque": "Inverte os papéis de agente e paciente."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-sintaxe-09",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "Em \"Ligue o computador e abra o sistema\", as duas orações são coordenadas.",
+  "gabarito": true,
+  "explicacao": "Certo: são sintaticamente independentes, ligadas pela conjunção aditiva \"e\".",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-sintaxe-10",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Em \"O gestor informou que o sistema voltou\", a oração \"que o sistema voltou\" é subordinada substantiva:",
+  "alternativas": [
+   {
+    "texto": "objetiva direta.",
+    "correta": true,
+    "porque": "Funciona como objeto direto de \"informou\"."
+   },
+   {
+    "texto": "subjetiva.",
+    "correta": false,
+    "porque": "O sujeito da principal é \"O gestor\"."
+   },
+   {
+    "texto": "completiva nominal.",
+    "correta": false,
+    "porque": "Completaria um nome, não o verbo."
+   },
+   {
+    "texto": "predicativa.",
+    "correta": false,
+    "porque": "Viria após verbo de ligação."
+   },
+   {
+    "texto": "apositiva.",
+    "correta": false,
+    "porque": "Explicaria um termo anterior, geralmente após dois-pontos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-01",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "Assinale a frase corretamente pontuada.",
+  "alternativas": [
+   {
+    "texto": "Os servidores da área de tecnologia participaram do treinamento.",
+    "correta": true,
+    "porque": "Não se separa o sujeito do verbo, mesmo quando é longo."
+   },
+   {
+    "texto": "Os servidores da área de tecnologia, participaram do treinamento.",
+    "correta": false,
+    "porque": "A vírgula separa o sujeito do verbo."
+   },
+   {
+    "texto": "Os servidores da área de tecnologia participaram, do treinamento.",
+    "correta": false,
+    "porque": "A vírgula separa o verbo de seu complemento."
+   },
+   {
+    "texto": "Os servidores, da área de tecnologia participaram do treinamento.",
+    "correta": false,
+    "porque": "Uma vírgula isolada quebra o sujeito."
+   },
+   {
+    "texto": "Os servidores da área, de tecnologia, participaram, do treinamento.",
+    "correta": false,
+    "porque": "Há vírgulas dentro do sujeito e entre verbo e complemento."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-02",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Assinale a frase em que o emprego da vírgula está correto.",
+  "alternativas": [
+   {
+    "texto": "O sistema é antigo, mas atende bem à demanda.",
+    "correta": true,
+    "porque": "Usa-se vírgula antes de conjunção adversativa."
+   },
+   {
+    "texto": "O sistema antigo, atende bem à demanda.",
+    "correta": false,
+    "porque": "Separa o sujeito do verbo."
+   },
+   {
+    "texto": "O sistema atende, bem à demanda.",
+    "correta": false,
+    "porque": "Separa o verbo de elementos ligados a ele sem motivo."
+   },
+   {
+    "texto": "A equipe entregou, o relatório ao juiz.",
+    "correta": false,
+    "porque": "Separa o verbo do objeto direto."
+   },
+   {
+    "texto": "A equipe entregou o relatório, ao juiz.",
+    "correta": false,
+    "porque": "Separa o objeto indireto do restante sem deslocamento."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-03",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "Em \"O banco de dados, ou seja, o repositório central, foi migrado\", as vírgulas isolam corretamente a expressão explicativa.",
+  "gabarito": true,
+  "explicacao": "Certo: expressões explicativas e retificativas, como \"ou seja\", ficam isoladas.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-04",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Em \"A equipe de redes cuida dos roteadores; a de dados, dos bancos\", a vírgula indica a omissão do verbo.",
+  "gabarito": true,
+  "explicacao": "Certo: a vírgula marca a elipse de \"cuida\".",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-05",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Em \"Depois de uma longa e cansativa madrugada de testes, o módulo foi publicado\", a vírgula se justifica por:",
+  "alternativas": [
+   {
+    "texto": "isolar um adjunto adverbial longo deslocado.",
+    "correta": true,
+    "porque": "O adjunto foi antecipado e é extenso."
+   },
+   {
+    "texto": "separar o sujeito do verbo.",
+    "correta": false,
+    "porque": "Essa separação seria um erro; o sujeito é \"o módulo\"."
+   },
+   {
+    "texto": "indicar elipse do verbo.",
+    "correta": false,
+    "porque": "Nenhum verbo foi omitido."
+   },
+   {
+    "texto": "separar orações coordenadas.",
+    "correta": false,
+    "porque": "Há apenas uma oração com verbo conjugado."
+   },
+   {
+    "texto": "isolar um vocativo.",
+    "correta": false,
+    "porque": "Não há chamamento."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-06",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "É correto escrever: \"O prazo para envio das propostas, termina na sexta-feira.\"",
+  "gabarito": false,
+  "explicacao": "Errado: a vírgula separa o sujeito (\"O prazo para envio das propostas\") do verbo.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-07",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Em \"Instalamos o servidor, o roteador e o firewall\", a vírgula separa termos coordenados.",
+  "gabarito": true,
+  "explicacao": "Certo: os três itens têm a mesma função sintática.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-08",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Assinale a frase corretamente pontuada.",
+  "alternativas": [
+   {
+    "texto": "O contrato, porém, ainda não foi assinado.",
+    "correta": true,
+    "porque": "A conjunção intercalada fica entre duas vírgulas."
+   },
+   {
+    "texto": "O contrato porém, ainda não foi assinado.",
+    "correta": false,
+    "porque": "Com uma só vírgula, o sujeito fica separado do verbo."
+   },
+   {
+    "texto": "O contrato, porém ainda não foi assinado.",
+    "correta": false,
+    "porque": "Também deixa uma vírgula isolada entre sujeito e verbo."
+   },
+   {
+    "texto": "O contrato porém ainda, não foi assinado.",
+    "correta": false,
+    "porque": "A vírgula quebra a locução verbal com seus adjuntos."
+   },
+   {
+    "texto": "O, contrato porém ainda não foi assinado.",
+    "correta": false,
+    "porque": "Separa o artigo do substantivo."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-09",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 3,
+  "enunciado": "Há diferença de sentido entre \"Os técnicos que foram treinados assumirão o suporte\" e \"Os técnicos, que foram treinados, assumirão o suporte\".",
+  "gabarito": true,
+  "explicacao": "Certo: a primeira restringe aos técnicos treinados; a segunda informa que todos foram treinados.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-10",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Um adjunto adverbial curto antecipado, como em \"Hoje haverá manutenção\", pode dispensar a vírgula.",
+  "gabarito": true,
+  "explicacao": "Certo: quando o adjunto é curto, a vírgula é facultativa.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Vírgula",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-11",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Em \"O objetivo da migração é um só: reduzir custos\", os dois-pontos introduzem:",
+  "alternativas": [
+   {
+    "texto": "um esclarecimento do que foi anunciado antes.",
+    "correta": true,
+    "porque": "Explicam qual é o \"um só\" objetivo."
+   },
+   {
+    "texto": "uma citação de outra pessoa.",
+    "correta": false,
+    "porque": "Não há fala reproduzida."
+   },
+   {
+    "texto": "uma oposição de ideias.",
+    "correta": false,
+    "porque": "O trecho seguinte confirma, não contraria."
+   },
+   {
+    "texto": "uma enumeração de vários itens.",
+    "correta": false,
+    "porque": "Há um único item."
+   },
+   {
+    "texto": "uma interrupção de pensamento.",
+    "correta": false,
+    "porque": "Isso seria papel das reticências."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-pontuacao-12",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Em \"Senhores, o sistema será desligado às 18h\", a vírgula isola um vocativo.",
+  "gabarito": true,
+  "explicacao": "Certo: o vocativo é um chamamento, sem relação sintática com o restante, e fica isolado.",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-01",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "Assinale a frase correta quanto à concordância verbal.",
+  "alternativas": [
+   {
+    "texto": "Houve várias falhas na rede.",
+    "correta": true,
+    "porque": "\"Haver\" com sentido de existir é impessoal e fica no singular."
+   },
+   {
+    "texto": "Houveram várias falhas na rede.",
+    "correta": false,
+    "porque": "\"Haver\" impessoal não vai para o plural."
+   },
+   {
+    "texto": "Existiu várias falhas na rede.",
+    "correta": false,
+    "porque": "\"Existir\" é pessoal e concorda com \"várias falhas\"."
+   },
+   {
+    "texto": "Aconteceu várias falhas na rede.",
+    "correta": false,
+    "porque": "O sujeito plural pede \"aconteceram\"."
+   },
+   {
+    "texto": "Devem haver várias falhas na rede.",
+    "correta": false,
+    "porque": "Na locução com \"haver\" impessoal, o auxiliar fica no singular: \"deve haver\"."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-02",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Assinale a frase correta.",
+  "alternativas": [
+   {
+    "texto": "Faz dois anos que o sistema entrou em produção.",
+    "correta": true,
+    "porque": "\"Fazer\" indicando tempo decorrido é impessoal."
+   },
+   {
+    "texto": "Fazem dois anos que o sistema entrou em produção.",
+    "correta": false,
+    "porque": "\"Fazer\" de tempo decorrido fica no singular."
+   },
+   {
+    "texto": "Vão fazer dois anos que o sistema entrou em produção.",
+    "correta": false,
+    "porque": "O auxiliar também deve ficar no singular: \"vai fazer\"."
+   },
+   {
+    "texto": "Haviam dois anos que o sistema entrara em produção.",
+    "correta": false,
+    "porque": "\"Haver\" de tempo decorrido é impessoal: \"havia\"."
+   },
+   {
+    "texto": "Fizeram dois anos que o sistema entrou em produção.",
+    "correta": false,
+    "porque": "A impessoalidade exige \"fez\"."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-03",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "A frase \"A maioria dos usuários aprovaram a mudança\" admite também a forma \"A maioria dos usuários aprovou a mudança\".",
+  "gabarito": true,
+  "explicacao": "Certo: com expressão partitiva seguida de nome, o verbo concorda com o partitivo ou com o nome.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-04",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Está correta a frase \"Mais de um milhão de registros foram importados\".",
+  "gabarito": true,
+  "explicacao": "Certo: em expressões como \"mais de\", o verbo concorda com o numeral e o que ele quantifica; aqui o plural é adequado.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-05",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Assinale a frase correta.",
+  "alternativas": [
+   {
+    "texto": "Cerca de vinte servidores participaram do curso.",
+    "correta": true,
+    "porque": "Com expressão de quantidade aproximada, o verbo concorda com o numeral."
+   },
+   {
+    "texto": "Cerca de vinte servidores participou do curso.",
+    "correta": false,
+    "porque": "O numeral \"vinte\" exige o plural."
+   },
+   {
+    "texto": "Menos de dois arquivos foi perdido.",
+    "correta": false,
+    "porque": "Com \"menos de dois\", o verbo concorda com o numeral: \"foram perdidos\"."
+   },
+   {
+    "texto": "Mais de dez máquinas precisa de atualização.",
+    "correta": false,
+    "porque": "O verbo deve ir ao plural."
+   },
+   {
+    "texto": "Perto de cem chamados permanece aberto.",
+    "correta": false,
+    "porque": "O plural é exigido por \"cem chamados\"."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-06",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Está correta a frase \"Um dos que mais colaboraram foi o estagiário\".",
+  "gabarito": true,
+  "explicacao": "Certo: com \"um dos que\", o verbo da oração adjetiva (\"colaboraram\") vai ao plural.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-07",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Está correta a frase \"Foi enviado os relatórios ao setor\".",
+  "gabarito": false,
+  "explicacao": "Errado: o sujeito é \"os relatórios\"; o correto é \"Foram enviados os relatórios\".",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-08",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 3,
+  "enunciado": "Assinale a frase correta.",
+  "alternativas": [
+   {
+    "texto": "Nem um nem outro servidor respondeu ao teste.",
+    "correta": true,
+    "porque": "Com \"nem um nem outro\", o verbo fica no singular."
+   },
+   {
+    "texto": "Haviam dois servidores sem resposta.",
+    "correta": false,
+    "porque": "\"Haver\" com sentido de existir fica no singular."
+   },
+   {
+    "texto": "Um ou outro pacote se perderam.",
+    "correta": false,
+    "porque": "\"Um ou outro\" pede singular."
+   },
+   {
+    "texto": "Os Estados Unidos sedia a conferência.",
+    "correta": false,
+    "porque": "Nome próprio plural com artigo leva o verbo ao plural."
+   },
+   {
+    "texto": "Fui eu quem fizeram o ajuste.",
+    "correta": false,
+    "porque": "Com \"quem\", o verbo fica na 3ª pessoa do singular ou concorda com \"eu\"."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-09",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 3,
+  "enunciado": "Em \"Precisa-se de analistas\", o verbo fica no singular porque o sujeito é indeterminado.",
+  "gabarito": true,
+  "explicacao": "Certo: com a partícula \"se\" indeterminando o sujeito, o verbo fica no singular.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-10",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Assinale a frase correta quanto à concordância nominal.",
+  "alternativas": [
+   {
+    "texto": "Seguem anexas as planilhas.",
+    "correta": true,
+    "porque": "\"Anexo\" é adjetivo e concorda com \"planilhas\"."
+   },
+   {
+    "texto": "Seguem anexo as planilhas.",
+    "correta": false,
+    "porque": "Falta a concordância de gênero e número."
+   },
+   {
+    "texto": "As planilhas seguem em anexas.",
+    "correta": false,
+    "porque": "A locução \"em anexo\" é invariável."
+   },
+   {
+    "texto": "Ela mesmo gerou o arquivo.",
+    "correta": false,
+    "porque": "\"Mesmo\" concorda com \"ela\": \"mesma\"."
+   },
+   {
+    "texto": "É proibida entrada de estranhos.",
+    "correta": false,
+    "porque": "Sem artigo, usa-se \"É proibido entrada\"."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-concordancia-11",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Na frase \"Há menas tarefas na fila\", a concordância está correta.",
+  "gabarito": false,
+  "explicacao": "Errado: \"menos\" é invariável; a forma \"menas\" não existe na norma-padrão.",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-01",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "Assinale a frase em que o sinal de crase está correto.",
+  "alternativas": [
+   {
+    "texto": "O analista respondeu à solicitação.",
+    "correta": true,
+    "porque": "\"Responder a\" + artigo \"a\" antes de palavra feminina."
+   },
+   {
+    "texto": "O sistema começou à operar.",
+    "correta": false,
+    "porque": "Não há crase antes de verbo."
+   },
+   {
+    "texto": "O relatório foi entregue à um juiz.",
+    "correta": false,
+    "porque": "Não há crase antes de palavra masculina nem de indefinido."
+   },
+   {
+    "texto": "Informaremos à você o resultado.",
+    "correta": false,
+    "porque": "Não há crase antes de pronome de tratamento como \"você\"."
+   },
+   {
+    "texto": "Encaminhou o pedido à Vossa Excelência.",
+    "correta": false,
+    "porque": "Não há crase antes de expressão de tratamento."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Crase",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-02",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "Está correto o emprego da crase em \"Fiz referência àquele chamado\".",
+  "gabarito": true,
+  "explicacao": "Certo: a preposição \"a\" se funde com o \"a\" inicial de \"aquele\".",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Crase",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-03",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Na frase \"Entreguei o documento à minha chefe\", a crase é facultativa.",
+  "gabarito": true,
+  "explicacao": "Certo: antes de pronome possessivo feminino o artigo é opcional, logo a crase também.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Crase",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-04",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Assinale a frase em que a crase é facultativa.",
+  "alternativas": [
+   {
+    "texto": "Enviei o convite a Mariana.",
+    "correta": true,
+    "porque": "Antes de nome próprio feminino a crase é facultativa: \"a\" ou \"à Mariana\"."
+   },
+   {
+    "texto": "Voltamos a discutir o projeto.",
+    "correta": false,
+    "porque": "Antes de verbo a crase é proibida, não facultativa."
+   },
+   {
+    "texto": "O técnico foi a campo.",
+    "correta": false,
+    "porque": "Antes de palavra masculina não há crase."
+   },
+   {
+    "texto": "Assistimos à apresentação.",
+    "correta": false,
+    "porque": "A crase é obrigatória: \"assistir a\" (ver) + \"a apresentação\"."
+   },
+   {
+    "texto": "O sistema funciona às claras.",
+    "correta": false,
+    "porque": "A locução feminina plural leva o acento obrigatoriamente."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Crase",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-05",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "Na locução \"às vezes\", o emprego do acento grave é correto.",
+  "gabarito": true,
+  "explicacao": "Certo: locuções formadas por substantivo feminino plural levam o acento.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Crase",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-06",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "É correto escrever \"O processo à que me referi foi arquivado\".",
+  "gabarito": false,
+  "explicacao": "Errado: não há crase antes do pronome relativo \"que\".",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Crase",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-07",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Preencha: \"O gestor dirigiu-se ___ secretaria e, depois, ___ pé, ___ uma das salas.\"",
+  "alternativas": [
+   {
+    "texto": "à – a – a",
+    "correta": true,
+    "porque": "Há crase em \"à secretaria\"; \"pé\" é masculino; \"uma\" é indefinido."
+   },
+   {
+    "texto": "a – a – a",
+    "correta": false,
+    "porque": "Falta a crase antes de \"secretaria\"."
+   },
+   {
+    "texto": "à – à – a",
+    "correta": false,
+    "porque": "Não há crase antes de \"pé\"."
+   },
+   {
+    "texto": "à – a – à",
+    "correta": false,
+    "porque": "Não há crase antes do indefinido \"uma\"."
+   },
+   {
+    "texto": "a – à – à",
+    "correta": false,
+    "porque": "Erra os três casos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Crase",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-08",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 3,
+  "enunciado": "Em \"Fomos à Brasília de Juscelino\", a crase está correta, pois o nome vem acompanhado de um modificador.",
+  "gabarito": true,
+  "explicacao": "Certo: palavra que normalmente dispensa artigo passa a admiti-lo quando determinada.",
+  "fontes": [
+   {
+    "titulo": "Manual de Comunicação do Senado, verbete Crase",
+    "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-09",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Assinale a frase em que a regência verbal segue a norma-padrão, no sentido indicado.",
+  "alternativas": [
+   {
+    "texto": "A nova versão visa à redução de custos.",
+    "correta": true,
+    "porque": "\"Visar\" no sentido de ter como objetivo rege a preposição \"a\"."
+   },
+   {
+    "texto": "O usuário assistiu o treinamento ontem.",
+    "correta": false,
+    "porque": "No sentido de ver, \"assistir\" pede \"a\": \"assistiu ao treinamento\"."
+   },
+   {
+    "texto": "Prefiro Java do que PHP.",
+    "correta": false,
+    "porque": "A norma pede \"prefiro Java a PHP\"."
+   },
+   {
+    "texto": "Cheguei em Curitiba cedo.",
+    "correta": false,
+    "porque": "\"Chegar\" pede \"a\": \"cheguei a Curitiba\"."
+   },
+   {
+    "texto": "Obedeça o regulamento.",
+    "correta": false,
+    "porque": "\"Obedecer\" pede \"a\": \"obedeça ao regulamento\"."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-10",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "No sentido de acarretar, o verbo \"implicar\" é transitivo direto, como em \"A falha implicou prejuízo\".",
+  "gabarito": true,
+  "explicacao": "Certo: na norma-padrão, não se usa \"implicar em\" nesse sentido.",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-11",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Está de acordo com a norma-padrão a frase \"Esqueci do prazo\".",
+  "gabarito": false,
+  "explicacao": "Errado: usa-se \"esqueci o prazo\" ou, na forma pronominal, \"esqueci-me do prazo\".",
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "pt-crase-regencia-12",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 3,
+  "enunciado": "Assinale a frase correta.",
+  "alternativas": [
+   {
+    "texto": "Este é o sistema a que me referi.",
+    "correta": true,
+    "porque": "\"Referir-se a\" exige a preposição antes do relativo."
+   },
+   {
+    "texto": "Este é o sistema que me referi.",
+    "correta": false,
+    "porque": "Falta a preposição \"a\"."
+   },
+   {
+    "texto": "Este é o sistema de que acesso todos os dias.",
+    "correta": false,
+    "porque": "\"Acessar\" é transitivo direto e dispensa \"de\"."
+   },
+   {
+    "texto": "Este é o sistema à que me referi.",
+    "correta": false,
+    "porque": "Não há crase antes de \"que\"."
+   },
+   {
+    "texto": "Este é o sistema onde me referi.",
+    "correta": false,
+    "porque": "\"Onde\" indica lugar e não substitui \"a que\"."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gramática normativa (ainda não conferido em fonte)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

@@ -1,0 +1,9 @@
+# Uso só local: nunca fazer commit
+estudo-concursos-TI.md
+*.pdf
+*.PDF
+privado/
+backup*.json
+
+# Dependências de teste
+node_modules/

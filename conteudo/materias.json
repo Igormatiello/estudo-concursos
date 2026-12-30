@@ -1,0 +1,34 @@
+{
+  "observacao": "origem: 'TRF4-2025' = consta no Edital 01/2025 do TRF4 para Análise de Sistemas; 'minha-lista' = pedido pelo usuário. Edital do TRT-12: pendente de conferência.",
+  "materias": [
+    {
+      "id": "banco-de-dados",
+      "nome": "Banco de dados",
+      "arquivo": "questoes/banco-de-dados.json",
+      "origem": ["minha-lista"],
+      "topicos": [
+        { "id": "modelo-er", "nome": "Modelo ER" },
+        { "id": "normalizacao", "nome": "Normalização" },
+        { "id": "sql-consultas", "nome": "SQL: consultas" },
+        { "id": "sql-juncoes", "nome": "SQL: junções" },
+        { "id": "sql-agregacao", "nome": "SQL: agregação" },
+        { "id": "ddl-restricoes", "nome": "DDL e restrições" },
+        { "id": "transacoes", "nome": "Transações" }
+      ]
+    },
+    {
+      "id": "portugues",
+      "nome": "Português",
+      "arquivo": "questoes/portugues.json",
+      "origem": ["minha-lista", "TRF4-2025"],
+      "topicos": [
+        { "id": "interpretacao", "nome": "Interpretação de texto" },
+        { "id": "morfologia", "nome": "Morfologia" },
+        { "id": "sintaxe", "nome": "Sintaxe" },
+        { "id": "pontuacao", "nome": "Pontuação" },
+        { "id": "concordancia", "nome": "Concordância" },
+        { "id": "crase-regencia", "nome": "Crase e regência" }
+      ]
+    }
+  ]
+}

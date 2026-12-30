@@ -1,0 +1,2090 @@
+[
+ {
+  "id": "bd-modelo-er-01",
+  "materia": "banco-de-dados",
+  "topico": "modelo-er",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "Em um modelo entidade-relacionamento, um servidor pode participar de várias comissões, e cada comissão tem vários servidores. A cardinalidade desse relacionamento é:",
+  "alternativas": [
+   {
+    "texto": "muitos para muitos (N:M).",
+    "correta": true,
+    "porque": "Cada lado admite várias ocorrências do outro, o que caracteriza N:M."
+   },
+   {
+    "texto": "um para um (1:1).",
+    "correta": false,
+    "porque": "Em 1:1, cada servidor estaria em no máximo uma comissão e cada comissão teria no máximo um servidor."
+   },
+   {
+    "texto": "um para muitos (1:N).",
+    "correta": false,
+    "porque": "Em 1:N, apenas um dos lados teria várias ocorrências; aqui os dois lados têm."
+   },
+   {
+    "texto": "muitos para um (N:1).",
+    "correta": false,
+    "porque": "É o 1:N lido no outro sentido; continuaria limitando um dos lados a uma ocorrência."
+   },
+   {
+    "texto": "ternário.",
+    "correta": false,
+    "porque": "Ternário é o grau (três entidades envolvidas), não a cardinalidade, e aqui há só duas entidades."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "P. Chen, \"The Entity-Relationship Model\", ACM TODS, 1976"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-modelo-er-02",
+  "materia": "banco-de-dados",
+  "topico": "modelo-er",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Ao mapear para o modelo relacional um relacionamento N:M entre ALUNO e DISCIPLINA, que tem o atributo \"nota\", a solução usual é:",
+  "alternativas": [
+   {
+    "texto": "criar uma tabela associativa com as chaves estrangeiras de ALUNO e DISCIPLINA e o atributo nota.",
+    "correta": true,
+    "porque": "A tabela associativa representa cada par aluno–disciplina e é o lugar do atributo que depende do par."
+   },
+   {
+    "texto": "colocar a chave de DISCIPLINA como chave estrangeira em ALUNO.",
+    "correta": false,
+    "porque": "Isso permitiria só uma disciplina por aluno, ou obrigaria a repetir linhas de aluno."
+   },
+   {
+    "texto": "colocar a chave de ALUNO como chave estrangeira em DISCIPLINA.",
+    "correta": false,
+    "porque": "Isso permitiria só um aluno por disciplina."
+   },
+   {
+    "texto": "incluir em ALUNO uma coluna com a lista de disciplinas e notas.",
+    "correta": false,
+    "porque": "Uma lista em uma coluna viola a primeira forma normal."
+   },
+   {
+    "texto": "colocar o atributo nota em DISCIPLINA.",
+    "correta": false,
+    "porque": "A nota depende do aluno e da disciplina juntos, não só da disciplina."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "P. Chen, \"The Entity-Relationship Model\", ACM TODS, 1976"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-modelo-er-03",
+  "materia": "banco-de-dados",
+  "topico": "modelo-er",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Uma entidade fraca caracteriza-se por:",
+  "alternativas": [
+   {
+    "texto": "depender de outra entidade (proprietária) para ser identificada.",
+    "correta": true,
+    "porque": "Sua chave parcial só identifica a ocorrência quando combinada com a chave da entidade proprietária."
+   },
+   {
+    "texto": "não possuir nenhum atributo.",
+    "correta": false,
+    "porque": "Entidades fracas têm atributos, inclusive a chave parcial."
+   },
+   {
+    "texto": "participar apenas de relacionamentos N:M.",
+    "correta": false,
+    "porque": "O relacionamento identificador costuma ser 1:N."
+   },
+   {
+    "texto": "ter poucos registros na tabela.",
+    "correta": false,
+    "porque": "A força da entidade não tem relação com volume de dados."
+   },
+   {
+    "texto": "ter chave primária gerada por sequência.",
+    "correta": false,
+    "porque": "Uma chave artificial própria é justamente o que a entidade fraca não tem no modelo conceitual."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "P. Chen, \"The Entity-Relationship Model\", ACM TODS, 1976"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-modelo-er-04",
+  "materia": "banco-de-dados",
+  "topico": "modelo-er",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "Um atributo derivado é aquele cujo valor pode ser calculado a partir de outros dados, como a idade calculada pela data de nascimento.",
+  "gabarito": true,
+  "explicacao": "Certo: o atributo derivado não precisa ser armazenado porque é obtido por cálculo.",
+  "fontes": [
+   {
+    "titulo": "P. Chen, \"The Entity-Relationship Model\", ACM TODS, 1976"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-modelo-er-05",
+  "materia": "banco-de-dados",
+  "topico": "modelo-er",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "No mapeamento de um relacionamento 1:N para o modelo relacional, a chave estrangeira é colocada na tabela do lado \"um\".",
+  "gabarito": false,
+  "explicacao": "Errado: a chave estrangeira fica no lado \"muitos\". No lado \"um\" seria preciso guardar vários valores na mesma coluna.",
+  "fontes": [
+   {
+    "titulo": "P. Chen, \"The Entity-Relationship Model\", ACM TODS, 1976"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-modelo-er-06",
+  "materia": "banco-de-dados",
+  "topico": "modelo-er",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Um atributo multivalorado, como os telefones de uma pessoa, é normalmente mapeado para uma tabela própria no modelo relacional.",
+  "gabarito": true,
+  "explicacao": "Certo: cria-se uma tabela com a chave da entidade e um valor por linha, preservando a atomicidade.",
+  "fontes": [
+   {
+    "titulo": "P. Chen, \"The Entity-Relationship Model\", ACM TODS, 1976"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-modelo-er-07",
+  "materia": "banco-de-dados",
+  "topico": "modelo-er",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Em um autorrelacionamento \"SERVIDOR chefia SERVIDOR\", com um chefe para vários subordinados, o mapeamento relacional usual é:",
+  "alternativas": [
+   {
+    "texto": "uma chave estrangeira na tabela SERVIDOR que referencia a própria tabela.",
+    "correta": true,
+    "porque": "Cada subordinado guarda o identificador do chefe, que é outra linha da mesma tabela."
+   },
+   {
+    "texto": "duas tabelas idênticas, CHEFE e SUBORDINADO.",
+    "correta": false,
+    "porque": "Duplicaria os dados da mesma entidade."
+   },
+   {
+    "texto": "uma coluna com a lista de subordinados na linha do chefe.",
+    "correta": false,
+    "porque": "Lista em coluna viola a primeira forma normal."
+   },
+   {
+    "texto": "uma chave estrangeira que referencia obrigatoriamente outra tabela.",
+    "correta": false,
+    "porque": "Chave estrangeira pode referenciar a própria tabela."
+   },
+   {
+    "texto": "tornar o identificador do chefe a chave primária de SERVIDOR.",
+    "correta": false,
+    "porque": "Vários servidores têm o mesmo chefe, então o valor não identifica a linha."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "P. Chen, \"The Entity-Relationship Model\", ACM TODS, 1976"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-modelo-er-08",
+  "materia": "banco-de-dados",
+  "topico": "modelo-er",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Na especialização total, toda ocorrência da entidade genérica deve pertencer a pelo menos uma das especializações.",
+  "gabarito": true,
+  "explicacao": "Certo: \"total\" trata da obrigatoriedade de participação; já \"disjunta\" ou \"sobreposta\" trata de poder pertencer a mais de uma.",
+  "fontes": [
+   {
+    "titulo": "R. Elmasri e S. Navathe, Sistemas de Banco de Dados (modelo ER estendido)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-normalizacao-01",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "Uma tabela está na primeira forma normal (1FN) quando:",
+  "alternativas": [
+   {
+    "texto": "todos os seus atributos contêm apenas valores atômicos, sem grupos repetitivos.",
+    "correta": true,
+    "porque": "É a exigência da 1FN."
+   },
+   {
+    "texto": "não há dependência parcial da chave primária.",
+    "correta": false,
+    "porque": "Essa é a exigência adicional da 2FN."
+   },
+   {
+    "texto": "não há dependência transitiva entre atributos não chave.",
+    "correta": false,
+    "porque": "Essa é a exigência adicional da 3FN."
+   },
+   {
+    "texto": "todo determinante é chave candidata.",
+    "correta": false,
+    "porque": "Essa é a definição da forma normal de Boyce-Codd."
+   },
+   {
+    "texto": "não existem dependências multivaloradas.",
+    "correta": false,
+    "porque": "Isso se relaciona à 4FN."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "E. F. Codd, \"Further Normalization of the Data Base Relational Model\", 1971"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-normalizacao-02",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere ITEM_PEDIDO(pedido_id, produto_id, quantidade, nome_produto), com chave primária (pedido_id, produto_id), em que nome_produto depende apenas de produto_id. Essa tabela viola:",
+  "alternativas": [
+   {
+    "texto": "a segunda forma normal.",
+    "correta": true,
+    "porque": "Há dependência parcial: um atributo não chave depende de só parte da chave composta."
+   },
+   {
+    "texto": "a primeira forma normal.",
+    "correta": false,
+    "porque": "Os valores são atômicos, então a 1FN é atendida."
+   },
+   {
+    "texto": "apenas a terceira forma normal, atendendo à segunda.",
+    "correta": false,
+    "porque": "A 2FN já é violada pela dependência parcial."
+   },
+   {
+    "texto": "apenas a quarta forma normal.",
+    "correta": false,
+    "porque": "Não há dependência multivalorada no enunciado."
+   },
+   {
+    "texto": "nenhuma forma normal.",
+    "correta": false,
+    "porque": "A dependência de parte da chave gera redundância do nome do produto."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "E. F. Codd, \"Further Normalization of the Data Base Relational Model\", 1971"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-normalizacao-03",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Em SERVIDOR(matricula, nome, lotacao_id, lotacao_nome), com chave matricula e lotacao_id → lotacao_nome, a decomposição que leva à 3FN é:",
+  "alternativas": [
+   {
+    "texto": "SERVIDOR(matricula, nome, lotacao_id) e LOTACAO(lotacao_id, lotacao_nome).",
+    "correta": true,
+    "porque": "Remove a dependência transitiva e mantém a ligação pela chave estrangeira lotacao_id."
+   },
+   {
+    "texto": "SERVIDOR(matricula, nome) e LOTACAO(lotacao_id, lotacao_nome).",
+    "correta": false,
+    "porque": "Perde a informação de qual é a lotação de cada servidor."
+   },
+   {
+    "texto": "SERVIDOR(matricula, lotacao_nome) e LOTACAO(lotacao_id, nome).",
+    "correta": false,
+    "porque": "Mistura o nome do servidor com a lotação e não preserva as dependências."
+   },
+   {
+    "texto": "SERVIDOR(matricula, nome, lotacao_nome) e LOTACAO(lotacao_id).",
+    "correta": false,
+    "porque": "O nome da lotação continuaria repetido e sem ligação com o identificador."
+   },
+   {
+    "texto": "manter a tabela e criar um índice em lotacao_nome.",
+    "correta": false,
+    "porque": "Índice não elimina redundância nem anomalias de atualização."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "E. F. Codd, \"Further Normalization of the Data Base Relational Model\", 1971"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-normalizacao-04",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Uma relação em 1FN cuja chave primária é formada por um único atributo não apresenta dependência parcial dessa chave e, portanto, considerando apenas essa chave, atende à 2FN.",
+  "gabarito": true,
+  "explicacao": "Certo: não existe \"parte\" de uma chave de um só atributo. A dependência transitiva (3FN) ainda pode ocorrer.",
+  "fontes": [
+   {
+    "titulo": "E. F. Codd, \"Further Normalization of the Data Base Relational Model\", 1971"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-normalizacao-05",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 3,
+  "enunciado": "Toda relação que está na terceira forma normal está necessariamente na forma normal de Boyce-Codd.",
+  "gabarito": false,
+  "explicacao": "Errado: é o contrário. Toda relação em BCNF está em 3FN, mas há relações em 3FN com determinante que não é chave candidata.",
+  "fontes": [
+   {
+    "titulo": "E. F. Codd, \"Further Normalization of the Data Base Relational Model\", 1971"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-normalizacao-06",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "A repetição do nome do departamento em todas as linhas de funcionários, obrigando a alterar várias linhas quando o departamento muda de nome, é um exemplo de:",
+  "alternativas": [
+   {
+    "texto": "anomalia de atualização.",
+    "correta": true,
+    "porque": "A mesma informação em vários lugares pode ficar inconsistente se só parte for alterada."
+   },
+   {
+    "texto": "anomalia de inserção.",
+    "correta": false,
+    "porque": "Seria não conseguir cadastrar um departamento sem funcionário."
+   },
+   {
+    "texto": "anomalia de exclusão.",
+    "correta": false,
+    "porque": "Seria perder o departamento ao apagar o último funcionário."
+   },
+   {
+    "texto": "violação de integridade referencial.",
+    "correta": false,
+    "porque": "Não há referência a chave inexistente no cenário."
+   },
+   {
+    "texto": "leitura suja.",
+    "correta": false,
+    "porque": "Leitura suja é um fenômeno de concorrência entre transações."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "E. F. Codd, \"Further Normalization of the Data Base Relational Model\", 1971"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-normalizacao-07",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "A desnormalização é a introdução deliberada de redundância, geralmente para reduzir junções e melhorar o desempenho de consultas.",
+  "gabarito": true,
+  "explicacao": "Certo: é uma troca consciente, que exige cuidado para manter a consistência dos dados repetidos.",
+  "fontes": [
+   {
+    "titulo": "E. F. Codd, \"Further Normalization of the Data Base Relational Model\", 1971"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-normalizacao-08",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 3,
+  "enunciado": "Dada R(A, B, C, D) com chave candidata única (A, B) e dependências AB → C, C → D, a maior forma normal atendida (entre 1FN, 2FN, 3FN e BCNF) é:",
+  "alternativas": [
+   {
+    "texto": "2FN.",
+    "correta": true,
+    "porque": "Não há dependência parcial, mas D depende transitivamente da chave por meio de C."
+   },
+   {
+    "texto": "1FN.",
+    "correta": false,
+    "porque": "Nenhum atributo depende só de A ou só de B, então a 2FN também é atendida."
+   },
+   {
+    "texto": "3FN.",
+    "correta": false,
+    "porque": "C → D é uma dependência entre atributos não primos, o que viola a 3FN."
+   },
+   {
+    "texto": "BCNF.",
+    "correta": false,
+    "porque": "C é determinante e não é chave candidata."
+   },
+   {
+    "texto": "nenhuma delas.",
+    "correta": false,
+    "porque": "A relação atende pelo menos 1FN e 2FN."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "E. F. Codd, \"Further Normalization of the Data Base Relational Model\", 1971"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-normalizacao-09",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "A terceira forma normal admite que um atributo não chave dependa funcionalmente de outro atributo não chave.",
+  "gabarito": false,
+  "explicacao": "Errado: essa é a dependência transitiva que a 3FN elimina (salvo quando o determinante é superchave).",
+  "fontes": [
+   {
+    "titulo": "E. F. Codd, \"Further Normalization of the Data Base Relational Model\", 1971"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-normalizacao-10",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 3,
+  "enunciado": "A quarta forma normal trata principalmente de:",
+  "alternativas": [
+   {
+    "texto": "dependências multivaloradas independentes.",
+    "correta": true,
+    "porque": "Separar fatos multivalorados independentes em tabelas distintas evita combinações redundantes."
+   },
+   {
+    "texto": "dependências parciais.",
+    "correta": false,
+    "porque": "São tratadas na 2FN."
+   },
+   {
+    "texto": "dependências transitivas.",
+    "correta": false,
+    "porque": "São tratadas na 3FN."
+   },
+   {
+    "texto": "valores não atômicos.",
+    "correta": false,
+    "porque": "São tratados na 1FN."
+   },
+   {
+    "texto": "dependências de junção.",
+    "correta": false,
+    "porque": "São o foco da quinta forma normal."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "R. Fagin, \"Multivalued Dependencies and a New Normal Form\", ACM TODS, 1977"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-consultas-01",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas a consulta retorna?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT nome FROM funcionario\n WHERE salario BETWEEN 6000 AND 9000;",
+  "alternativas": [
+   {
+    "texto": "3",
+    "correta": true,
+    "porque": "BETWEEN inclui os dois limites: 9000, 7000 e 6000."
+   },
+   {
+    "texto": "1",
+    "correta": false,
+    "porque": "Contaria só o valor do meio (7000), mas os limites também entram."
+   },
+   {
+    "texto": "2",
+    "correta": false,
+    "porque": "Excluiria um dos limites; BETWEEN é inclusivo nos dois."
+   },
+   {
+    "texto": "4",
+    "correta": false,
+    "porque": "O salário 5000 está fora do intervalo."
+   },
+   {
+    "texto": "5",
+    "correta": false,
+    "porque": "O salário NULL não satisfaz a comparação e 5000 está fora."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "BETWEEN (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/functions-comparison.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-consultas-02",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas a consulta retorna?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT nome FROM funcionario\n WHERE salario > 5000 OR salario <= 5000;",
+  "alternativas": [
+   {
+    "texto": "4",
+    "correta": true,
+    "porque": "Para Eva o salário é NULL: as duas comparações resultam em desconhecido e a linha é descartada."
+   },
+   {
+    "texto": "5",
+    "correta": false,
+    "porque": "Parece cobrir todos os valores, mas NULL não é maior, menor nem igual a nada."
+   },
+   {
+    "texto": "0",
+    "correta": false,
+    "porque": "As quatro linhas com salário satisfazem uma das condições."
+   },
+   {
+    "texto": "1",
+    "correta": false,
+    "porque": "Só Davi satisfaz a segunda condição, mas o OR também inclui as linhas da primeira."
+   },
+   {
+    "texto": "3",
+    "correta": false,
+    "porque": "São três acima de 5000, mais Davi, que tem exatamente 5000."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Lógica de três valores (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/functions-logical.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-consultas-03",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Qual nome aparece na primeira linha do resultado?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT nome FROM funcionario\n ORDER BY salario DESC;",
+  "alternativas": [
+   {
+    "texto": "Eva",
+    "correta": true,
+    "porque": "No PostgreSQL, NULL é ordenado como o maior valor; em ordem decrescente vem primeiro."
+   },
+   {
+    "texto": "Ana",
+    "correta": false,
+    "porque": "Seria a primeira com NULLS LAST, que não foi informado."
+   },
+   {
+    "texto": "Davi",
+    "correta": false,
+    "porque": "Tem o menor salário e viria primeiro na ordem crescente."
+   },
+   {
+    "texto": "Bruno",
+    "correta": false,
+    "porque": "Há um salário maior que o dele e um NULL antes."
+   },
+   {
+    "texto": "Carla",
+    "correta": false,
+    "porque": "Seu salário fica no meio da ordenação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Ordenação e NULL (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-order.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-consultas-04",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas a consulta retorna?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT dep_id FROM funcionario WHERE dep_id IS NOT NULL\nUNION\nSELECT id FROM departamento;",
+  "alternativas": [
+   {
+    "texto": "3",
+    "correta": true,
+    "porque": "UNION elimina duplicadas: os valores distintos são 1, 2 e 3."
+   },
+   {
+    "texto": "2",
+    "correta": false,
+    "porque": "O departamento 3 vem da segunda consulta e entra no resultado."
+   },
+   {
+    "texto": "7",
+    "correta": false,
+    "porque": "Seria o resultado de UNION ALL, que mantém as duplicadas."
+   },
+   {
+    "texto": "4",
+    "correta": false,
+    "porque": "Contaria os funcionários com departamento, sem unir nem deduplicar."
+   },
+   {
+    "texto": "8",
+    "correta": false,
+    "porque": "O NULL foi filtrado e duplicadas são removidas."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "UNION (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-union.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-consultas-05",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 3,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). O resultado da consulta é:",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT nome FROM departamento\n WHERE id NOT IN (SELECT dep_id FROM funcionario);",
+  "alternativas": [
+   {
+    "texto": "nenhuma linha.",
+    "correta": true,
+    "porque": "A subconsulta devolve um NULL; com isso, NOT IN nunca resulta em verdadeiro."
+   },
+   {
+    "texto": "uma linha: Jurídico.",
+    "correta": false,
+    "porque": "Seria o resultado com NOT EXISTS, ou filtrando o NULL da subconsulta."
+   },
+   {
+    "texto": "três linhas: TI, RH e Jurídico.",
+    "correta": false,
+    "porque": "TI e RH estão na subconsulta e não poderiam passar pelo NOT IN."
+   },
+   {
+    "texto": "duas linhas: TI e RH.",
+    "correta": false,
+    "porque": "Seria o sentido oposto, o de IN."
+   },
+   {
+    "texto": "erro de execução.",
+    "correta": false,
+    "porque": "NULL em NOT IN é válido; apenas muda o resultado lógico."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "NOT IN com NULL (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/functions-subquery.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-consultas-06",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). A consulta abaixo retorna apenas o departamento Jurídico.",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT d.nome FROM departamento d\n WHERE NOT EXISTS (SELECT 1 FROM funcionario f\n                    WHERE f.dep_id = d.id);",
+  "gabarito": true,
+  "explicacao": "Certo: NOT EXISTS verifica se há funcionário correspondente, e o NULL de Davi não casa com nenhum departamento.",
+  "fontes": [
+   {
+    "titulo": "EXISTS (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/functions-subquery.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-consultas-07",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). A consulta abaixo retorna o funcionário Davi.",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT nome FROM funcionario WHERE dep_id = NULL;",
+  "gabarito": false,
+  "explicacao": "Errado: a comparação dep_id = NULL nunca é verdadeira. Para testar ausência de valor usa-se IS NULL.",
+  "fontes": [
+   {
+    "titulo": "Comparação com NULL (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/functions-comparison.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-consultas-08",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas a consulta retorna?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT nome FROM funcionario\n WHERE salario > (SELECT AVG(salario) FROM funcionario);",
+  "alternativas": [
+   {
+    "texto": "2",
+    "correta": true,
+    "porque": "A média dos salários não nulos é 6750; só Ana (9000) e Bruno (7000) a superam."
+   },
+   {
+    "texto": "1",
+    "correta": false,
+    "porque": "Bruno, com 7000, também está acima de 6750."
+   },
+   {
+    "texto": "3",
+    "correta": false,
+    "porque": "Carla, com 6000, está abaixo da média de 6750."
+   },
+   {
+    "texto": "4",
+    "correta": false,
+    "porque": "Seria o total com salário preenchido, não só os acima da média."
+   },
+   {
+    "texto": "0",
+    "correta": false,
+    "porque": "A subconsulta é escalar e devolve um valor válido."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Subconsulta escalar (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/sql-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-consultas-09",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 3,
+  "enunciado": "Uma tabela nota(valor) contém 10, 10 e 8. Ordenando por valor DESC, as funções RANK() e DENSE_RANK() atribuem à linha de valor 8, respectivamente:",
+  "codigo": "SELECT valor,\n       RANK()       OVER (ORDER BY valor DESC),\n       DENSE_RANK() OVER (ORDER BY valor DESC)\n  FROM nota;",
+  "alternativas": [
+   {
+    "texto": "3 e 2.",
+    "correta": true,
+    "porque": "RANK pula posições após o empate; DENSE_RANK não pula."
+   },
+   {
+    "texto": "2 e 3.",
+    "correta": false,
+    "porque": "Os comportamentos estão trocados."
+   },
+   {
+    "texto": "2 e 2.",
+    "correta": false,
+    "porque": "RANK conta as duas linhas empatadas e vai para a posição 3."
+   },
+   {
+    "texto": "3 e 3.",
+    "correta": false,
+    "porque": "DENSE_RANK não deixa lacunas após o empate."
+   },
+   {
+    "texto": "1 e 1.",
+    "correta": false,
+    "porque": "O valor 8 é menor que 10 e não empata com o primeiro lugar."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Funções de janela (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/functions-window.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-consultas-10",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Uma visão (view) comum do PostgreSQL, consultada depois de uma inserção na tabela base, reflete a nova linha se ela atender à definição da visão.",
+  "gabarito": true,
+  "explicacao": "Certo: a visão comum não armazena dados; a consulta é executada no momento do acesso. Visão materializada é diferente.",
+  "fontes": [
+   {
+    "titulo": "CREATE VIEW (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/sql-createview.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-juncoes-01",
+  "materia": "banco-de-dados",
+  "topico": "sql-juncoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas a consulta retorna?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT f.nome, d.nome\n  FROM funcionario f\n  JOIN departamento d ON d.id = f.dep_id;",
+  "alternativas": [
+   {
+    "texto": "4",
+    "correta": true,
+    "porque": "INNER JOIN mantém só quem tem departamento correspondente: Ana, Bruno, Carla e Eva."
+   },
+   {
+    "texto": "5",
+    "correta": false,
+    "porque": "Davi tem dep_id NULL e não casa com nenhum departamento."
+   },
+   {
+    "texto": "3",
+    "correta": false,
+    "porque": "São três do departamento TI mais Carla, do RH."
+   },
+   {
+    "texto": "6",
+    "correta": false,
+    "porque": "Seria o resultado do FULL JOIN."
+   },
+   {
+    "texto": "15",
+    "correta": false,
+    "porque": "Seria o produto cartesiano (CROSS JOIN)."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Junções (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-juncoes-02",
+  "materia": "banco-de-dados",
+  "topico": "sql-juncoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas a consulta retorna?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT d.nome, f.nome\n  FROM departamento d\n  LEFT JOIN funcionario f ON f.dep_id = d.id;",
+  "alternativas": [
+   {
+    "texto": "5",
+    "correta": true,
+    "porque": "Três de TI, uma de RH e uma do Jurídico com as colunas do funcionário em NULL."
+   },
+   {
+    "texto": "3",
+    "correta": false,
+    "porque": "É a quantidade de departamentos, mas há um resultado para cada correspondência."
+   },
+   {
+    "texto": "4",
+    "correta": false,
+    "porque": "Faltaria o Jurídico, que o LEFT JOIN preserva."
+   },
+   {
+    "texto": "6",
+    "correta": false,
+    "porque": "Davi só apareceria em um FULL JOIN."
+   },
+   {
+    "texto": "8",
+    "correta": false,
+    "porque": "A junção não soma as linhas das duas tabelas."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "LEFT JOIN (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-juncoes-03",
+  "materia": "banco-de-dados",
+  "topico": "sql-juncoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas a consulta retorna?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT f.nome, d.nome\n  FROM funcionario f\n  FULL JOIN departamento d ON d.id = f.dep_id;",
+  "alternativas": [
+   {
+    "texto": "6",
+    "correta": true,
+    "porque": "4 pares correspondentes, mais Davi (sem departamento) e Jurídico (sem funcionário)."
+   },
+   {
+    "texto": "4",
+    "correta": false,
+    "porque": "Seria o INNER JOIN."
+   },
+   {
+    "texto": "5",
+    "correta": false,
+    "porque": "Seria o LEFT JOIN a partir de qualquer um dos lados."
+   },
+   {
+    "texto": "8",
+    "correta": false,
+    "porque": "As linhas correspondentes não são repetidas."
+   },
+   {
+    "texto": "15",
+    "correta": false,
+    "porque": "Seria o CROSS JOIN."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "FULL JOIN (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-juncoes-04",
+  "materia": "banco-de-dados",
+  "topico": "sql-juncoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 3,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas as consultas A e B retornam, respectivamente?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\n-- A\nSELECT d.nome, f.nome FROM departamento d\n  LEFT JOIN funcionario f ON f.dep_id = d.id AND f.salario > 6500;\n-- B\nSELECT d.nome, f.nome FROM departamento d\n  LEFT JOIN funcionario f ON f.dep_id = d.id\n WHERE f.salario > 6500;",
+  "alternativas": [
+   {
+    "texto": "4 e 2.",
+    "correta": true,
+    "porque": "Em A o filtro faz parte da junção e os departamentos são preservados; em B o WHERE elimina as linhas com NULL depois da junção."
+   },
+   {
+    "texto": "2 e 4.",
+    "correta": false,
+    "porque": "Os resultados estão invertidos."
+   },
+   {
+    "texto": "4 e 4.",
+    "correta": false,
+    "porque": "O filtro no WHERE não preserva as linhas sem correspondência."
+   },
+   {
+    "texto": "2 e 2.",
+    "correta": false,
+    "porque": "No ON, o LEFT JOIN continua devolvendo todos os departamentos."
+   },
+   {
+    "texto": "5 e 2.",
+    "correta": false,
+    "porque": "Carla (6000) não atende à condição; o RH aparece com NULL, e Eva não entra em TI."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Condição no ON e no WHERE (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-juncoes-05",
+  "materia": "banco-de-dados",
+  "topico": "sql-juncoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas a consulta retorna?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT f.nome, c.nome AS chefe\n  FROM funcionario f\n  JOIN funcionario c ON c.id = f.chefe_id;",
+  "alternativas": [
+   {
+    "texto": "4",
+    "correta": true,
+    "porque": "Bruno, Carla, Davi e Eva têm chefe; Ana tem chefe_id NULL e fica de fora."
+   },
+   {
+    "texto": "5",
+    "correta": false,
+    "porque": "Ana só apareceria com LEFT JOIN."
+   },
+   {
+    "texto": "2",
+    "correta": false,
+    "porque": "São dois chefes distintos (Ana e Bruno), mas há uma linha por subordinado."
+   },
+   {
+    "texto": "3",
+    "correta": false,
+    "porque": "São três subordinados de Ana mais um de Bruno."
+   },
+   {
+    "texto": "25",
+    "correta": false,
+    "porque": "Seria o produto cartesiano da tabela com ela mesma."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Autojunção (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-juncoes-06",
+  "materia": "banco-de-dados",
+  "topico": "sql-juncoes",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). A consulta abaixo retorna 15 linhas.",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT * FROM funcionario CROSS JOIN departamento;",
+  "gabarito": true,
+  "explicacao": "Certo: o CROSS JOIN combina cada um dos 5 funcionários com cada um dos 3 departamentos.",
+  "fontes": [
+   {
+    "titulo": "CROSS JOIN (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-juncoes-07",
+  "materia": "banco-de-dados",
+  "topico": "sql-juncoes",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). A consulta abaixo retorna exatamente os departamentos que não têm funcionários.",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT d.nome FROM departamento d\n  LEFT JOIN funcionario f ON f.dep_id = d.id\n WHERE f.id IS NULL;",
+  "gabarito": true,
+  "explicacao": "Certo: é a antijunção. Só as linhas sem correspondência têm f.id nulo, pois f.id é a chave primária.",
+  "fontes": [
+   {
+    "titulo": "LEFT JOIN (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-juncoes-08",
+  "materia": "banco-de-dados",
+  "topico": "sql-juncoes",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "No SQL, uma junção RIGHT JOIN de A com B preserva todas as linhas de A, mesmo sem correspondência em B.",
+  "gabarito": false,
+  "explicacao": "Errado: RIGHT JOIN preserva a tabela da direita (B). Quem preserva A é o LEFT JOIN.",
+  "fontes": [
+   {
+    "titulo": "RIGHT JOIN (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-agregacao-01",
+  "materia": "banco-de-dados",
+  "topico": "sql-agregacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Os valores retornados pela consulta são, na ordem:",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT COUNT(*), COUNT(dep_id), COUNT(DISTINCT dep_id)\n  FROM funcionario;",
+  "alternativas": [
+   {
+    "texto": "5, 4 e 2.",
+    "correta": true,
+    "porque": "COUNT(*) conta linhas; COUNT(coluna) ignora NULL; DISTINCT conta valores diferentes não nulos."
+   },
+   {
+    "texto": "5, 5 e 3.",
+    "correta": false,
+    "porque": "NULL não é contado por COUNT(coluna)."
+   },
+   {
+    "texto": "5, 4 e 3.",
+    "correta": false,
+    "porque": "O NULL não entra como valor distinto no COUNT."
+   },
+   {
+    "texto": "4, 4 e 2.",
+    "correta": false,
+    "porque": "COUNT(*) conta também a linha com NULL."
+   },
+   {
+    "texto": "5, 4 e 4.",
+    "correta": false,
+    "porque": "DISTINCT remove as repetições de 1."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Funções de agregação (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-agregacao-02",
+  "materia": "banco-de-dados",
+  "topico": "sql-agregacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). O valor de media é:",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT AVG(salario) AS media FROM funcionario;",
+  "alternativas": [
+   {
+    "texto": "6750",
+    "correta": true,
+    "porque": "AVG ignora o NULL: 27000 dividido por 4."
+   },
+   {
+    "texto": "5400",
+    "correta": false,
+    "porque": "Seria a média tratando o NULL como zero, com COALESCE."
+   },
+   {
+    "texto": "27000",
+    "correta": false,
+    "porque": "É a soma, não a média."
+   },
+   {
+    "texto": "NULL",
+    "correta": false,
+    "porque": "Um NULL entre os valores não anula a agregação."
+   },
+   {
+    "texto": "7000",
+    "correta": false,
+    "porque": "É a mediana aproximada dos valores, não a média."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "AVG e NULL (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-agregacao-03",
+  "materia": "banco-de-dados",
+  "topico": "sql-agregacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas a consulta retorna?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT dep_id, SUM(salario)\n  FROM funcionario\n GROUP BY dep_id;",
+  "alternativas": [
+   {
+    "texto": "3",
+    "correta": true,
+    "porque": "Há os grupos 1, 2 e NULL: no GROUP BY os nulos formam um grupo."
+   },
+   {
+    "texto": "2",
+    "correta": false,
+    "porque": "O grupo de dep_id NULL também é devolvido."
+   },
+   {
+    "texto": "4",
+    "correta": false,
+    "porque": "O departamento 3 não aparece na tabela funcionario."
+   },
+   {
+    "texto": "5",
+    "correta": false,
+    "porque": "Há uma linha por grupo, não por funcionário."
+   },
+   {
+    "texto": "1",
+    "correta": false,
+    "porque": "Sem HAVING, todos os grupos aparecem."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "GROUP BY (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-agregacao-04",
+  "materia": "banco-de-dados",
+  "topico": "sql-agregacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). Quantas linhas a consulta retorna?",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT dep_id, COUNT(*)\n  FROM funcionario\n GROUP BY dep_id\nHAVING COUNT(*) > 1;",
+  "alternativas": [
+   {
+    "texto": "1",
+    "correta": true,
+    "porque": "Só o grupo do departamento 1 tem mais de um funcionário."
+   },
+   {
+    "texto": "3",
+    "correta": false,
+    "porque": "É o total de grupos antes do HAVING."
+   },
+   {
+    "texto": "2",
+    "correta": false,
+    "porque": "Os grupos 2 e NULL têm uma linha cada."
+   },
+   {
+    "texto": "0",
+    "correta": false,
+    "porque": "O grupo 1 tem três linhas."
+   },
+   {
+    "texto": "5",
+    "correta": false,
+    "porque": "HAVING filtra grupos, não linhas originais."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "HAVING (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-agregacao-05",
+  "materia": "banco-de-dados",
+  "topico": "sql-agregacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "A cláusula WHERE filtra as linhas antes do agrupamento, enquanto HAVING filtra os grupos formados.",
+  "gabarito": true,
+  "explicacao": "Certo: por isso funções de agregação podem aparecer no HAVING, mas não no WHERE.",
+  "fontes": [
+   {
+    "titulo": "HAVING (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/tutorial-agg.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-agregacao-06",
+  "materia": "banco-de-dados",
+  "topico": "sql-agregacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). A consulta abaixo é executada sem erro.",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT dep_id, nome, COUNT(*)\n  FROM funcionario\n GROUP BY dep_id;",
+  "gabarito": false,
+  "explicacao": "Errado: nome não está no GROUP BY nem dentro de uma função de agregação, e não depende funcionalmente da coluna agrupada.",
+  "fontes": [
+   {
+    "titulo": "GROUP BY (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-agregacao-07",
+  "materia": "banco-de-dados",
+  "topico": "sql-agregacao",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considere as tabelas abaixo (PostgreSQL). O valor de media é:",
+  "codigo": "departamento(id, nome)          funcionario(id, nome, dep_id, salario, chefe_id)\n1  TI                           1  Ana    1     9000  NULL\n2  RH                           2  Bruno  1     7000  1\n3  Jurídico                     3  Carla  2     6000  1\n                                4  Davi   NULL  5000  1\n                                5  Eva    1     NULL  2\n\nSELECT AVG(COALESCE(salario, 0)) AS media\n  FROM funcionario;",
+  "alternativas": [
+   {
+    "texto": "5400",
+    "correta": true,
+    "porque": "COALESCE troca o NULL por 0 e a soma 27000 é dividida por 5."
+   },
+   {
+    "texto": "6750",
+    "correta": false,
+    "porque": "Seria sem o COALESCE, ignorando o NULL."
+   },
+   {
+    "texto": "27000",
+    "correta": false,
+    "porque": "É a soma."
+   },
+   {
+    "texto": "NULL",
+    "correta": false,
+    "porque": "COALESCE elimina o NULL."
+   },
+   {
+    "texto": "0",
+    "correta": false,
+    "porque": "Só uma linha vira zero."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "COALESCE (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/functions-conditional.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-sql-agregacao-08",
+  "materia": "banco-de-dados",
+  "topico": "sql-agregacao",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 3,
+  "enunciado": "Em uma tabela vazia, SELECT COUNT(*), SUM(valor) retorna 0 para a contagem e NULL para a soma.",
+  "gabarito": true,
+  "explicacao": "Certo: COUNT de nenhum registro é 0; as demais agregações, como SUM, retornam NULL.",
+  "fontes": [
+   {
+    "titulo": "Funções de agregação (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/functions-aggregate.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-ddl-restricoes-01",
+  "materia": "banco-de-dados",
+  "topico": "ddl-restricoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Dada a tabela t (idade int CHECK (idade >= 18)), o comando INSERT INTO t VALUES (NULL):",
+  "alternativas": [
+   {
+    "texto": "é aceito, porque a restrição CHECK é satisfeita quando a expressão resulta em NULL.",
+    "correta": true,
+    "porque": "Para impedir o nulo é preciso declarar NOT NULL."
+   },
+   {
+    "texto": "é rejeitado, porque NULL é menor que 18.",
+    "correta": false,
+    "porque": "NULL não é comparável; a expressão resulta em desconhecido."
+   },
+   {
+    "texto": "é aceito e grava o valor 18.",
+    "correta": false,
+    "porque": "CHECK não altera valores."
+   },
+   {
+    "texto": "é rejeitado, porque toda coluna com CHECK é NOT NULL.",
+    "correta": false,
+    "porque": "CHECK não implica NOT NULL."
+   },
+   {
+    "texto": "é aceito e grava o valor 0.",
+    "correta": false,
+    "porque": "Não há valor padrão definido; o nulo é gravado."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 5.5 Constraints",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-ddl-restricoes-02",
+  "materia": "banco-de-dados",
+  "topico": "ddl-restricoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Em uma coluna declarada apenas como UNIQUE no PostgreSQL, a inserção de duas linhas com NULL nessa coluna:",
+  "alternativas": [
+   {
+    "texto": "é permitida, pois por padrão os nulos não são considerados iguais entre si.",
+    "correta": true,
+    "porque": "O comportamento muda com NULLS NOT DISTINCT."
+   },
+   {
+    "texto": "falha na segunda inserção.",
+    "correta": false,
+    "porque": "Isso só ocorreria com NULLS NOT DISTINCT."
+   },
+   {
+    "texto": "falha já na primeira, pois UNIQUE proíbe nulos.",
+    "correta": false,
+    "porque": "Quem proíbe nulos é PRIMARY KEY ou NOT NULL."
+   },
+   {
+    "texto": "substitui a primeira linha pela segunda.",
+    "correta": false,
+    "porque": "Uma restrição não sobrescreve linhas."
+   },
+   {
+    "texto": "converte o NULL em valor gerado automaticamente.",
+    "correta": false,
+    "porque": "UNIQUE não gera valores."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 5.5 Constraints",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-ddl-restricoes-03",
+  "materia": "banco-de-dados",
+  "topico": "ddl-restricoes",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 1,
+  "enunciado": "Uma chave primária exige que os valores sejam únicos e não nulos.",
+  "gabarito": true,
+  "explicacao": "Certo: a PRIMARY KEY combina unicidade e NOT NULL, e uma tabela tem no máximo uma.",
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 5.5 Constraints",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-ddl-restricoes-04",
+  "materia": "banco-de-dados",
+  "topico": "ddl-restricoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Após executar os comandos, quantas linhas restam na tabela filho?",
+  "codigo": "CREATE TABLE pai   (id int PRIMARY KEY);\nCREATE TABLE filho (id int PRIMARY KEY,\n                    pai_id int REFERENCES pai ON DELETE CASCADE);\nINSERT INTO pai VALUES (1), (2);\nINSERT INTO filho VALUES (10, 1), (11, 1), (12, 2);\nDELETE FROM pai WHERE id = 1;",
+  "alternativas": [
+   {
+    "texto": "1",
+    "correta": true,
+    "porque": "CASCADE apaga as duas linhas que referenciavam o pai excluído."
+   },
+   {
+    "texto": "3",
+    "correta": false,
+    "porque": "Seria o caso de SET NULL, que mantém as linhas."
+   },
+   {
+    "texto": "0",
+    "correta": false,
+    "porque": "A linha que referencia o pai 2 permanece."
+   },
+   {
+    "texto": "2",
+    "correta": false,
+    "porque": "Há duas linhas apontando para o pai 1, e ambas são apagadas."
+   },
+   {
+    "texto": "O DELETE falha.",
+    "correta": false,
+    "porque": "A falha ocorreria sem a ação CASCADE."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 5.5 Constraints",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-ddl-restricoes-05",
+  "materia": "banco-de-dados",
+  "topico": "ddl-restricoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Após executar os comandos, o que acontece com a exclusão?",
+  "codigo": "CREATE TABLE pai   (id int PRIMARY KEY);\nCREATE TABLE filho (id int PRIMARY KEY,\n                    pai_id int REFERENCES pai );\nINSERT INTO pai VALUES (1), (2);\nINSERT INTO filho VALUES (10, 1), (11, 1), (12, 2);\nDELETE FROM pai WHERE id = 1;",
+  "alternativas": [
+   {
+    "texto": "Ela falha, porque há linhas em filho referenciando o registro.",
+    "correta": true,
+    "porque": "Sem ação declarada vale NO ACTION, e a restrição é violada."
+   },
+   {
+    "texto": "As linhas filhas são apagadas junto.",
+    "correta": false,
+    "porque": "Isso exige ON DELETE CASCADE."
+   },
+   {
+    "texto": "As chaves estrangeiras das filhas passam a NULL.",
+    "correta": false,
+    "porque": "Isso exige ON DELETE SET NULL."
+   },
+   {
+    "texto": "Ela é concluída e as filhas ficam órfãs.",
+    "correta": false,
+    "porque": "A integridade referencial impede órfãs."
+   },
+   {
+    "texto": "Apenas a primeira filha é apagada.",
+    "correta": false,
+    "porque": "Não existe exclusão parcial desse tipo."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 5.5 Constraints",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-ddl-restricoes-06",
+  "materia": "banco-de-dados",
+  "topico": "ddl-restricoes",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "No cenário abaixo, após o DELETE, a tabela filho continua com três linhas, duas delas com pai_id nulo.",
+  "codigo": "CREATE TABLE pai   (id int PRIMARY KEY);\nCREATE TABLE filho (id int PRIMARY KEY,\n                    pai_id int REFERENCES pai ON DELETE SET NULL);\nINSERT INTO pai VALUES (1), (2);\nINSERT INTO filho VALUES (10, 1), (11, 1), (12, 2);\nDELETE FROM pai WHERE id = 1;",
+  "gabarito": true,
+  "explicacao": "Certo: SET NULL preserva as linhas e anula a referência.",
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 5.5 Constraints",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-ddl-restricoes-07",
+  "materia": "banco-de-dados",
+  "topico": "ddl-restricoes",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "No PostgreSQL, um CREATE TABLE executado dentro de uma transação pode ser desfeito com ROLLBACK.",
+  "gabarito": true,
+  "explicacao": "Certo: o PostgreSQL tem DDL transacional. Outros SGBDs, como o Oracle, confirmam implicitamente comandos DDL.",
+  "fontes": [
+   {
+    "titulo": "Transações (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-ddl-restricoes-08",
+  "materia": "banco-de-dados",
+  "topico": "ddl-restricoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 3,
+  "enunciado": "A tabela pessoa tem 100 linhas. O comando ALTER TABLE pessoa ADD COLUMN cpf text NOT NULL, sem DEFAULT, no PostgreSQL:",
+  "alternativas": [
+   {
+    "texto": "falha, porque as linhas existentes ficariam com NULL na nova coluna.",
+    "correta": true,
+    "porque": "Informe um DEFAULT ou adicione a coluna, preencha e só então defina NOT NULL."
+   },
+   {
+    "texto": "é aceito e preenche a coluna com texto vazio.",
+    "correta": false,
+    "porque": "O PostgreSQL não inventa um valor padrão."
+   },
+   {
+    "texto": "é aceito e apaga as linhas existentes.",
+    "correta": false,
+    "porque": "ALTER TABLE não apaga linhas para satisfazer restrição."
+   },
+   {
+    "texto": "é aceito e ignora a restrição nas linhas antigas.",
+    "correta": false,
+    "porque": "A restrição NOT NULL vale para todas as linhas."
+   },
+   {
+    "texto": "falha porque não se pode adicionar coluna a tabela com dados.",
+    "correta": false,
+    "porque": "É possível adicionar colunas; o problema é a restrição sem valor."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "ALTER TABLE (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/sql-altertable.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-transacoes-01",
+  "materia": "banco-de-dados",
+  "topico": "transacoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "A propriedade ACID que garante que todas as operações de uma transação sejam efetivadas, ou nenhuma delas, é a:",
+  "alternativas": [
+   {
+    "texto": "atomicidade.",
+    "correta": true,
+    "porque": "A transação é indivisível."
+   },
+   {
+    "texto": "consistência.",
+    "correta": false,
+    "porque": "Trata de levar o banco de um estado válido a outro, respeitando as regras."
+   },
+   {
+    "texto": "isolamento.",
+    "correta": false,
+    "porque": "Trata da interferência entre transações concorrentes."
+   },
+   {
+    "texto": "durabilidade.",
+    "correta": false,
+    "porque": "Trata da permanência dos dados confirmados, mesmo após falhas."
+   },
+   {
+    "texto": "disponibilidade.",
+    "correta": false,
+    "porque": "Não faz parte das propriedades ACID."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do PostgreSQL, tutorial de transações"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "bd-transacoes-02",
+  "materia": "banco-de-dados",
+  "topico": "transacoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Considerando a tabela vazia log(n int), quantas linhas ela terá ao final?",
+  "codigo": "BEGIN;\nINSERT INTO log VALUES (1);\nSAVEPOINT a;\nINSERT INTO log VALUES (2);\nROLLBACK TO a;\nINSERT INTO log VALUES (3);\nCOMMIT;",
+  "alternativas": [
+   {
+    "texto": "2",
+    "correta": true,
+    "porque": "O ROLLBACK TO descarta só o que veio depois do ponto de salvamento; 1 e 3 são confirmados."
+   },
+   {
+    "texto": "3",
+    "correta": false,
+    "porque": "O valor 2 foi desfeito."
+   },
+   {
+    "texto": "1",
+    "correta": false,
+    "porque": "O valor 3, inserido após o ROLLBACK TO, também é confirmado."
+   },
+   {
+    "texto": "0",
+    "correta": false,
+    "porque": "ROLLBACK TO não cancela a transação inteira."
+   },
+   {
+    "texto": "4",
+    "correta": false,
+    "porque": "São apenas três inserções."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "SAVEPOINT (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-transacoes-03",
+  "materia": "banco-de-dados",
+  "topico": "transacoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 1,
+  "enunciado": "No PostgreSQL, o nível de isolamento padrão é:",
+  "alternativas": [
+   {
+    "texto": "Read Committed.",
+    "correta": true,
+    "porque": "É o padrão indicado na documentação."
+   },
+   {
+    "texto": "Read Uncommitted.",
+    "correta": false,
+    "porque": "No PostgreSQL ele se comporta como Read Committed e não é o padrão."
+   },
+   {
+    "texto": "Repeatable Read.",
+    "correta": false,
+    "porque": "É um nível disponível, mas precisa ser solicitado."
+   },
+   {
+    "texto": "Serializable.",
+    "correta": false,
+    "porque": "É o mais rigoroso e precisa ser solicitado."
+   },
+   {
+    "texto": "Snapshot.",
+    "correta": false,
+    "porque": "Não é o nome de um nível no comando SET TRANSACTION do PostgreSQL."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 13.2 Transaction Isolation",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-transacoes-04",
+  "materia": "banco-de-dados",
+  "topico": "transacoes",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "No PostgreSQL, solicitar o nível Read Uncommitted permite que uma transação leia dados ainda não confirmados por outra.",
+  "gabarito": false,
+  "explicacao": "Errado: no PostgreSQL, Read Uncommitted se comporta como Read Committed, sem leitura suja.",
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 13.2 Transaction Isolation",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-transacoes-05",
+  "materia": "banco-de-dados",
+  "topico": "transacoes",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "dificuldade": 2,
+  "enunciado": "Segundo a tabela do padrão SQL, o nível de isolamento mais baixo que impede a leitura não repetível é:",
+  "alternativas": [
+   {
+    "texto": "Repeatable Read.",
+    "correta": true,
+    "porque": "Read Committed ainda a permite; Repeatable Read a impede."
+   },
+   {
+    "texto": "Read Uncommitted.",
+    "correta": false,
+    "porque": "Permite todos os fenômenos."
+   },
+   {
+    "texto": "Read Committed.",
+    "correta": false,
+    "porque": "Impede a leitura suja, mas não a não repetível."
+   },
+   {
+    "texto": "Serializable.",
+    "correta": false,
+    "porque": "Também impede, mas não é o mais baixo que o faz."
+   },
+   {
+    "texto": "nenhum nível impede.",
+    "correta": false,
+    "porque": "Repeatable Read e Serializable impedem."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 13.2 Transaction Isolation",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-transacoes-06",
+  "materia": "banco-de-dados",
+  "topico": "transacoes",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 3,
+  "enunciado": "No PostgreSQL, o nível Repeatable Read não permite leituras fantasmas, embora o padrão SQL as admita nesse nível.",
+  "gabarito": true,
+  "explicacao": "Certo: a implementação do PostgreSQL é mais rigorosa que o mínimo do padrão, mas ainda admite anomalias de serialização.",
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 13.2 Transaction Isolation",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-transacoes-07",
+  "materia": "banco-de-dados",
+  "topico": "transacoes",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 3,
+  "enunciado": "Uma aplicação que usa o nível Serializable no PostgreSQL deve estar preparada para repetir transações que falhem com erro de serialização.",
+  "gabarito": true,
+  "explicacao": "Certo: o banco aborta a transação (SQLSTATE 40001) quando detecta risco de anomalia, e a aplicação deve tentar de novo.",
+  "fontes": [
+   {
+    "titulo": "PostgreSQL 19, 13.2 Transaction Isolation",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "bd-transacoes-08",
+  "materia": "banco-de-dados",
+  "topico": "transacoes",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "dificuldade": 2,
+  "enunciado": "No PostgreSQL, depois que um comando falha dentro de um bloco de transação, os comandos seguintes são executados normalmente até o COMMIT.",
+  "gabarito": false,
+  "explicacao": "Errado: a transação fica abortada e os comandos são recusados até ROLLBACK (ou ROLLBACK TO um ponto de salvamento).",
+  "fontes": [
+   {
+    "titulo": "Transações (documentação do PostgreSQL; resultado conferido por execução)",
+    "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ }
+]

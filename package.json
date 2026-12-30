@@ -1,0 +1,12 @@
+{
+  "name": "estudo-concursos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "servir": "node ferramentas/servidor.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.0"
+  }
+}
