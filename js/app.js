@@ -222,7 +222,9 @@ try {
   });
   desenhar();
   navigator.storage?.persist?.();
-  if ('serviceWorker' in navigator) await navigator.serviceWorker.register('sw.js');
+  // Sem o modo offline o app continua usável; a falha não pode cobrir a tela.
+  navigator.serviceWorker?.register('sw.js')
+    .catch((erro) => console.warn(`Modo offline indisponível: ${erro.message}`));
 } catch (erro) {
   tela.replaceChildren(h('p', {}, `Não foi possível abrir o app: ${erro.message}`));
 }
