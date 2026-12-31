@@ -232,16 +232,16 @@
   "tipo": "certo-errado",
   "banca": "original (estilo Cebraspe)",
   "dificuldade": 2,
-  "enunciado": "Na especialização total, toda ocorrência da entidade genérica deve pertencer a pelo menos uma das especializações.",
-  "gabarito": true,
-  "explicacao": "Certo: \"total\" trata da obrigatoriedade de participação; já \"disjunta\" ou \"sobreposta\" trata de poder pertencer a mais de uma.",
+  "enunciado": "Na especialização total, pode haver ocorrência da entidade genérica que não pertença a nenhuma especialização.",
+  "gabarito": false,
+  "explicacao": "É o contrário: na especialização total, toda ocorrência pertence a pelo menos uma. A que admite ocorrências fora é a parcial.",
   "fontes": [
    {
     "titulo": "R. Elmasri e S. Navathe, Sistemas de Banco de Dados (modelo ER estendido)"
    }
   ],
   "revisao": "nao-revisada",
-  "versao": 1
+  "versao": 2
  },
  {
   "id": "bd-normalizacao-01",
@@ -1328,7 +1328,7 @@
    {
     "texto": "7000",
     "correta": false,
-    "porque": "É a mediana aproximada dos valores, não a média."
+    "porque": "Não é a média nem a mediana, que é 6500."
    }
   ],
   "fontes": [
@@ -1440,9 +1440,9 @@
   "tipo": "certo-errado",
   "banca": "original (estilo Cebraspe)",
   "dificuldade": 1,
-  "enunciado": "A cláusula WHERE filtra as linhas antes do agrupamento, enquanto HAVING filtra os grupos formados.",
-  "gabarito": true,
-  "explicacao": "Certo: por isso funções de agregação podem aparecer no HAVING, mas não no WHERE.",
+  "enunciado": "A cláusula HAVING filtra as linhas antes do agrupamento, enquanto WHERE filtra os grupos formados.",
+  "gabarito": false,
+  "explicacao": "Está invertido: WHERE filtra linhas antes de agrupar; HAVING filtra os grupos.",
   "fontes": [
    {
     "titulo": "HAVING (documentação do PostgreSQL; resultado conferido por execução)",
@@ -1451,7 +1451,7 @@
    }
   ],
   "revisao": "conferida",
-  "versao": 1
+  "versao": 2
  },
  {
   "id": "bd-sql-agregacao-06",
@@ -2085,6 +2085,221 @@
    }
   ],
   "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "banco-de-dados-plsql-sgbd-01",
+  "materia": "banco-de-dados",
+  "topico": "plsql-sgbd",
+  "dificuldade": 1,
+  "enunciado": "Em um bloco PL/SQL, a seção destinada ao tratamento de erros é iniciada pela palavra:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "EXCEPTION",
+    "correta": true,
+    "porque": "A ordem é DECLARE, BEGIN, EXCEPTION, END."
+   },
+   {
+    "texto": "CATCH",
+    "correta": false,
+    "porque": "Não é PL/SQL."
+   },
+   {
+    "texto": "RESCUE",
+    "correta": false,
+    "porque": "É de outra linguagem."
+   },
+   {
+    "texto": "DECLARE",
+    "correta": false,
+    "porque": "Declara variáveis e cursores."
+   },
+   {
+    "texto": "FINALLY",
+    "correta": false,
+    "porque": "Não existe no bloco PL/SQL."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "banco-de-dados-plsql-sgbd-02",
+  "materia": "banco-de-dados",
+  "topico": "plsql-sgbd",
+  "dificuldade": 2,
+  "enunciado": "Sobre função e procedimento armazenado em PL/SQL, é correto afirmar:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "a função devolve um valor por RETURN e pode ser usada em expressões.",
+    "correta": true,
+    "porque": "É a diferença característica."
+   },
+   {
+    "texto": "o procedimento é obrigado a devolver um valor por RETURN.",
+    "correta": false,
+    "porque": "Não é."
+   },
+   {
+    "texto": "só a função aceita parâmetros.",
+    "correta": false,
+    "porque": "Ambos aceitam."
+   },
+   {
+    "texto": "o procedimento dispara sozinho após um INSERT.",
+    "correta": false,
+    "porque": "Isso é um trigger."
+   },
+   {
+    "texto": "a função não pode conter SELECT.",
+    "correta": false,
+    "porque": "Pode."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "banco-de-dados-plsql-sgbd-03",
+  "materia": "banco-de-dados",
+  "topico": "plsql-sgbd",
+  "dificuldade": 1,
+  "enunciado": "No Oracle, o objeto usado para gerar números sequenciais, por exemplo para chaves, é a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "SEQUENCE",
+    "correta": true,
+    "porque": "Fornece NEXTVAL e CURRVAL."
+   },
+   {
+    "texto": "VIEW",
+    "correta": false,
+    "porque": "Consulta armazenada."
+   },
+   {
+    "texto": "INDEX",
+    "correta": false,
+    "porque": "Acelera buscas."
+   },
+   {
+    "texto": "SYNONYM",
+    "correta": false,
+    "porque": "Apelido de objeto."
+   },
+   {
+    "texto": "TABLESPACE",
+    "correta": false,
+    "porque": "Área de armazenamento."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "banco-de-dados-plsql-sgbd-04",
+  "materia": "banco-de-dados",
+  "topico": "plsql-sgbd",
+  "dificuldade": 2,
+  "enunciado": "No MySQL, o mecanismo de armazenamento padrão, com suporte a transações e chaves estrangeiras, é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "InnoDB",
+    "correta": true,
+    "porque": "Padrão nas versões atuais."
+   },
+   {
+    "texto": "MyISAM",
+    "correta": false,
+    "porque": "Não tem transações."
+   },
+   {
+    "texto": "MEMORY",
+    "correta": false,
+    "porque": "Guarda em memória."
+   },
+   {
+    "texto": "CSV",
+    "correta": false,
+    "porque": "Guarda em arquivos de texto."
+   },
+   {
+    "texto": "ARCHIVE",
+    "correta": false,
+    "porque": "Para dados arquivados."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "banco-de-dados-plsql-sgbd-05",
+  "materia": "banco-de-dados",
+  "topico": "plsql-sgbd",
+  "dificuldade": 2,
+  "enunciado": "Em PL/SQL, um cursor explícito é indicado quando:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "uma consulta pode devolver várias linhas a processar uma a uma.",
+    "correta": true,
+    "porque": "Abre-se, busca-se e fecha-se o cursor."
+   },
+   {
+    "texto": "se quer criar uma tabela.",
+    "correta": false,
+    "porque": "É DDL."
+   },
+   {
+    "texto": "não há nenhuma consulta no bloco.",
+    "correta": false,
+    "porque": "O cursor é de consulta."
+   },
+   {
+    "texto": "se deseja conceder privilégios.",
+    "correta": false,
+    "porque": "É DCL."
+   },
+   {
+    "texto": "o banco precisa ser reiniciado.",
+    "correta": false,
+    "porque": "Sem relação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
   "versao": 1
  }
 ]

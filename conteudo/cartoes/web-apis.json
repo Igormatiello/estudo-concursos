@@ -1,0 +1,37 @@
+[
+ {
+  "id": "fc-web-apis-http-rest-01",
+  "materia": "web-apis",
+  "topico": "http-rest",
+  "frente": "Métodos idempotentes",
+  "verso": "GET, HEAD, OPTIONS, TRACE, PUT e DELETE"
+ },
+ {
+  "id": "fc-web-apis-http-rest-02",
+  "materia": "web-apis",
+  "topico": "http-rest",
+  "frente": "201 x 204",
+  "verso": "201: criado. 204: sucesso sem conteúdo"
+ },
+ {
+  "id": "fc-web-apis-autenticacao-01",
+  "materia": "web-apis",
+  "topico": "autenticacao",
+  "frente": "JWT assinado esconde o conteúdo?",
+  "verso": "Não. Só garante integridade"
+ },
+ {
+  "id": "fc-web-apis-pdpj-spring-01",
+  "materia": "web-apis",
+  "topico": "pdpj-spring",
+  "frente": "Eureka",
+  "verso": "Registro e descoberta de serviços"
+ },
+ {
+  "id": "fc-web-apis-integracao-01",
+  "materia": "web-apis",
+  "topico": "integracao",
+  "frente": "Webhook x polling",
+  "verso": "Webhook avisa quando há evento; polling pergunta periodicamente"
+ }
+]

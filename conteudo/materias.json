@@ -1,34 +1,535 @@
 {
-  "observacao": "origem: 'TRF4-2025' = consta no Edital 01/2025 do TRF4 para Análise de Sistemas; 'minha-lista' = pedido pelo usuário. Edital do TRT-12: pendente de conferência.",
-  "materias": [
+ "observacao": "trt12 e trf4 indicam o grupo em cada prova, conforme o Edital TRT-12 001/2023 (cópia de terceiro) e o Edital TRF4 01/2025 (Análise de Sistemas). Banco de dados e outros temas fora do edital do TRF4 ficam só no TRT-12.",
+ "materias": [
+  {
+   "id": "portugues",
+   "nome": "Português",
+   "concursos": {
+    "trt12": "gerais",
+    "trf4": "gerais"
+   },
+   "topicos": [
     {
-      "id": "banco-de-dados",
-      "nome": "Banco de dados",
-      "arquivo": "questoes/banco-de-dados.json",
-      "origem": ["minha-lista"],
-      "topicos": [
-        { "id": "modelo-er", "nome": "Modelo ER" },
-        { "id": "normalizacao", "nome": "Normalização" },
-        { "id": "sql-consultas", "nome": "SQL: consultas" },
-        { "id": "sql-juncoes", "nome": "SQL: junções" },
-        { "id": "sql-agregacao", "nome": "SQL: agregação" },
-        { "id": "ddl-restricoes", "nome": "DDL e restrições" },
-        { "id": "transacoes", "nome": "Transações" }
-      ]
+     "id": "interpretacao",
+     "nome": "Interpretação de texto"
     },
     {
-      "id": "portugues",
-      "nome": "Português",
-      "arquivo": "questoes/portugues.json",
-      "origem": ["minha-lista", "TRF4-2025"],
-      "topicos": [
-        { "id": "interpretacao", "nome": "Interpretação de texto" },
-        { "id": "morfologia", "nome": "Morfologia" },
-        { "id": "sintaxe", "nome": "Sintaxe" },
-        { "id": "pontuacao", "nome": "Pontuação" },
-        { "id": "concordancia", "nome": "Concordância" },
-        { "id": "crase-regencia", "nome": "Crase e regência" }
-      ]
+     "id": "morfologia",
+     "nome": "Morfologia"
+    },
+    {
+     "id": "sintaxe",
+     "nome": "Sintaxe"
+    },
+    {
+     "id": "pontuacao",
+     "nome": "Pontuação"
+    },
+    {
+     "id": "concordancia",
+     "nome": "Concordância"
+    },
+    {
+     "id": "crase-regencia",
+     "nome": "Crase e regência"
     }
-  ]
+   ]
+  },
+  {
+   "id": "raciocinio-logico",
+   "nome": "Raciocínio lógico e matemática",
+   "concursos": {
+    "trt12": "gerais",
+    "trf4": null
+   },
+   "topicos": [
+    {
+     "id": "proposicoes",
+     "nome": "Proposições"
+    },
+    {
+     "id": "argumentacao",
+     "nome": "Argumentação"
+    },
+    {
+     "id": "sequencias",
+     "nome": "Sequências e calendário"
+    },
+    {
+     "id": "numeros",
+     "nome": "Números e frações"
+    },
+    {
+     "id": "proporcao",
+     "nome": "Razão e proporção"
+    },
+    {
+     "id": "porcentagem",
+     "nome": "Porcentagem"
+    },
+    {
+     "id": "estatistica",
+     "nome": "Estatística"
+    },
+    {
+     "id": "contagem",
+     "nome": "Contagem e probabilidade"
+    }
+   ]
+  },
+  {
+   "id": "legislacao-servidor",
+   "nome": "Servidor público e direito administrativo",
+   "concursos": {
+    "trt12": "gerais",
+    "trf4": "gerais"
+   },
+   "topicos": [
+    {
+     "id": "lei-8112",
+     "nome": "Lei 8.112/1990"
+    },
+    {
+     "id": "constituicao",
+     "nome": "Constituição, arts. 37 e 41",
+     "concursos": {
+      "trt12": null,
+      "trf4": "gerais"
+     }
+    },
+    {
+     "id": "processo-9784",
+     "nome": "Lei 9.784/1999",
+     "concursos": {
+      "trt12": null,
+      "trf4": "gerais"
+     }
+    },
+    {
+     "id": "licitacoes",
+     "nome": "Licitações (Lei 14.133)",
+     "concursos": {
+      "trt12": null,
+      "trf4": "gerais"
+     }
+    },
+    {
+     "id": "improbidade",
+     "nome": "Improbidade (Lei 8.429)",
+     "concursos": {
+      "trt12": null,
+      "trf4": "gerais"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cidadania",
+   "nome": "Inclusão, sustentabilidade, LGPD e IA no Judiciário",
+   "concursos": {
+    "trt12": null,
+    "trf4": "gerais"
+   },
+   "topicos": [
+    {
+     "id": "pcd",
+     "nome": "Pessoas com deficiência"
+    },
+    {
+     "id": "sustentabilidade",
+     "nome": "Sustentabilidade (CNJ 400)",
+     "concursos": {
+      "trt12": "gerais",
+      "trf4": "gerais"
+     }
+    },
+    {
+     "id": "ia-judiciario",
+     "nome": "IA no Judiciário (CNJ 615)"
+    },
+    {
+     "id": "lgpd",
+     "nome": "LGPD",
+     "concursos": {
+      "trt12": null,
+      "trf4": "especificos"
+     }
+    },
+    {
+     "id": "inovacao",
+     "nome": "Inovação e design thinking",
+     "concursos": {
+      "trt12": null,
+      "trf4": "gerais"
+     }
+    }
+   ]
+  },
+  {
+   "id": "banco-de-dados",
+   "nome": "Banco de dados",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": null
+   },
+   "topicos": [
+    {
+     "id": "modelo-er",
+     "nome": "Modelo ER"
+    },
+    {
+     "id": "normalizacao",
+     "nome": "Normalização"
+    },
+    {
+     "id": "sql-consultas",
+     "nome": "SQL: consultas"
+    },
+    {
+     "id": "sql-juncoes",
+     "nome": "SQL: junções"
+    },
+    {
+     "id": "sql-agregacao",
+     "nome": "SQL: agregação"
+    },
+    {
+     "id": "ddl-restricoes",
+     "nome": "DDL e restrições"
+    },
+    {
+     "id": "transacoes",
+     "nome": "Transações"
+    },
+    {
+     "id": "plsql-sgbd",
+     "nome": "PL/SQL, Oracle e MySQL"
+    }
+   ]
+  },
+  {
+   "id": "programacao",
+   "nome": "Programação",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": "especificos"
+   },
+   "topicos": [
+    {
+     "id": "logica",
+     "nome": "Algoritmos e complexidade"
+    },
+    {
+     "id": "estruturas",
+     "nome": "Estruturas de dados"
+    },
+    {
+     "id": "java",
+     "nome": "Java"
+    },
+    {
+     "id": "python",
+     "nome": "Python"
+    },
+    {
+     "id": "javascript",
+     "nome": "JavaScript e TypeScript"
+    },
+    {
+     "id": "php",
+     "nome": "PHP",
+     "concursos": {
+      "trt12": "especificos",
+      "trf4": null
+     }
+    },
+    {
+     "id": "csharp",
+     "nome": "C# e .NET",
+     "concursos": {
+      "trt12": "especificos",
+      "trf4": null
+     }
+    },
+    {
+     "id": "linguagem-c",
+     "nome": "Linguagem C",
+     "concursos": {
+      "trt12": "especificos",
+      "trf4": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "web-apis",
+   "nome": "Web, APIs e PDPJ-Br",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": "especificos"
+   },
+   "topicos": [
+    {
+     "id": "http-rest",
+     "nome": "HTTP e REST"
+    },
+    {
+     "id": "autenticacao",
+     "nome": "Autenticação"
+    },
+    {
+     "id": "pdpj-spring",
+     "nome": "Microsserviços, Spring e PDPJ-Br"
+    },
+    {
+     "id": "integracao",
+     "nome": "Integração e mensageria"
+    },
+    {
+     "id": "front",
+     "nome": "Front-end e formatos"
+    }
+   ]
+  },
+  {
+   "id": "eng-software",
+   "nome": "Engenharia de software",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": "especificos"
+   },
+   "topicos": [
+    {
+     "id": "processos",
+     "nome": "Processos"
+    },
+    {
+     "id": "ageis",
+     "nome": "Métodos ágeis"
+    },
+    {
+     "id": "requisitos",
+     "nome": "Requisitos"
+    },
+    {
+     "id": "modelagem",
+     "nome": "UML e BPMN"
+    },
+    {
+     "id": "padroes",
+     "nome": "Padrões e arquitetura"
+    },
+    {
+     "id": "testes",
+     "nome": "Testes"
+    },
+    {
+     "id": "qualidade",
+     "nome": "Qualidade (CMMI, MPS)"
+    },
+    {
+     "id": "apf",
+     "nome": "Pontos de função",
+     "concursos": {
+      "trt12": null,
+      "trf4": "especificos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "governanca",
+   "nome": "Governança de TI",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": null
+   },
+   "topicos": [
+    {
+     "id": "itil",
+     "nome": "ITIL 4"
+    },
+    {
+     "id": "cobit",
+     "nome": "COBIT 2019"
+    },
+    {
+     "id": "pmbok",
+     "nome": "PMBOK e projetos"
+    }
+   ]
+  },
+  {
+   "id": "redes",
+   "nome": "Redes de computadores",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": "especificos"
+   },
+   "topicos": [
+    {
+     "id": "modelos",
+     "nome": "OSI e TCP/IP"
+    },
+    {
+     "id": "enderecamento",
+     "nome": "Endereçamento IP"
+    },
+    {
+     "id": "protocolos",
+     "nome": "Protocolos"
+    },
+    {
+     "id": "equipamentos",
+     "nome": "Equipamentos e roteamento"
+    },
+    {
+     "id": "gerencia",
+     "nome": "Gerência, QoS e VoIP"
+    },
+    {
+     "id": "meios",
+     "nome": "Cabeamento, fibra, Wi-Fi e MPLS",
+     "concursos": {
+      "trt12": "especificos",
+      "trf4": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "sistemas-operacionais",
+   "nome": "Sistemas operacionais",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": null
+   },
+   "topicos": [
+    {
+     "id": "conceitos",
+     "nome": "Processos e deadlock"
+    },
+    {
+     "id": "memoria",
+     "nome": "Memória"
+    },
+    {
+     "id": "linux",
+     "nome": "Linux"
+    },
+    {
+     "id": "windows",
+     "nome": "Windows Server"
+    }
+   ]
+  },
+  {
+   "id": "seguranca",
+   "nome": "Segurança da informação",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": "especificos"
+   },
+   "topicos": [
+    {
+     "id": "principios",
+     "nome": "Princípios"
+    },
+    {
+     "id": "criptografia",
+     "nome": "Criptografia"
+    },
+    {
+     "id": "normas",
+     "nome": "ISO 27000"
+    },
+    {
+     "id": "ataques",
+     "nome": "Ataques e OWASP"
+    },
+    {
+     "id": "protecao",
+     "nome": "Proteção de redes"
+    }
+   ]
+  },
+  {
+   "id": "devops-nuvem",
+   "nome": "DevOps, contêineres e nuvem",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": "especificos"
+   },
+   "topicos": [
+    {
+     "id": "git-cicd",
+     "nome": "Git e CI/CD"
+    },
+    {
+     "id": "conteineres",
+     "nome": "Docker e Kubernetes"
+    },
+    {
+     "id": "observabilidade",
+     "nome": "Monitoramento e logs"
+    },
+    {
+     "id": "nuvem",
+     "nome": "Computação em nuvem",
+     "concursos": {
+      "trt12": null,
+      "trf4": "especificos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciencia-dados-ia",
+   "nome": "Ciência de dados e IA",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": "especificos"
+   },
+   "topicos": [
+    {
+     "id": "aprendizado",
+     "nome": "Aprendizado de máquina"
+    },
+    {
+     "id": "metricas",
+     "nome": "Avaliação de modelos"
+    },
+    {
+     "id": "bi",
+     "nome": "BI e data warehouse",
+     "concursos": {
+      "trt12": "especificos",
+      "trf4": null
+     }
+    },
+    {
+     "id": "llm",
+     "nome": "IA generativa"
+    }
+   ]
+  },
+  {
+   "id": "ingles-tecnico",
+   "nome": "Inglês técnico",
+   "concursos": {
+    "trt12": "especificos",
+    "trf4": "especificos"
+   },
+   "topicos": [
+    {
+     "id": "leitura",
+     "nome": "Leitura"
+    },
+    {
+     "id": "vocabulario",
+     "nome": "Vocabulário"
+    }
+   ]
+  }
+ ]
 }

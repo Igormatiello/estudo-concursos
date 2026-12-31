@@ -1,0 +1,72 @@
+[
+ {
+  "id": "fc-programacao-logica-01",
+  "materia": "programacao",
+  "topico": "logica",
+  "frente": "Busca binária: custo e requisito",
+  "verso": "O(log n); exige dados ordenados"
+ },
+ {
+  "id": "fc-programacao-estruturas-01",
+  "materia": "programacao",
+  "topico": "estruturas",
+  "frente": "LIFO e FIFO",
+  "verso": "LIFO: pilha. FIFO: fila"
+ },
+ {
+  "id": "fc-programacao-java-01",
+  "materia": "programacao",
+  "topico": "java",
+  "frente": "Sobrescrita x sobrecarga",
+  "verso": "Sobrescrita: mesma assinatura na subclasse. Sobrecarga: mesmo nome, parâmetros diferentes"
+ },
+ {
+  "id": "fc-programacao-java-02",
+  "materia": "programacao",
+  "topico": "java",
+  "frente": "Checked exception",
+  "verso": "Deve ser capturada ou declarada com throws"
+ },
+ {
+  "id": "fc-programacao-python-01",
+  "materia": "programacao",
+  "topico": "python",
+  "frente": "x[1:3]",
+  "verso": "Elementos de índice 1 e 2"
+ },
+ {
+  "id": "fc-programacao-php-01",
+  "materia": "programacao",
+  "topico": "php",
+  "frente": "== x === no PHP",
+  "verso": "== converte tipos; === compara tipo e valor"
+ },
+ {
+  "id": "fc-programacao-csharp-01",
+  "materia": "programacao",
+  "topico": "csharp",
+  "frente": "Tipos de valor em C#",
+  "verso": "struct e enum (além dos numéricos, bool e char)"
+ },
+ {
+  "id": "fc-programacao-javascript-01",
+  "materia": "programacao",
+  "topico": "javascript",
+  "frente": "typeof null",
+  "verso": "\"object\""
+ },
+ {
+  "id": "fc-programacao-linguagem-c-01",
+  "materia": "programacao",
+  "topico": "linguagem-c",
+  "frente": "Operador &",
+  "verso": "endereço de"
+ },
+ {
+  "id": "fc-programacao-linguagem-c-02",
+  "materia": "programacao",
+  "topico": "linguagem-c",
+  "frente": "Operador *",
+  "verso": "valor apontado"
+ }
+]

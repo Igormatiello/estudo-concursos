@@ -1,0 +1,58 @@
+[
+ {
+  "id": "fc-cidadania-lgpd-01",
+  "materia": "cidadania",
+  "topico": "lgpd",
+  "frente": "Controlador x operador",
+  "verso": "Controlador decide sobre o tratamento; operador trata em nome dele"
+ },
+ {
+  "id": "fc-cidadania-lgpd-02",
+  "materia": "cidadania",
+  "topico": "lgpd",
+  "frente": "Dado sensível (exemplos)",
+  "verso": "Saúde, biometria, genética, religião, opinião política, origem racial, vida sexual, filiação sindical"
+ },
+ {
+  "id": "fc-cidadania-lgpd-03",
+  "materia": "cidadania",
+  "topico": "lgpd",
+  "frente": "Princípio da necessidade",
+  "verso": "Tratar o mínimo necessário à finalidade"
+ },
+ {
+  "id": "fc-cidadania-ia-judiciario-01",
+  "materia": "cidadania",
+  "topico": "ia-judiciario",
+  "frente": "Norma vigente de IA no Judiciário",
+  "verso": "Resolução CNJ 615/2025 (revogou a 332/2020)"
+ },
+ {
+  "id": "fc-cidadania-pcd-01",
+  "materia": "cidadania",
+  "topico": "pcd",
+  "frente": "Desenho universal",
+  "verso": "Usável por todas as pessoas sem adaptação ou projeto específico"
+ },
+ {
+  "id": "fc-cidadania-sustentabilidade-01",
+  "materia": "cidadania",
+  "topico": "sustentabilidade",
+  "frente": "PLS",
+  "verso": "Plano de Logística Sustentável (Res. CNJ 400/2021)"
+ },
+ {
+  "id": "fc-cidadania-inovacao-01",
+  "materia": "cidadania",
+  "topico": "inovacao",
+  "frente": "Primeira etapa do design thinking",
+  "verso": "empatia"
+ },
+ {
+  "id": "fc-cidadania-inovacao-02",
+  "materia": "cidadania",
+  "topico": "inovacao",
+  "frente": "Inovação aberta",
+  "verso": "ideias internas e externas"
+ }
+]

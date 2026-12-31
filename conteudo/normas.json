@@ -1,14 +1,5 @@
 [
-  {
-    "tema": "Inteligência artificial no Poder Judiciário",
-    "vigente": "Resolução CNJ nº 615/2025 (11/03/2025)",
-    "citadaNoEdital": "Resolução CNJ nº 332/2020 (Edital TRF4 01/2025)",
-    "nota": "A 615/2025 revogou a 332/2020. Estudar pela 615/2025.",
-    "revisao": "nao-revisada",
-    "motivo": "Confirmado só em fontes secundárias: o portal atos.cnj.jus.br recusou a leitura automática.",
-    "fontes": [
-      { "titulo": "Revista do TRF3", "url": "https://revista.trf3.jus.br/index.php/rtrf3/article/download/742/700", "consultadoEm": "2026-12-30" },
-      { "titulo": "Texto oficial da Resolução 615 (não lido)", "url": "https://atos.cnj.jus.br/atos/detalhar/6001" }
-    ]
-  }
+ { "tema": "Inteligência artificial no Poder Judiciário", "vigente": "Resolução CNJ nº 615/2025", "citadaNoEdital": "Resolução CNJ nº 332/2020 (Edital TRF4 01/2025)",
+   "nota": "O art. 46 da 615 revoga a 332. Estude pela 615.", "revisao": "conferida",
+   "fontes": [ { "titulo": "Resolução CNJ 615/2025", "url": "https://atos.cnj.jus.br/atos/detalhar/6001", "consultadoEm": "2026-12-30" } ] }
 ]

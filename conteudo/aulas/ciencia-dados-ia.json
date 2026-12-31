@@ -1,0 +1,84 @@
+[
+ {
+  "id": "aula-ciencia-dados-ia-aprendizado-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "aprendizado",
+  "titulo": "Aprendizado de máquina",
+  "minutos": 7,
+  "texto": [
+   "Supervisionado usa rótulos (classificação e regressão); não supervisionado não usa (agrupamento, associação). Overfitting é decorar o treino."
+  ],
+  "exemplo": "Prever a classe de um processo é classificação; agrupar processos parecidos é clustering.",
+  "pontos": [
+   "Separe treino e teste."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-ciencia-dados-ia-metricas-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "metricas",
+  "titulo": "Precisão, recall e F1",
+  "minutos": 7,
+  "texto": [
+   "Precisão: dos que marquei, quantos acertei. Recall: dos que existiam, quantos achei. F1 é a média harmônica."
+  ],
+  "exemplo": "Precisão 0,8 e recall 0,5 dão F1 de cerca de 0,62.",
+  "pontos": [
+   "Classe rara: acurácia engana."
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do scikit-learn, avaliação de modelos",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-ciencia-dados-ia-llm-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "llm",
+  "titulo": "IA generativa e RAG",
+  "minutos": 6,
+  "texto": [
+   "Modelos de linguagem de larga escala geram texto provável, não necessariamente verdadeiro. RAG dá ao modelo trechos recuperados de uma base. Agentes usam ferramentas para executar tarefas."
+  ],
+  "exemplo": "Assistente que responde citando o regimento recuperado da base.",
+  "pontos": [
+   "Riscos: alucinação, viés, vazamento de dados."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-ciencia-dados-ia-bi-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "bi",
+  "titulo": "Data warehouse e OLAP",
+  "minutos": 6,
+  "texto": [
+   "O DW integra dados históricos via ETL. No esquema estrela, fatos têm medidas e dimensões dão contexto. OLAP: drill-down, roll-up, slice, dice, pivot."
+  ],
+  "exemplo": "Fato: processos julgados. Dimensões: tempo, vara, classe.",
+  "pontos": [
+   "Drill-down detalha; roll-up resume."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "id": "aula-devops-nuvem-git-cicd-01",
+  "materia": "devops-nuvem",
+  "topico": "git-cicd",
+  "titulo": "Git e CI/CD",
+  "minutos": 7,
+  "texto": [
+   "Branches isolam trabalho; merge junta. Integração contínua integra e testa cada mudança; entrega contínua mantém pronto para implantar."
+  ],
+  "exemplo": "Um push dispara o pipeline: compilar, testar, analisar segurança e publicar.",
+  "pontos": [
+   "DevSecOps coloca segurança no pipeline."
+  ],
+  "fontes": [
+   {
+    "titulo": "Pro Git, branches e merge",
+    "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-devops-nuvem-conteineres-01",
+  "materia": "devops-nuvem",
+  "topico": "conteineres",
+  "titulo": "Docker e Kubernetes",
+  "minutos": 9,
+  "texto": [
+   "Imagem é o modelo; contêiner é a execução. No Kubernetes, Pod é a menor unidade; Deployment gerencia réplicas e atualizações; Service dá endereço estável."
+  ],
+  "exemplo": "Três réplicas num Deployment: se um Pod cai, outro é criado.",
+  "pontos": [
+   "Contêiner compartilha o kernel."
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Docker, visão geral",
+    "url": "https://docs.docker.com/get-started/docker-overview/",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-devops-nuvem-observabilidade-01",
+  "materia": "devops-nuvem",
+  "topico": "observabilidade",
+  "titulo": "Métricas e logs",
+  "minutos": 6,
+  "texto": [
+   "Zabbix e Prometheus monitoram métricas; Grafana desenha painéis; Elasticsearch, Logstash e Kibana tratam logs."
+  ],
+  "exemplo": "Alerta quando a fila de uma aplicação passa de um limite.",
+  "pontos": [
+   "Prometheus usa pull."
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Prometheus",
+    "url": "https://prometheus.io/docs/introduction/overview/",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-devops-nuvem-nuvem-01",
+  "materia": "devops-nuvem",
+  "topico": "nuvem",
+  "titulo": "Nuvem segundo o NIST",
+  "minutos": 6,
+  "texto": [
+   "Cinco características, três modelos de serviço (SaaS, PaaS, IaaS) e quatro de implantação."
+  ],
+  "exemplo": "Máquina virtual alugada é IaaS; e-mail no navegador é SaaS.",
+  "pontos": [
+   "5 características, 3 serviços, 4 implantações."
+  ],
+  "fontes": [
+   {
+    "titulo": "NIST SP 800-145",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

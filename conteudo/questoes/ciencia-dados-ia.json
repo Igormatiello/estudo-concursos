@@ -1,0 +1,399 @@
+[
+ {
+  "id": "ciencia-dados-ia-aprendizado-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "aprendizado",
+  "dificuldade": 1,
+  "enunciado": "No aprendizado supervisionado:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "o modelo é treinado com exemplos rotulados.",
+    "correta": true,
+    "porque": "Aprende a relação entre entrada e rótulo."
+   },
+   {
+    "texto": "não há dados de treinamento.",
+    "correta": false,
+    "porque": "Há."
+   },
+   {
+    "texto": "os dados não têm rótulos.",
+    "correta": false,
+    "porque": "É o não supervisionado."
+   },
+   {
+    "texto": "o modelo só agrupa registros.",
+    "correta": false,
+    "porque": "Agrupamento é não supervisionado."
+   },
+   {
+    "texto": "não é possível medir o erro.",
+    "correta": false,
+    "porque": "Mede-se contra os rótulos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ciencia-dados-ia-aprendizado-02",
+  "materia": "ciencia-dados-ia",
+  "topico": "aprendizado",
+  "dificuldade": 2,
+  "enunciado": "Agrupamento (clustering) com k-means exige que os dados de treinamento tenham rótulos.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "É técnica não supervisionada: forma grupos sem rótulos.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "ciencia-dados-ia-aprendizado-03",
+  "materia": "ciencia-dados-ia",
+  "topico": "aprendizado",
+  "dificuldade": 2,
+  "enunciado": "Um modelo com desempenho excelente no treino e ruim em dados novos apresenta:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "overfitting.",
+    "correta": true,
+    "porque": "Decorou o treino e não generaliza."
+   },
+   {
+    "texto": "underfitting.",
+    "correta": false,
+    "porque": "Iria mal também no treino."
+   },
+   {
+    "texto": "balanceamento.",
+    "correta": false,
+    "porque": "Trata proporção de classes."
+   },
+   {
+    "texto": "normalização.",
+    "correta": false,
+    "porque": "É pré-processamento."
+   },
+   {
+    "texto": "regularização excessiva.",
+    "correta": false,
+    "porque": "Tende a underfitting."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ciencia-dados-ia-metricas-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "metricas",
+  "dificuldade": 2,
+  "enunciado": "Um classificador marcou 10 processos como urgentes; 8 eram de fato urgentes. Havia 16 urgentes no total. A precisão e o recall são:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "0,8 e 0,5",
+    "correta": true,
+    "porque": "Precisão 8/10; recall 8/16."
+   },
+   {
+    "texto": "0,5 e 0,8",
+    "correta": false,
+    "porque": "Invertidos."
+   },
+   {
+    "texto": "0,8 e 0,8",
+    "correta": false,
+    "porque": "O recall considera os 16."
+   },
+   {
+    "texto": "0,5 e 0,5",
+    "correta": false,
+    "porque": "A precisão considera os 10 marcados."
+   },
+   {
+    "texto": "1,0 e 0,5",
+    "correta": false,
+    "porque": "Houve dois falsos positivos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "ciencia-dados-ia-metricas-02",
+  "materia": "ciencia-dados-ia",
+  "topico": "metricas",
+  "dificuldade": 2,
+  "enunciado": "O F1-score é a média aritmética simples entre precisão e recall.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "É a média harmônica: F1 = 2PR/(P+R).",
+  "fontes": [
+   {
+    "titulo": "Documentação do scikit-learn, avaliação de modelos",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "ciencia-dados-ia-metricas-03",
+  "materia": "ciencia-dados-ia",
+  "topico": "metricas",
+  "dificuldade": 2,
+  "enunciado": "Em uma base com 99% de uma classe, a acurácia alta basta para afirmar que o modelo é bom.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Prever sempre a classe majoritária já daria 99%.",
+  "fontes": [
+   {
+    "titulo": "Documentação do scikit-learn, avaliação de modelos",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "ciencia-dados-ia-bi-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "bi",
+  "dificuldade": 2,
+  "enunciado": "No modelo dimensional em estrela, a tabela central que guarda as medidas é a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "tabela fato.",
+    "correta": true,
+    "porque": "Liga-se às dimensões."
+   },
+   {
+    "texto": "tabela dimensão.",
+    "correta": false,
+    "porque": "Descreve o contexto."
+   },
+   {
+    "texto": "tabela temporária.",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "visão materializada.",
+    "correta": false,
+    "porque": "É recurso do banco."
+   },
+   {
+    "texto": "tabela de auditoria.",
+    "correta": false,
+    "porque": "Sem relação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ciencia-dados-ia-bi-02",
+  "materia": "ciencia-dados-ia",
+  "topico": "bi",
+  "dificuldade": 2,
+  "enunciado": "ETL significa extrair, transformar e carregar dados.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Alimenta o data warehouse.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ciencia-dados-ia-bi-03",
+  "materia": "ciencia-dados-ia",
+  "topico": "bi",
+  "dificuldade": 2,
+  "enunciado": "A operação OLAP que parte de um resumo para um nível mais detalhado é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "drill-down.",
+    "correta": true,
+    "porque": "Desce na hierarquia."
+   },
+   {
+    "texto": "roll-up.",
+    "correta": false,
+    "porque": "Agrega."
+   },
+   {
+    "texto": "slice.",
+    "correta": false,
+    "porque": "Fixa uma dimensão."
+   },
+   {
+    "texto": "dice.",
+    "correta": false,
+    "porque": "Recorta um subcubo."
+   },
+   {
+    "texto": "pivot.",
+    "correta": false,
+    "porque": "Gira os eixos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ciencia-dados-ia-llm-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "llm",
+  "dificuldade": 2,
+  "enunciado": "Em modelos de linguagem, \"alucinação\" é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "gerar informação plausível, mas falsa ou sem base.",
+    "correta": true,
+    "porque": "Por isso há revisão humana."
+   },
+   {
+    "texto": "falta de memória no servidor.",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "um ataque de rede.",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "compressão do modelo.",
+    "correta": false,
+    "porque": "É quantização ou poda."
+   },
+   {
+    "texto": "o ajuste fino.",
+    "correta": false,
+    "porque": "É fine-tuning."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ciencia-dados-ia-llm-02",
+  "materia": "ciencia-dados-ia",
+  "topico": "llm",
+  "dificuldade": 2,
+  "enunciado": "RAG combina a busca de documentos relevantes com a geração de texto pelo modelo.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "O contexto recuperado fundamenta a resposta, sem retreinar o modelo.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ciencia-dados-ia-aprendizado-04",
+  "materia": "ciencia-dados-ia",
+  "topico": "aprendizado",
+  "dificuldade": 2,
+  "enunciado": "MLOps refere-se a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "práticas para levar modelos à produção e mantê-los com automação e monitoramento.",
+    "correta": true,
+    "porque": "Estende CI/CD a dados e modelos."
+   },
+   {
+    "texto": "um algoritmo de agrupamento.",
+    "correta": false,
+    "porque": "Não é algoritmo."
+   },
+   {
+    "texto": "uma métrica de classificação.",
+    "correta": false,
+    "porque": "Não é métrica."
+   },
+   {
+    "texto": "um banco de dados vetorial.",
+    "correta": false,
+    "porque": "Não é banco."
+   },
+   {
+    "texto": "o rotulamento manual dos dados.",
+    "correta": false,
+    "porque": "É só uma etapa possível."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

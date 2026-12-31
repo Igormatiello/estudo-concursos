@@ -1,0 +1,483 @@
+[
+ {
+  "id": "sistemas-operacionais-conceitos-01",
+  "materia": "sistemas-operacionais",
+  "topico": "conceitos",
+  "dificuldade": 1,
+  "enunciado": "Deadlock é a situação em que:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "processos esperam indefinidamente por recursos retidos uns pelos outros.",
+    "correta": true,
+    "porque": "Há espera circular."
+   },
+   {
+    "texto": "um processo usa toda a CPU.",
+    "correta": false,
+    "porque": "Isso não bloqueia os demais de forma circular."
+   },
+   {
+    "texto": "a memória é paginada.",
+    "correta": false,
+    "porque": "É gerência de memória."
+   },
+   {
+    "texto": "um processo termina com erro.",
+    "correta": false,
+    "porque": "Não é impasse."
+   },
+   {
+    "texto": "há mais processos que núcleos.",
+    "correta": false,
+    "porque": "É situação normal."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-conceitos-02",
+  "materia": "sistemas-operacionais",
+  "topico": "conceitos",
+  "dificuldade": 2,
+  "enunciado": "Para ocorrer deadlock são necessárias: exclusão mútua, posse e espera, não preempção e espera circular.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "São as quatro condições de Coffman.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-conceitos-03",
+  "materia": "sistemas-operacionais",
+  "topico": "conceitos",
+  "dificuldade": 2,
+  "enunciado": "Starvation ocorre quando um processo é continuamente preterido e não obtém o recurso de que precisa.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Difere do deadlock: o sistema progride, mas o processo não.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-conceitos-04",
+  "materia": "sistemas-operacionais",
+  "topico": "conceitos",
+  "dificuldade": 2,
+  "enunciado": "Threads de um mesmo processo compartilham:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "o espaço de endereçamento.",
+    "correta": true,
+    "porque": "Cada uma tem sua pilha e registradores."
+   },
+   {
+    "texto": "os registradores.",
+    "correta": false,
+    "porque": "São próprios de cada thread."
+   },
+   {
+    "texto": "o contador de programa.",
+    "correta": false,
+    "porque": "Cada uma tem o seu."
+   },
+   {
+    "texto": "a pilha.",
+    "correta": false,
+    "porque": "Cada thread tem a sua."
+   },
+   {
+    "texto": "nada.",
+    "correta": false,
+    "porque": "Compartilham memória e recursos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-memoria-01",
+  "materia": "sistemas-operacionais",
+  "topico": "memoria",
+  "dificuldade": 2,
+  "enunciado": "Uma falta de página (page fault) ocorre quando:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "a página referenciada não está na memória principal.",
+    "correta": true,
+    "porque": "O sistema a traz do disco."
+   },
+   {
+    "texto": "o disco está cheio.",
+    "correta": false,
+    "porque": "Não é a definição."
+   },
+   {
+    "texto": "o processo termina.",
+    "correta": false,
+    "porque": "Não é a definição."
+   },
+   {
+    "texto": "há deadlock.",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "a cache do navegador expira.",
+    "correta": false,
+    "porque": "Sem relação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-memoria-02",
+  "materia": "sistemas-operacionais",
+  "topico": "memoria",
+  "dificuldade": 2,
+  "enunciado": "A paginação divide a memória em blocos de tamanho variável, o que gera fragmentação externa.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Isso descreve a segmentação. A paginação usa blocos de tamanho fixo.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "sistemas-operacionais-linux-01",
+  "materia": "sistemas-operacionais",
+  "topico": "linux",
+  "dificuldade": 1,
+  "enunciado": "No Linux, o comando chmod 640 arquivo concede:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "leitura e escrita ao dono, leitura ao grupo e nada aos demais.",
+    "correta": true,
+    "porque": "6 = 4+2; 4 = leitura; 0 = nada."
+   },
+   {
+    "texto": "tudo ao dono e leitura aos demais.",
+    "correta": false,
+    "porque": "Seria 744."
+   },
+   {
+    "texto": "leitura a todos.",
+    "correta": false,
+    "porque": "Seria 444."
+   },
+   {
+    "texto": "execução ao grupo.",
+    "correta": false,
+    "porque": "O 4 é só leitura."
+   },
+   {
+    "texto": "escrita a todos.",
+    "correta": false,
+    "porque": "Seria 222 ou 666."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual do Linux, chmod",
+    "url": "https://man7.org/linux/man-pages/man1/chmod.1.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-linux-02",
+  "materia": "sistemas-operacionais",
+  "topico": "linux",
+  "dificuldade": 2,
+  "enunciado": "Um processo pode capturar o sinal SIGKILL para salvar o trabalho antes de encerrar.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "SIGKILL não pode ser capturado, bloqueado nem ignorado. Para encerramento tratável há o SIGTERM.",
+  "fontes": [
+   {
+    "titulo": "Manual do Linux, signal",
+    "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "sistemas-operacionais-linux-03",
+  "materia": "sistemas-operacionais",
+  "topico": "linux",
+  "dificuldade": 2,
+  "enunciado": "O comando usado para procurar linhas que casam com um padrão em arquivos é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "grep",
+    "correta": true,
+    "porque": "Filtra por expressão regular."
+   },
+   {
+    "texto": "find",
+    "correta": false,
+    "porque": "Procura arquivos, não linhas."
+   },
+   {
+    "texto": "ps",
+    "correta": false,
+    "porque": "Lista processos."
+   },
+   {
+    "texto": "df",
+    "correta": false,
+    "porque": "Mostra espaço em disco."
+   },
+   {
+    "texto": "tar",
+    "correta": false,
+    "porque": "Arquiva arquivos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-linux-04",
+  "materia": "sistemas-operacionais",
+  "topico": "linux",
+  "dificuldade": 2,
+  "enunciado": "Qual comando mostra o uso de espaço dos sistemas de arquivos montados?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "df",
+    "correta": true,
+    "porque": "Disk free."
+   },
+   {
+    "texto": "du",
+    "correta": false,
+    "porque": "Mede o tamanho de diretórios e arquivos."
+   },
+   {
+    "texto": "top",
+    "correta": false,
+    "porque": "Processos e CPU."
+   },
+   {
+    "texto": "ls",
+    "correta": false,
+    "porque": "Lista arquivos."
+   },
+   {
+    "texto": "ip",
+    "correta": false,
+    "porque": "Rede."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-windows-01",
+  "materia": "sistemas-operacionais",
+  "topico": "windows",
+  "dificuldade": 2,
+  "enunciado": "No Active Directory, a unidade que permite organizar objetos e aplicar políticas de grupo e delegação é a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Unidade Organizacional (OU).",
+    "correta": true,
+    "porque": "GPOs podem ser vinculadas a OUs."
+   },
+   {
+    "texto": "partição do disco.",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "porta lógica.",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "extensão de arquivo.",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "zona DHCP.",
+    "correta": false,
+    "porque": "Não é do diretório."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-windows-02",
+  "materia": "sistemas-operacionais",
+  "topico": "windows",
+  "dificuldade": 1,
+  "enunciado": "O WSUS serve para distribuir atualizações da Microsoft dentro da rede.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Windows Server Update Services.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-windows-03",
+  "materia": "sistemas-operacionais",
+  "topico": "windows",
+  "dificuldade": 2,
+  "enunciado": "No PowerShell, os comandos (cmdlets) trocam pelo pipeline:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "objetos.",
+    "correta": true,
+    "porque": "Não apenas texto, como nos shells Unix."
+   },
+   {
+    "texto": "somente texto.",
+    "correta": false,
+    "porque": "É o comportamento de shells tradicionais."
+   },
+   {
+    "texto": "somente números.",
+    "correta": false,
+    "porque": "Trafegam objetos de qualquer tipo."
+   },
+   {
+    "texto": "arquivos temporários.",
+    "correta": false,
+    "porque": "O pipeline é em memória."
+   },
+   {
+    "texto": "páginas HTML.",
+    "correta": false,
+    "porque": "Sem relação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "sistemas-operacionais-conceitos-05",
+  "materia": "sistemas-operacionais",
+  "topico": "conceitos",
+  "dificuldade": 3,
+  "enunciado": "Em um arranjo RAID 5 com quatro discos iguais de 2 TB, a capacidade útil é de:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "6 TB",
+    "correta": true,
+    "porque": "Perde-se o equivalente a um disco para a paridade."
+   },
+   {
+    "texto": "8 TB",
+    "correta": false,
+    "porque": "Seria o RAID 0."
+   },
+   {
+    "texto": "4 TB",
+    "correta": false,
+    "porque": "Seria o RAID 10."
+   },
+   {
+    "texto": "2 TB",
+    "correta": false,
+    "porque": "Seria espelhar os quatro."
+   },
+   {
+    "texto": "7 TB",
+    "correta": false,
+    "porque": "A paridade ocupa um disco inteiro."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

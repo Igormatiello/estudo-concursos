@@ -1,0 +1,37 @@
+[
+ {
+  "id": "fc-sistemas-operacionais-conceitos-01",
+  "materia": "sistemas-operacionais",
+  "topico": "conceitos",
+  "frente": "Condições de Coffman",
+  "verso": "Exclusão mútua, posse e espera, não preempção, espera circular"
+ },
+ {
+  "id": "fc-sistemas-operacionais-memoria-01",
+  "materia": "sistemas-operacionais",
+  "topico": "memoria",
+  "frente": "Page fault",
+  "verso": "Página referenciada não está na RAM"
+ },
+ {
+  "id": "fc-sistemas-operacionais-linux-01",
+  "materia": "sistemas-operacionais",
+  "topico": "linux",
+  "frente": "chmod 755",
+  "verso": "Dono rwx; grupo e outros r-x"
+ },
+ {
+  "id": "fc-sistemas-operacionais-linux-02",
+  "materia": "sistemas-operacionais",
+  "topico": "linux",
+  "frente": "df x du",
+  "verso": "df: sistemas de arquivos; du: diretórios"
+ },
+ {
+  "id": "fc-sistemas-operacionais-windows-01",
+  "materia": "sistemas-operacionais",
+  "topico": "windows",
+  "frente": "OU no AD",
+  "verso": "Organiza objetos e recebe GPOs"
+ }
+]

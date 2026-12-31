@@ -1,0 +1,438 @@
+[
+ {
+  "id": "governanca-itil-01",
+  "materia": "governanca",
+  "topico": "itil",
+  "dificuldade": 1,
+  "enunciado": "No ITIL 4, um incidente é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "uma interrupção não planejada de um serviço ou redução de sua qualidade.",
+    "correta": true,
+    "porque": "O foco é restaurar o serviço."
+   },
+   {
+    "texto": "a causa raiz de falhas.",
+    "correta": false,
+    "porque": "Aproxima-se de problema."
+   },
+   {
+    "texto": "qualquer pedido de um usuário.",
+    "correta": false,
+    "porque": "É requisição de serviço."
+   },
+   {
+    "texto": "uma mudança aprovada.",
+    "correta": false,
+    "porque": "É outra prática."
+   },
+   {
+    "texto": "um risco futuro.",
+    "correta": false,
+    "porque": "Ainda não ocorreu."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "ITIL 4 Foundation (publicação paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "governanca-itil-02",
+  "materia": "governanca",
+  "topico": "itil",
+  "dificuldade": 2,
+  "enunciado": "No ITIL 4, incidente é a causa raiz de um ou mais problemas.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "A relação é a inversa: problema é a causa, ou causa potencial, de incidentes.",
+  "fontes": [
+   {
+    "titulo": "ITIL 4 Foundation (publicação paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "governanca-itil-03",
+  "materia": "governanca",
+  "topico": "itil",
+  "dificuldade": 2,
+  "enunciado": "Qual é um dos princípios orientadores do ITIL 4?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Comece onde você está.",
+    "correta": true,
+    "porque": "São sete: foco no valor, comece onde está, progrida iterativamente, colabore e promova visibilidade, pense holisticamente, mantenha simples e prático, otimize e automatize."
+   },
+   {
+    "texto": "Refaça tudo do zero.",
+    "correta": false,
+    "porque": "Contraria o princípio."
+   },
+   {
+    "texto": "Automatize antes de entender.",
+    "correta": false,
+    "porque": "Primeiro otimiza."
+   },
+   {
+    "texto": "Evite feedback.",
+    "correta": false,
+    "porque": "A iteração depende dele."
+   },
+   {
+    "texto": "Centralize as decisões.",
+    "correta": false,
+    "porque": "Não é princípio."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "ITIL 4 Foundation (publicação paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "governanca-itil-04",
+  "materia": "governanca",
+  "topico": "itil",
+  "dificuldade": 2,
+  "enunciado": "O ITIL 4 organiza o Sistema de Valor de Serviço em torno da cadeia de valor de serviço.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "A cadeia tem planejar, melhorar, engajar, desenho e transição, obter/construir, entregar e suportar.",
+  "fontes": [
+   {
+    "titulo": "ITIL 4 Foundation (publicação paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "governanca-cobit-01",
+  "materia": "governanca",
+  "topico": "cobit",
+  "dificuldade": 2,
+  "enunciado": "O COBIT 2019 distingue governança de gestão. Cabe à governança:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "avaliar, direcionar e monitorar.",
+    "correta": true,
+    "porque": "É o domínio EDM."
+   },
+   {
+    "texto": "planejar, construir, executar e monitorar.",
+    "correta": false,
+    "porque": "É a gestão."
+   },
+   {
+    "texto": "programar os sistemas.",
+    "correta": false,
+    "porque": "Atividade operacional."
+   },
+   {
+    "texto": "atender o usuário no suporte.",
+    "correta": false,
+    "porque": "Operação."
+   },
+   {
+    "texto": "comprar equipamentos.",
+    "correta": false,
+    "porque": "Operação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "COBIT 2019 (ISACA, não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "governanca-cobit-02",
+  "materia": "governanca",
+  "topico": "cobit",
+  "dificuldade": 2,
+  "enunciado": "No COBIT 2019, o domínio APO é o domínio de governança.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "O domínio de governança é o EDM; APO (Alinhar, Planejar e Organizar) é de gestão.",
+  "fontes": [
+   {
+    "titulo": "COBIT 2019 (ISACA, não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "governanca-cobit-03",
+  "materia": "governanca",
+  "topico": "cobit",
+  "dificuldade": 2,
+  "enunciado": "O domínio do COBIT 2019 que trata de entrega, serviço e suporte é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "DSS.",
+    "correta": true,
+    "porque": "Deliver, Service and Support."
+   },
+   {
+    "texto": "BAI.",
+    "correta": false,
+    "porque": "Construir, adquirir e implementar."
+   },
+   {
+    "texto": "MEA.",
+    "correta": false,
+    "porque": "Monitorar, avaliar e analisar."
+   },
+   {
+    "texto": "EDM.",
+    "correta": false,
+    "porque": "Governança."
+   },
+   {
+    "texto": "APO.",
+    "correta": false,
+    "porque": "Alinhar e planejar."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "COBIT 2019 (ISACA, não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "governanca-pmbok-01",
+  "materia": "governanca",
+  "topico": "pmbok",
+  "dificuldade": 2,
+  "enunciado": "No Guia PMBOK 6ª edição, são grupos de processos:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "iniciação, planejamento, execução, monitoramento e controle, e encerramento.",
+    "correta": true,
+    "porque": "São os cinco."
+   },
+   {
+    "texto": "escopo, tempo, custo, qualidade e risco.",
+    "correta": false,
+    "porque": "São áreas de conhecimento."
+   },
+   {
+    "texto": "análise, projeto, código, teste e implantação.",
+    "correta": false,
+    "porque": "São fases de software."
+   },
+   {
+    "texto": "evitar, mitigar, transferir e aceitar.",
+    "correta": false,
+    "porque": "São respostas a riscos."
+   },
+   {
+    "texto": "planejar, fazer, checar e agir.",
+    "correta": false,
+    "porque": "É o PDCA."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Guia PMBOK (PMI, publicação paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "governanca-pmbok-02",
+  "materia": "governanca",
+  "topico": "pmbok",
+  "dificuldade": 2,
+  "enunciado": "No PMBOK 6, o caminho crítico é a sequência de atividades que determina a duração mínima do projeto.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Atraso nele atrasa o projeto.",
+  "fontes": [
+   {
+    "titulo": "Guia PMBOK (PMI, publicação paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "governanca-pmbok-03",
+  "materia": "governanca",
+  "topico": "pmbok",
+  "dificuldade": 2,
+  "enunciado": "A 7ª edição do PMBOK passou a se organizar em princípios e domínios de desempenho.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "O TRT-12 cita a 6ª edição; o TRF4, a 7ª no cargo de governança.",
+  "fontes": [
+   {
+    "titulo": "Guia PMBOK (PMI, publicação paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "governanca-pmbok-04",
+  "materia": "governanca",
+  "topico": "pmbok",
+  "dificuldade": 3,
+  "enunciado": "Um projeto tem valor agregado (EV) de 80 e custo real (AC) de 100. Isso indica:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "custo acima do orçado para o trabalho feito.",
+    "correta": true,
+    "porque": "IDC = EV/AC = 0,8, menor que 1."
+   },
+   {
+    "texto": "custo abaixo do orçado.",
+    "correta": false,
+    "porque": "Exigiria EV maior que AC."
+   },
+   {
+    "texto": "projeto adiantado.",
+    "correta": false,
+    "porque": "Prazo se mede comparando EV e PV."
+   },
+   {
+    "texto": "projeto concluído.",
+    "correta": false,
+    "porque": "Não há como saber."
+   },
+   {
+    "texto": "variação de custo positiva.",
+    "correta": false,
+    "porque": "VC = EV − AC = −20."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "governanca-itil-05",
+  "materia": "governanca",
+  "topico": "itil",
+  "dificuldade": 1,
+  "enunciado": "No ITIL 4, o acordo que define o nível de serviço esperado entre provedor e cliente é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "SLA",
+    "correta": true,
+    "porque": "Acordo de Nível de Serviço."
+   },
+   {
+    "texto": "ROI",
+    "correta": false,
+    "porque": "Retorno sobre investimento."
+   },
+   {
+    "texto": "TCO",
+    "correta": false,
+    "porque": "Custo total de propriedade."
+   },
+   {
+    "texto": "WBS",
+    "correta": false,
+    "porque": "Estrutura analítica do projeto."
+   },
+   {
+    "texto": "PDCA",
+    "correta": false,
+    "porque": "Ciclo de melhoria."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "governanca-cobit-04",
+  "materia": "governanca",
+  "topico": "cobit",
+  "dificuldade": 2,
+  "enunciado": "A norma internacional de governança corporativa de TI citada junto ao COBIT é a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "ISO/IEC 38500",
+    "correta": true,
+    "porque": "Trata de governança de TI."
+   },
+   {
+    "texto": "ISO/IEC 27005",
+    "correta": false,
+    "porque": "Riscos de segurança."
+   },
+   {
+    "texto": "ISO/IEC 12207",
+    "correta": false,
+    "porque": "Ciclo de vida de software."
+   },
+   {
+    "texto": "ISO 9001",
+    "correta": false,
+    "porque": "Gestão da qualidade."
+   },
+   {
+    "texto": "ISO/IEC 25010",
+    "correta": false,
+    "porque": "Qualidade de produto."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

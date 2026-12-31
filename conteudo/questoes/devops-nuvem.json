@@ -1,0 +1,632 @@
+[
+ {
+  "id": "devops-nuvem-git-cicd-01",
+  "materia": "devops-nuvem",
+  "topico": "git-cicd",
+  "dificuldade": 1,
+  "enunciado": "No Git, o comando que incorpora o histórico de outra branch à atual é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "git merge",
+    "correta": true,
+    "porque": "Combina os históricos."
+   },
+   {
+    "texto": "git clone",
+    "correta": false,
+    "porque": "Copia um repositório."
+   },
+   {
+    "texto": "git stash",
+    "correta": false,
+    "porque": "Guarda alterações temporárias."
+   },
+   {
+    "texto": "git init",
+    "correta": false,
+    "porque": "Cria um repositório."
+   },
+   {
+    "texto": "git log",
+    "correta": false,
+    "porque": "Mostra o histórico."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Pro Git, branches e merge",
+    "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-git-cicd-02",
+  "materia": "devops-nuvem",
+  "topico": "git-cicd",
+  "dificuldade": 2,
+  "enunciado": "Um conflito de merge acontece quando as duas branches alteraram de formas diferentes a mesma parte de um arquivo.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "O Git pede que a pessoa resolva.",
+  "fontes": [
+   {
+    "titulo": "Pro Git, branches e merge",
+    "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-git-cicd-03",
+  "materia": "devops-nuvem",
+  "topico": "git-cicd",
+  "dificuldade": 2,
+  "enunciado": "Na integração contínua, as alterações são:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "integradas com frequência e verificadas por build e testes automáticos.",
+    "correta": true,
+    "porque": "O objetivo é achar problemas cedo."
+   },
+   {
+    "texto": "integradas apenas no fim do projeto.",
+    "correta": false,
+    "porque": "É o oposto."
+   },
+   {
+    "texto": "enviadas à produção sem testes.",
+    "correta": false,
+    "porque": "Não é CI nem boa prática."
+   },
+   {
+    "texto": "revisadas uma vez por ano.",
+    "correta": false,
+    "porque": "Contraria a ideia."
+   },
+   {
+    "texto": "feitas sem controle de versão.",
+    "correta": false,
+    "porque": "CI depende dele."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-git-cicd-04",
+  "materia": "devops-nuvem",
+  "topico": "git-cicd",
+  "dificuldade": 2,
+  "enunciado": "Na entrega contínua (continuous delivery), toda mudança aprovada nos testes vai automaticamente para produção, sem decisão humana.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Isso é implantação contínua (continuous deployment). Na entrega contínua o software fica pronto, e publicar pode depender de aprovação.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "devops-nuvem-conteineres-01",
+  "materia": "devops-nuvem",
+  "topico": "conteineres",
+  "dificuldade": 1,
+  "enunciado": "Diferentemente de uma máquina virtual, um contêiner:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "compartilha o kernel do sistema hospedeiro.",
+    "correta": true,
+    "porque": "Por isso é mais leve."
+   },
+   {
+    "texto": "inclui um sistema operacional completo com kernel próprio.",
+    "correta": false,
+    "porque": "É a VM."
+   },
+   {
+    "texto": "exige um hipervisor por aplicação.",
+    "correta": false,
+    "porque": "Não exige."
+   },
+   {
+    "texto": "não isola processos.",
+    "correta": false,
+    "porque": "Há isolamento."
+   },
+   {
+    "texto": "só roda em nuvem pública.",
+    "correta": false,
+    "porque": "Roda em qualquer host compatível."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Docker, visão geral",
+    "url": "https://docs.docker.com/get-started/docker-overview/",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-conteineres-02",
+  "materia": "devops-nuvem",
+  "topico": "conteineres",
+  "dificuldade": 2,
+  "enunciado": "No Docker, um contêiner é o modelo somente leitura a partir do qual imagens são criadas.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Os papéis estão invertidos: a imagem é o modelo; o contêiner é a instância.",
+  "fontes": [
+   {
+    "titulo": "Documentação do Docker, visão geral",
+    "url": "https://docs.docker.com/get-started/docker-overview/",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "devops-nuvem-conteineres-03",
+  "materia": "devops-nuvem",
+  "topico": "conteineres",
+  "dificuldade": 2,
+  "enunciado": "No Kubernetes, a menor unidade implantável é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Pod.",
+    "correta": true,
+    "porque": "Agrupa um ou mais contêineres."
+   },
+   {
+    "texto": "contêiner isolado.",
+    "correta": false,
+    "porque": "É gerido dentro de um Pod."
+   },
+   {
+    "texto": "nó.",
+    "correta": false,
+    "porque": "É a máquina."
+   },
+   {
+    "texto": "cluster.",
+    "correta": false,
+    "porque": "É o conjunto."
+   },
+   {
+    "texto": "namespace.",
+    "correta": false,
+    "porque": "É separação lógica."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Kubernetes, Pods",
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-conteineres-04",
+  "materia": "devops-nuvem",
+  "topico": "conteineres",
+  "dificuldade": 2,
+  "enunciado": "Um Deployment do Kubernetes permite atualizações graduais (rolling update) e voltar a uma revisão anterior.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "É o controlador usado para aplicações sem estado.",
+  "fontes": [
+   {
+    "titulo": "Documentação do Kubernetes, Deployments",
+    "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-conteineres-05",
+  "materia": "devops-nuvem",
+  "topico": "conteineres",
+  "dificuldade": 2,
+  "enunciado": "O objeto do Kubernetes que dá um endereço estável a um conjunto de Pods é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Service.",
+    "correta": true,
+    "porque": "Os Pods são efêmeros; o Service não muda."
+   },
+   {
+    "texto": "ConfigMap.",
+    "correta": false,
+    "porque": "Guarda configuração."
+   },
+   {
+    "texto": "Secret.",
+    "correta": false,
+    "porque": "Guarda dados sensíveis."
+   },
+   {
+    "texto": "Volume.",
+    "correta": false,
+    "porque": "Armazenamento."
+   },
+   {
+    "texto": "Job.",
+    "correta": false,
+    "porque": "Executa tarefa até o fim."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Kubernetes, Services",
+    "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-observabilidade-01",
+  "materia": "devops-nuvem",
+  "topico": "observabilidade",
+  "dificuldade": 2,
+  "enunciado": "O Prometheus coleta métricas principalmente:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "buscando-as (pull) nos alvos por HTTP.",
+    "correta": true,
+    "porque": "Modelo de coleta por raspagem."
+   },
+   {
+    "texto": "recebendo e-mails.",
+    "correta": false,
+    "porque": "Não é o modelo."
+   },
+   {
+    "texto": "lendo o código-fonte.",
+    "correta": false,
+    "porque": "Não."
+   },
+   {
+    "texto": "por SNMP exclusivamente.",
+    "correta": false,
+    "porque": "Usa exporters quando preciso."
+   },
+   {
+    "texto": "gravando em planilhas.",
+    "correta": false,
+    "porque": "Usa banco de séries temporais."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Prometheus",
+    "url": "https://prometheus.io/docs/introduction/overview/",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-observabilidade-02",
+  "materia": "devops-nuvem",
+  "topico": "observabilidade",
+  "dificuldade": 2,
+  "enunciado": "Na pilha Elastic (ELK), o componente que coleta, transforma e envia os dados é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Logstash.",
+    "correta": true,
+    "porque": "É o pipeline de processamento."
+   },
+   {
+    "texto": "Elasticsearch.",
+    "correta": false,
+    "porque": "Indexa e pesquisa."
+   },
+   {
+    "texto": "Kibana.",
+    "correta": false,
+    "porque": "Visualiza."
+   },
+   {
+    "texto": "Grafana.",
+    "correta": false,
+    "porque": "Não faz parte da sigla ELK."
+   },
+   {
+    "texto": "Zabbix.",
+    "correta": false,
+    "porque": "Outra ferramenta de monitoramento."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Logstash",
+    "url": "https://www.elastic.co/guide/en/logstash/current/introduction.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-nuvem-01",
+  "materia": "devops-nuvem",
+  "topico": "nuvem",
+  "dificuldade": 1,
+  "enunciado": "No modelo do NIST, quando o cliente usa a aplicação do provedor pelo navegador, sem gerenciar a infraestrutura, o serviço é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "SaaS.",
+    "correta": true,
+    "porque": "Software como serviço."
+   },
+   {
+    "texto": "PaaS.",
+    "correta": false,
+    "porque": "O cliente implanta suas aplicações."
+   },
+   {
+    "texto": "IaaS.",
+    "correta": false,
+    "porque": "O cliente gerencia sistemas operacionais."
+   },
+   {
+    "texto": "nuvem comunitária.",
+    "correta": false,
+    "porque": "É modelo de implantação."
+   },
+   {
+    "texto": "virtualização local.",
+    "correta": false,
+    "porque": "Não é modelo de serviço."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "NIST SP 800-145",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-nuvem-02",
+  "materia": "devops-nuvem",
+  "topico": "nuvem",
+  "dificuldade": 2,
+  "enunciado": "São características essenciais da computação em nuvem segundo o NIST:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "autosserviço sob demanda, amplo acesso pela rede, pool de recursos, elasticidade rápida e serviço medido.",
+    "correta": true,
+    "porque": "São as cinco."
+   },
+   {
+    "texto": "gratuidade, anonimato e armazenamento local.",
+    "correta": false,
+    "porque": "Não são."
+   },
+   {
+    "texto": "hardware dedicado e contrato anual.",
+    "correta": false,
+    "porque": "Contrariam o modelo."
+   },
+   {
+    "texto": "SaaS, PaaS e IaaS.",
+    "correta": false,
+    "porque": "São modelos de serviço."
+   },
+   {
+    "texto": "privada, pública e híbrida.",
+    "correta": false,
+    "porque": "São modelos de implantação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "NIST SP 800-145",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-nuvem-03",
+  "materia": "devops-nuvem",
+  "topico": "nuvem",
+  "dificuldade": 2,
+  "enunciado": "Segundo o NIST, os modelos de implantação de nuvem são SaaS, PaaS e IaaS.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Esses são os modelos de serviço. Os de implantação são privada, comunitária, pública e híbrida.",
+  "fontes": [
+   {
+    "titulo": "NIST SP 800-145",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "devops-nuvem-git-cicd-05",
+  "materia": "devops-nuvem",
+  "topico": "git-cicd",
+  "dificuldade": 1,
+  "enunciado": "No Maven, o arquivo que declara as dependências e a configuração de build do projeto é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "pom.xml",
+    "correta": true,
+    "porque": "Project Object Model."
+   },
+   {
+    "texto": "build.gradle",
+    "correta": false,
+    "porque": "É do Gradle."
+   },
+   {
+    "texto": "package.json",
+    "correta": false,
+    "porque": "É do Node."
+   },
+   {
+    "texto": "Dockerfile",
+    "correta": false,
+    "porque": "Descreve imagens."
+   },
+   {
+    "texto": "Jenkinsfile",
+    "correta": false,
+    "porque": "Descreve o pipeline."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-git-cicd-06",
+  "materia": "devops-nuvem",
+  "topico": "git-cicd",
+  "dificuldade": 2,
+  "enunciado": "Sobre o Ansible, é correto afirmar:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "automatiza a configuração de máquinas sem exigir agente instalado nelas.",
+    "correta": true,
+    "porque": "Usa em geral SSH e playbooks em YAML."
+   },
+   {
+    "texto": "é um servidor de integração contínua escrito em Java.",
+    "correta": false,
+    "porque": "Descreve o Jenkins."
+   },
+   {
+    "texto": "é um orquestrador de contêineres.",
+    "correta": false,
+    "porque": "É o Kubernetes."
+   },
+   {
+    "texto": "versiona código-fonte.",
+    "correta": false,
+    "porque": "É o Git."
+   },
+   {
+    "texto": "testa interfaces no navegador.",
+    "correta": false,
+    "porque": "É o Selenium."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "devops-nuvem-nuvem-04",
+  "materia": "devops-nuvem",
+  "topico": "nuvem",
+  "dificuldade": 1,
+  "enunciado": "O AWS Lambda e o Azure Functions são exemplos de computação:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "serverless, em que se publica a função sem administrar servidores.",
+    "correta": true,
+    "porque": "A cobrança costuma ser por execução."
+   },
+   {
+    "texto": "em que o cliente administra o hipervisor.",
+    "correta": false,
+    "porque": "Não."
+   },
+   {
+    "texto": "de armazenamento de objetos.",
+    "correta": false,
+    "porque": "Seriam S3 e Blob Storage."
+   },
+   {
+    "texto": "de banco de dados relacional.",
+    "correta": false,
+    "porque": "Não."
+   },
+   {
+    "texto": "exclusivamente em nuvem privada.",
+    "correta": false,
+    "porque": "São serviços de nuvem pública."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

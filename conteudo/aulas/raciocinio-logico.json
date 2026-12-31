@@ -1,0 +1,97 @@
+[
+ {
+  "id": "aula-raciocinio-logico-proposicoes-01",
+  "materia": "raciocinio-logico",
+  "topico": "proposicoes",
+  "titulo": "Condicional, negação e equivalências",
+  "minutos": 8,
+  "texto": [
+   "Uma proposição é uma frase que pode ser verdadeira ou falsa. Os conectivos principais são \"e\" (∧), \"ou\" (∨), \"se... então\" (→) e \"se e somente se\" (↔).",
+   "O condicional p → q só é falso quando p é verdadeiro e q é falso. Dele saem duas regras muito cobradas: a negação é \"p e não q\"; a equivalente é a contrapositiva \"se não q, então não p\"."
+  ],
+  "exemplo": "\"Se é servidor, tem matrícula.\" Negação: \"É servidor e não tem matrícula\". Equivalente: \"Se não tem matrícula, não é servidor\".",
+  "pontos": [
+   "Negar \"todos\" é \"existe um que não\".",
+   "De Morgan: a negação troca \"e\" por \"ou\" e nega as partes.",
+   "Recíproca e inversa não são equivalentes ao condicional."
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-raciocinio-logico-argumentacao-01",
+  "materia": "raciocinio-logico",
+  "topico": "argumentacao",
+  "titulo": "Argumentos válidos e falácias",
+  "minutos": 7,
+  "texto": [
+   "Um argumento é válido quando não há como as premissas serem verdadeiras e a conclusão falsa. Modus ponens: de p → q e p, conclui-se q. Modus tollens: de p → q e não q, conclui-se não p.",
+   "Em problemas de associação, monte uma tabela e elimine as combinações que cada pista proíbe."
+  ],
+  "exemplo": "\"Se compila, passa no teste. Não passou no teste.\" Logo, não compilou.",
+  "pontos": [
+   "Afirmar o consequente é falácia.",
+   "Negar o antecedente também é."
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-raciocinio-logico-porcentagem-01",
+  "materia": "raciocinio-logico",
+  "topico": "porcentagem",
+  "titulo": "Porcentagem por fatores",
+  "minutos": 6,
+  "texto": [
+   "Aumentar x% é multiplicar por (1 + x/100); descontar é multiplicar por (1 − x/100). Aumentos e descontos seguidos se multiplicam, não se somam."
+  ],
+  "exemplo": "Aumento de 10% e depois outro de 10%: 1,1 × 1,1 = 1,21, isto é, 21%.",
+  "pontos": [
+   "+20% seguido de −20% dá −4%."
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-raciocinio-logico-estatistica-01",
+  "materia": "raciocinio-logico",
+  "topico": "estatistica",
+  "titulo": "Média, mediana, moda e dispersão",
+  "minutos": 7,
+  "texto": [
+   "Média é a soma dividida pela quantidade. Mediana é o valor central dos dados ordenados. Moda é o que mais aparece.",
+   "Amplitude é máximo menos mínimo. Variância é a média dos quadrados dos desvios; o desvio padrão é a raiz dela."
+  ],
+  "exemplo": "Em 2, 4, 4, 10: média 5, mediana 4, moda 4, amplitude 8.",
+  "pontos": [
+   "A média sofre mais com valores extremos que a mediana.",
+   "Somar uma constante não muda o desvio padrão."
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

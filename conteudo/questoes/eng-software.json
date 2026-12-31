@@ -1,0 +1,1047 @@
+[
+ {
+  "id": "eng-software-processos-01",
+  "materia": "eng-software",
+  "topico": "processos",
+  "dificuldade": 1,
+  "enunciado": "No modelo em cascata, as fases são executadas:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "em sequência, cada uma partindo do resultado da anterior.",
+    "correta": true,
+    "porque": "É o modelo sequencial clássico."
+   },
+   {
+    "texto": "em iterações curtas e paralelas.",
+    "correta": false,
+    "porque": "Característica de modelos iterativos."
+   },
+   {
+    "texto": "conforme o risco, em espiral.",
+    "correta": false,
+    "porque": "É o modelo espiral."
+   },
+   {
+    "texto": "sem documentação.",
+    "correta": false,
+    "porque": "A cascata é bastante documentada."
+   },
+   {
+    "texto": "apenas após o cliente usar o sistema.",
+    "correta": false,
+    "porque": "Não faz sentido no modelo."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-processos-02",
+  "materia": "eng-software",
+  "topico": "processos",
+  "dificuldade": 2,
+  "enunciado": "No modelo espiral, o elemento que orienta cada ciclo é a análise de riscos.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "É o traço distintivo proposto por Boehm.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-ageis-01",
+  "materia": "eng-software",
+  "topico": "ageis",
+  "dificuldade": 1,
+  "enunciado": "Segundo o Guia do Scrum, quem é responsável por ordenar o Product Backlog é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Product Owner.",
+    "correta": true,
+    "porque": "Ele responde pelo gerenciamento eficaz do backlog."
+   },
+   {
+    "texto": "Scrum Master.",
+    "correta": false,
+    "porque": "Cuida da eficácia do time e do Scrum."
+   },
+   {
+    "texto": "Developers.",
+    "correta": false,
+    "porque": "Criam o incremento e planejam a Sprint."
+   },
+   {
+    "texto": "gerente de projeto.",
+    "correta": false,
+    "porque": "O papel não existe no Scrum."
+   },
+   {
+    "texto": "cliente.",
+    "correta": false,
+    "porque": "Influencia, mas não é a responsabilidade definida."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "The Scrum Guide",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-ageis-02",
+  "materia": "eng-software",
+  "topico": "ageis",
+  "dificuldade": 2,
+  "enunciado": "Sobre a Sprint no Scrum, é correto:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "tem duração fixa de no máximo um mês.",
+    "correta": true,
+    "porque": "O guia limita a um mês."
+   },
+   {
+    "texto": "pode ser estendida para concluir itens.",
+    "correta": false,
+    "porque": "A duração é fixa."
+   },
+   {
+    "texto": "pode ser cancelada pelo Scrum Master.",
+    "correta": false,
+    "porque": "Só o Product Owner tem autoridade para cancelar."
+   },
+   {
+    "texto": "dura exatamente duas semanas.",
+    "correta": false,
+    "porque": "O guia não fixa duas semanas."
+   },
+   {
+    "texto": "começa após um intervalo da anterior.",
+    "correta": false,
+    "porque": "Uma nova começa logo após a anterior."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "The Scrum Guide",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-ageis-03",
+  "materia": "eng-software",
+  "topico": "ageis",
+  "dificuldade": 2,
+  "enunciado": "A Daily Scrum é uma reunião de uma hora conduzida pelo Scrum Master para cobrar o andamento.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "É um evento de 15 minutos dos Developers, para inspecionar o progresso rumo à Meta da Sprint.",
+  "fontes": [
+   {
+    "titulo": "The Scrum Guide",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "eng-software-ageis-04",
+  "materia": "eng-software",
+  "topico": "ageis",
+  "dificuldade": 2,
+  "enunciado": "Os três artefatos do Scrum são Product Backlog, gráfico de burndown e Incremento.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "São Product Backlog, Sprint Backlog e Incremento. O burndown não é artefato do Scrum.",
+  "fontes": [
+   {
+    "titulo": "The Scrum Guide",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "eng-software-ageis-05",
+  "materia": "eng-software",
+  "topico": "ageis",
+  "dificuldade": 2,
+  "enunciado": "O Manifesto Ágil afirma que o software em funcionamento é a medida primária de progresso.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "É um dos doze princípios.",
+  "fontes": [
+   {
+    "titulo": "Manifesto Ágil, princípios",
+    "url": "https://agilemanifesto.org/iso/ptbr/principles.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-ageis-06",
+  "materia": "eng-software",
+  "topico": "ageis",
+  "dificuldade": 3,
+  "enunciado": "No Kanban, a prática que mais diretamente evita sobrecarga e revela gargalos é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "limitar o trabalho em andamento (WIP).",
+    "correta": true,
+    "porque": "O limite força concluir antes de começar."
+   },
+   {
+    "texto": "fixar Sprints de duas semanas.",
+    "correta": false,
+    "porque": "Kanban não exige iterações."
+   },
+   {
+    "texto": "estimar em pontos de função.",
+    "correta": false,
+    "porque": "Não é prática do método."
+   },
+   {
+    "texto": "ter um Scrum Master.",
+    "correta": false,
+    "porque": "É papel do Scrum."
+   },
+   {
+    "texto": "proibir mudanças de prioridade.",
+    "correta": false,
+    "porque": "O fluxo admite repriorização."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-requisitos-01",
+  "materia": "eng-software",
+  "topico": "requisitos",
+  "dificuldade": 1,
+  "enunciado": "É um requisito não funcional:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "a consulta deve responder em até 2 segundos.",
+    "correta": true,
+    "porque": "Trata de desempenho, uma qualidade do sistema."
+   },
+   {
+    "texto": "o usuário pode cadastrar processos.",
+    "correta": false,
+    "porque": "É função do sistema."
+   },
+   {
+    "texto": "o sistema emite certidões.",
+    "correta": false,
+    "porque": "Função."
+   },
+   {
+    "texto": "o gestor aprova férias no sistema.",
+    "correta": false,
+    "porque": "Função."
+   },
+   {
+    "texto": "o sistema envia notificação por e-mail.",
+    "correta": false,
+    "porque": "Função."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-requisitos-02",
+  "materia": "eng-software",
+  "topico": "requisitos",
+  "dificuldade": 2,
+  "enunciado": "A técnica que observa o usuário em seu ambiente de trabalho para descobrir requisitos é a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "etnografia (observação).",
+    "correta": true,
+    "porque": "Capta o que as pessoas fazem e não contam."
+   },
+   {
+    "texto": "prototipação.",
+    "correta": false,
+    "porque": "Usa um modelo do sistema."
+   },
+   {
+    "texto": "questionário.",
+    "correta": false,
+    "porque": "Coleta respostas escritas."
+   },
+   {
+    "texto": "brainstorming.",
+    "correta": false,
+    "porque": "Geração de ideias em grupo."
+   },
+   {
+    "texto": "análise de pontos de função.",
+    "correta": false,
+    "porque": "Mede tamanho funcional."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-requisitos-03",
+  "materia": "eng-software",
+  "topico": "requisitos",
+  "dificuldade": 2,
+  "enunciado": "Validar requisitos é verificar se eles descrevem o sistema que os interessados de fato precisam.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "É a pergunta \"estamos construindo o produto certo?\".",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-modelagem-01",
+  "materia": "eng-software",
+  "topico": "modelagem",
+  "dificuldade": 2,
+  "enunciado": "Na UML, o diagrama que mostra a troca de mensagens entre objetos ao longo do tempo é o de:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "sequência.",
+    "correta": true,
+    "porque": "O eixo vertical representa o tempo."
+   },
+   {
+    "texto": "classes.",
+    "correta": false,
+    "porque": "Mostra estrutura estática."
+   },
+   {
+    "texto": "casos de uso.",
+    "correta": false,
+    "porque": "Mostra atores e funcionalidades."
+   },
+   {
+    "texto": "componentes.",
+    "correta": false,
+    "porque": "Organização física de partes."
+   },
+   {
+    "texto": "implantação.",
+    "correta": false,
+    "porque": "Nós de hardware."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Especificação UML 2.5.1 (OMG)",
+    "url": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-modelagem-02",
+  "materia": "eng-software",
+  "topico": "modelagem",
+  "dificuldade": 2,
+  "enunciado": "Na UML, a composição é a forma fraca de agregação, em que a parte pode existir sem o todo.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "A composição é a forma forte: a parte depende do todo.",
+  "fontes": [
+   {
+    "titulo": "Especificação UML 2.5.1 (OMG)",
+    "url": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "eng-software-modelagem-03",
+  "materia": "eng-software",
+  "topico": "modelagem",
+  "dificuldade": 2,
+  "enunciado": "Em BPMN, o losango representa:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "um gateway (desvio ou junção de fluxo).",
+    "correta": true,
+    "porque": "Controla a divergência e a convergência."
+   },
+   {
+    "texto": "um evento.",
+    "correta": false,
+    "porque": "Eventos são círculos."
+   },
+   {
+    "texto": "uma atividade.",
+    "correta": false,
+    "porque": "Atividades são retângulos arredondados."
+   },
+   {
+    "texto": "um objeto de dados.",
+    "correta": false,
+    "porque": "É uma folha."
+   },
+   {
+    "texto": "uma raia.",
+    "correta": false,
+    "porque": "Raias são faixas."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-modelagem-04",
+  "materia": "eng-software",
+  "topico": "modelagem",
+  "dificuldade": 2,
+  "enunciado": "Em BPMN, o fluxo de sequência pode ligar atividades de piscinas (pools) diferentes.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Entre piscinas usa-se o fluxo de mensagem.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-padroes-01",
+  "materia": "eng-software",
+  "topico": "padroes",
+  "dificuldade": 2,
+  "enunciado": "O padrão GoF que garante uma única instância de uma classe é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Singleton.",
+    "correta": true,
+    "porque": "Padrão criacional."
+   },
+   {
+    "texto": "Factory Method.",
+    "correta": false,
+    "porque": "Delega a criação às subclasses."
+   },
+   {
+    "texto": "Adapter.",
+    "correta": false,
+    "porque": "Compatibiliza interfaces."
+   },
+   {
+    "texto": "Observer.",
+    "correta": false,
+    "porque": "Notifica dependentes."
+   },
+   {
+    "texto": "Strategy.",
+    "correta": false,
+    "porque": "Troca algoritmos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gamma et al., Padrões de Projeto (livro, não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-padroes-02",
+  "materia": "eng-software",
+  "topico": "padroes",
+  "dificuldade": 2,
+  "enunciado": "O padrão que converte a interface de uma classe em outra esperada pelo cliente é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Adapter.",
+    "correta": true,
+    "porque": "Estrutural."
+   },
+   {
+    "texto": "Facade.",
+    "correta": false,
+    "porque": "Simplifica o acesso a um subsistema."
+   },
+   {
+    "texto": "Decorator.",
+    "correta": false,
+    "porque": "Acrescenta responsabilidades."
+   },
+   {
+    "texto": "Proxy.",
+    "correta": false,
+    "porque": "Controla o acesso a um objeto."
+   },
+   {
+    "texto": "Bridge.",
+    "correta": false,
+    "porque": "Separa abstração da implementação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Gamma et al., Padrões de Projeto (livro, não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-padroes-03",
+  "materia": "eng-software",
+  "topico": "padroes",
+  "dificuldade": 2,
+  "enunciado": "Observer, Strategy e Command são padrões estruturais.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "São comportamentais.",
+  "fontes": [
+   {
+    "titulo": "Gamma et al., Padrões de Projeto (livro, não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "eng-software-padroes-04",
+  "materia": "eng-software",
+  "topico": "padroes",
+  "dificuldade": 2,
+  "enunciado": "O princípio SOLID segundo o qual uma classe deve ter um único motivo para mudar é o da:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "responsabilidade única.",
+    "correta": true,
+    "porque": "É o S."
+   },
+   {
+    "texto": "segregação de interfaces.",
+    "correta": false,
+    "porque": "Interfaces específicas."
+   },
+   {
+    "texto": "inversão de dependência.",
+    "correta": false,
+    "porque": "Depender de abstrações."
+   },
+   {
+    "texto": "substituição de Liskov.",
+    "correta": false,
+    "porque": "Subtipos substituíveis."
+   },
+   {
+    "texto": "abertura/fechamento.",
+    "correta": false,
+    "porque": "Aberta à extensão, fechada à modificação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-padroes-05",
+  "materia": "eng-software",
+  "topico": "padroes",
+  "dificuldade": 2,
+  "enunciado": "No padrão MVC, a camada responsável por regras e dados é a View.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "É o Model; a View apresenta e o Controller trata as entradas.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-testes-01",
+  "materia": "eng-software",
+  "topico": "testes",
+  "dificuldade": 1,
+  "enunciado": "O teste que verifica isoladamente a menor parte do código, como um método, é o teste:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "unitário.",
+    "correta": true,
+    "porque": "Usa dublês para isolar dependências."
+   },
+   {
+    "texto": "de integração.",
+    "correta": false,
+    "porque": "Verifica módulos juntos."
+   },
+   {
+    "texto": "de sistema.",
+    "correta": false,
+    "porque": "Avalia o sistema completo."
+   },
+   {
+    "texto": "de aceitação.",
+    "correta": false,
+    "porque": "Valida com o usuário."
+   },
+   {
+    "texto": "de carga.",
+    "correta": false,
+    "porque": "Avalia desempenho."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-testes-02",
+  "materia": "eng-software",
+  "topico": "testes",
+  "dificuldade": 2,
+  "enunciado": "Testes de caixa-preta derivam os casos a partir da estrutura interna do código.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Isso é caixa-branca. A caixa-preta parte da especificação.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "eng-software-testes-03",
+  "materia": "eng-software",
+  "topico": "testes",
+  "dificuldade": 2,
+  "enunciado": "No TDD, a ordem do ciclo é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "escrever um teste que falha, fazê-lo passar e refatorar.",
+    "correta": true,
+    "porque": "Vermelho, verde, refatorar."
+   },
+   {
+    "texto": "codificar, testar e documentar.",
+    "correta": false,
+    "porque": "O teste vem antes."
+   },
+   {
+    "texto": "refatorar, testar e codificar.",
+    "correta": false,
+    "porque": "Ordem incorreta."
+   },
+   {
+    "texto": "testar tudo ao fim do projeto.",
+    "correta": false,
+    "porque": "O ciclo é curto e contínuo."
+   },
+   {
+    "texto": "escrever o teste depois do deploy.",
+    "correta": false,
+    "porque": "Contraria o TDD."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-testes-04",
+  "materia": "eng-software",
+  "topico": "testes",
+  "dificuldade": 2,
+  "enunciado": "Em Java, o Mockito é usado principalmente para:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "criar objetos simulados (mocks) para isolar dependências.",
+    "correta": true,
+    "porque": "Complementa o JUnit."
+   },
+   {
+    "texto": "executar testes de carga.",
+    "correta": false,
+    "porque": "Há outras ferramentas, como o JMeter."
+   },
+   {
+    "texto": "gerenciar dependências do projeto.",
+    "correta": false,
+    "porque": "É o Maven ou o Gradle."
+   },
+   {
+    "texto": "automatizar navegadores.",
+    "correta": false,
+    "porque": "É o Selenium."
+   },
+   {
+    "texto": "versionar código.",
+    "correta": false,
+    "porque": "É o Git."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-qualidade-01",
+  "materia": "eng-software",
+  "topico": "qualidade",
+  "dificuldade": 2,
+  "enunciado": "No CMMI-DEV 1.3, o primeiro nível de maturidade é o \"Inicial\" e o quinto é o \"Em otimização\".",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Os níveis são Inicial, Gerenciado, Definido, Quantitativamente Gerenciado e Em Otimização. O TRF4 cita a versão 2.0, que mudou a estrutura.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-qualidade-02",
+  "materia": "eng-software",
+  "topico": "qualidade",
+  "dificuldade": 2,
+  "enunciado": "O MR-MPS-SW é o modelo brasileiro de melhoria de processo de software, com níveis de maturidade que começam em:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "G e vão até A.",
+    "correta": true,
+    "porque": "G é o primeiro e A o mais alto."
+   },
+   {
+    "texto": "A e vão até G.",
+    "correta": false,
+    "porque": "Ordem invertida."
+   },
+   {
+    "texto": "1 e vão até 5.",
+    "correta": false,
+    "porque": "É a numeração do CMMI."
+   },
+   {
+    "texto": "0 e vão até 3.",
+    "correta": false,
+    "porque": "Não é a escala."
+   },
+   {
+    "texto": "Bronze e vão até Ouro.",
+    "correta": false,
+    "porque": "Não existe."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-apf-01",
+  "materia": "eng-software",
+  "topico": "apf",
+  "dificuldade": 2,
+  "enunciado": "Na Análise de Pontos de Função, são funções do tipo dados:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Arquivo Lógico Interno e Arquivo de Interface Externa.",
+    "correta": true,
+    "porque": "ALI e AIE."
+   },
+   {
+    "texto": "Entrada Externa e Saída Externa.",
+    "correta": false,
+    "porque": "São funções transacionais."
+   },
+   {
+    "texto": "Consulta Externa e Entrada Externa.",
+    "correta": false,
+    "porque": "Transacionais."
+   },
+   {
+    "texto": "Tabelas físicas e índices.",
+    "correta": false,
+    "porque": "A APF mede a visão lógica do usuário."
+   },
+   {
+    "texto": "Classes e métodos.",
+    "correta": false,
+    "porque": "Independe de tecnologia."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "IFPUG, Manual de Práticas de Contagem (não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-apf-02",
+  "materia": "eng-software",
+  "topico": "apf",
+  "dificuldade": 2,
+  "enunciado": "A Análise de Pontos de Função mede o tamanho funcional do software do ponto de vista do usuário, independentemente da tecnologia.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "É a característica central do método.",
+  "fontes": [
+   {
+    "titulo": "IFPUG, Manual de Práticas de Contagem (não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-processos-03",
+  "materia": "eng-software",
+  "topico": "processos",
+  "dificuldade": 2,
+  "enunciado": "A ABNT NBR ISO/IEC/IEEE 12207 trata de:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "processos de ciclo de vida de software.",
+    "correta": true,
+    "porque": "É o foco da norma."
+   },
+   {
+    "texto": "gestão de segurança da informação.",
+    "correta": false,
+    "porque": "É a 27001."
+   },
+   {
+    "texto": "qualidade de produto de software.",
+    "correta": false,
+    "porque": "É a família 25000."
+   },
+   {
+    "texto": "gestão de serviços de TI.",
+    "correta": false,
+    "porque": "É a 20000."
+   },
+   {
+    "texto": "gestão de riscos corporativos.",
+    "correta": false,
+    "porque": "É a 31000."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-processos-04",
+  "materia": "eng-software",
+  "topico": "processos",
+  "dificuldade": 1,
+  "enunciado": "Plataformas low-code se caracterizam por:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "montar aplicações com recursos visuais e pouca codificação manual.",
+    "correta": true,
+    "porque": "No-code dispensa código."
+   },
+   {
+    "texto": "exigir programação em linguagem de máquina.",
+    "correta": false,
+    "porque": "É o oposto."
+   },
+   {
+    "texto": "não permitir integração com outros sistemas.",
+    "correta": false,
+    "porque": "Costumam integrar por APIs."
+   },
+   {
+    "texto": "eliminar a necessidade de levantar requisitos.",
+    "correta": false,
+    "porque": "Requisitos continuam necessários."
+   },
+   {
+    "texto": "funcionar somente sem banco de dados.",
+    "correta": false,
+    "porque": "Não."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "eng-software-testes-05",
+  "materia": "eng-software",
+  "topico": "testes",
+  "dificuldade": 1,
+  "enunciado": "O Selenium é usado principalmente para:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "automatizar testes pela interface no navegador.",
+    "correta": true,
+    "porque": "Simula a interação do usuário."
+   },
+   {
+    "texto": "gerenciar dependências Java.",
+    "correta": false,
+    "porque": "É o Maven."
+   },
+   {
+    "texto": "orquestrar contêineres.",
+    "correta": false,
+    "porque": "É o Kubernetes."
+   },
+   {
+    "texto": "analisar logs.",
+    "correta": false,
+    "porque": "É a pilha Elastic."
+   },
+   {
+    "texto": "modelar processos.",
+    "correta": false,
+    "porque": "É BPMN."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

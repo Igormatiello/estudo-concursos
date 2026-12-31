@@ -1,0 +1,129 @@
+[
+ {
+  "id": "aula-eng-software-ageis-01",
+  "materia": "eng-software",
+  "topico": "ageis",
+  "titulo": "Scrum em 8 minutos",
+  "minutos": 8,
+  "texto": [
+   "O Scrum Team tem um Product Owner, um Scrum Master e os Developers. Os eventos são a Sprint, o Planning, a Daily (15 minutos), a Review e a Retrospectiva.",
+   "Os artefatos são Product Backlog, Sprint Backlog e Incremento, com os compromissos Meta do Produto, Meta da Sprint e Definição de Pronto."
+  ],
+  "exemplo": "Item que não atende à Definição de Pronto não compõe o Incremento.",
+  "pontos": [
+   "Sprint: no máximo um mês.",
+   "Só o Product Owner cancela a Sprint."
+  ],
+  "fontes": [
+   {
+    "titulo": "The Scrum Guide",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida"
+ },
+ {
+  "id": "aula-eng-software-requisitos-01",
+  "materia": "eng-software",
+  "topico": "requisitos",
+  "titulo": "Engenharia de requisitos",
+  "minutos": 7,
+  "texto": [
+   "Requisitos funcionais dizem o que o sistema faz; não funcionais, com que qualidade ou restrição. As atividades são elicitação, análise, especificação, validação e gerência."
+  ],
+  "exemplo": "\"Emitir certidão\" é funcional; \"emitir em até 3 segundos\" é não funcional.",
+  "pontos": [
+   "Validar: é o produto certo? Verificar: está correto?"
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-eng-software-modelagem-01",
+  "materia": "eng-software",
+  "topico": "modelagem",
+  "titulo": "UML e BPMN essenciais",
+  "minutos": 8,
+  "texto": [
+   "UML: classes (estrutura), casos de uso (funções e atores), sequência (mensagens no tempo), atividades (fluxo), estados.",
+   "BPMN: círculos são eventos, retângulos são atividades, losangos são gateways. Entre pools usa-se fluxo de mensagem."
+  ],
+  "exemplo": "Aprovar ou devolver um pedido vira um gateway exclusivo com duas saídas.",
+  "pontos": [
+   "Composição: losango cheio."
+  ],
+  "fontes": [
+   {
+    "titulo": "Especificação UML 2.5.1 (OMG)",
+    "url": "https://www.omg.org/spec/UML/2.5.1/About-UML"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-eng-software-padroes-01",
+  "materia": "eng-software",
+  "topico": "padroes",
+  "titulo": "Padrões GoF e SOLID",
+  "minutos": 9,
+  "texto": [
+   "Criacionais tratam de criação (Singleton, Factory Method, Builder); estruturais, de composição (Adapter, Facade, Decorator, Proxy); comportamentais, de interação (Observer, Strategy, Command).",
+   "SOLID: responsabilidade única, aberto/fechado, Liskov, segregação de interfaces e inversão de dependência."
+  ],
+  "exemplo": "Um Adapter permite usar uma biblioteca antiga por meio da interface nova.",
+  "pontos": [
+   "Facade simplifica; Adapter converte; Decorator acrescenta."
+  ],
+  "fontes": [
+   {
+    "titulo": "Gamma et al., Padrões de Projeto (livro, não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-eng-software-testes-01",
+  "materia": "eng-software",
+  "topico": "testes",
+  "titulo": "Níveis e tipos de teste",
+  "minutos": 7,
+  "texto": [
+   "Níveis: unitário, integração, sistema e aceitação. Caixa-preta parte da especificação; caixa-branca, do código. No TDD o teste é escrito antes."
+  ],
+  "exemplo": "JUnit executa; Mockito simula o repositório para testar o serviço.",
+  "pontos": [
+   "Vermelho, verde, refatorar."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-eng-software-apf-01",
+  "materia": "eng-software",
+  "topico": "apf",
+  "titulo": "Pontos de função",
+  "minutos": 6,
+  "texto": [
+   "A APF conta funções de dados (ALI e AIE) e de transação (Entrada Externa, Saída Externa e Consulta Externa), cada uma com complexidade baixa, média ou alta."
+  ],
+  "exemplo": "Um cadastro mantido pelo sistema é um ALI; uma tabela apenas consultada de outro sistema é um AIE.",
+  "pontos": [
+   "Mede a visão do usuário, não linhas de código."
+  ],
+  "fontes": [
+   {
+    "titulo": "IFPUG, Manual de Práticas de Contagem (não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

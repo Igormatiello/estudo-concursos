@@ -1,0 +1,22 @@
+[
+ {
+  "id": "aula-ingles-tecnico-vocabulario-01",
+  "materia": "ingles-tecnico",
+  "topico": "vocabulario",
+  "titulo": "Palavras que caem em textos técnicos",
+  "minutos": 5,
+  "texto": [
+   "Deprecated (desaconselhado), throughput (vazão), latency (atraso), mitigate (atenuar), rollback (reverter), outage (indisponibilidade), backward compatible (compatível com versões anteriores)."
+  ],
+  "exemplo": "\"The outage required a rollback\": a indisponibilidade exigiu reversão.",
+  "pontos": [
+   "Leia a pergunta antes do texto."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

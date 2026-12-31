@@ -1,0 +1,721 @@
+[
+ {
+  "id": "cidadania-lgpd-01",
+  "materia": "cidadania",
+  "topico": "lgpd",
+  "dificuldade": 1,
+  "enunciado": "Para a LGPD, o \"titular\" é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "a pessoa natural a quem se referem os dados pessoais tratados.",
+    "correta": true,
+    "porque": "Art. 5º, V."
+   },
+   {
+    "texto": "quem decide sobre o tratamento.",
+    "correta": false,
+    "porque": "É o controlador."
+   },
+   {
+    "texto": "quem trata dados em nome do controlador.",
+    "correta": false,
+    "porque": "É o operador."
+   },
+   {
+    "texto": "quem faz a ponte com a ANPD.",
+    "correta": false,
+    "porque": "É o encarregado."
+   },
+   {
+    "texto": "a pessoa jurídica proprietária do banco de dados.",
+    "correta": false,
+    "porque": "A lei protege pessoas naturais."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 13.709/2018 (LGPD), art. 5º",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-lgpd-02",
+  "materia": "cidadania",
+  "topico": "lgpd",
+  "dificuldade": 2,
+  "enunciado": "É dado pessoal sensível:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "dado biométrico vinculado a uma pessoa natural.",
+    "correta": true,
+    "porque": "Art. 5º, II."
+   },
+   {
+    "texto": "número de telefone.",
+    "correta": false,
+    "porque": "É dado pessoal comum."
+   },
+   {
+    "texto": "endereço residencial.",
+    "correta": false,
+    "porque": "Dado pessoal comum."
+   },
+   {
+    "texto": "salário.",
+    "correta": false,
+    "porque": "Não está no rol de sensíveis."
+   },
+   {
+    "texto": "CPF.",
+    "correta": false,
+    "porque": "Identifica, mas não é sensível pela lei."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 13.709/2018 (LGPD), art. 5º, II",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-lgpd-03",
+  "materia": "cidadania",
+  "topico": "lgpd",
+  "dificuldade": 2,
+  "enunciado": "O consentimento é a única base legal para o tratamento de dados pessoais.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "O art. 7º traz várias hipóteses, como obrigação legal, execução de políticas públicas, contrato e legítimo interesse.",
+  "fontes": [
+   {
+    "titulo": "Lei 13.709/2018 (LGPD), art. 7º",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-lgpd-04",
+  "materia": "cidadania",
+  "topico": "lgpd",
+  "dificuldade": 2,
+  "enunciado": "Segundo a LGPD, o princípio da necessidade exige:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "limitar o tratamento ao mínimo necessário para suas finalidades.",
+    "correta": true,
+    "porque": "Art. 6º, III."
+   },
+   {
+    "texto": "informar o titular sobre o tratamento.",
+    "correta": false,
+    "porque": "É a transparência."
+   },
+   {
+    "texto": "manter os dados exatos e atualizados.",
+    "correta": false,
+    "porque": "É a qualidade dos dados."
+   },
+   {
+    "texto": "não discriminar de forma ilícita.",
+    "correta": false,
+    "porque": "É a não discriminação."
+   },
+   {
+    "texto": "demonstrar a adoção de medidas eficazes.",
+    "correta": false,
+    "porque": "É a responsabilização e prestação de contas."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 13.709/2018 (LGPD), art. 6º",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-lgpd-05",
+  "materia": "cidadania",
+  "topico": "lgpd",
+  "dificuldade": 2,
+  "enunciado": "Segundo a LGPD, o operador é quem toma as decisões referentes ao tratamento de dados pessoais.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Quem decide é o controlador (art. 5º, VI); o operador trata em nome dele (art. 5º, VII).",
+  "fontes": [
+   {
+    "titulo": "Lei 13.709/2018 (LGPD), art. 5º",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "cidadania-pcd-01",
+  "materia": "cidadania",
+  "topico": "pcd",
+  "dificuldade": 2,
+  "enunciado": "Na Lei 13.146/2015, \"desenho universal\" é a concepção de produtos, ambientes e serviços:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "usáveis por todas as pessoas, sem necessidade de adaptação ou projeto específico.",
+    "correta": true,
+    "porque": "Art. 3º, II."
+   },
+   {
+    "texto": "exclusivos para pessoas com deficiência.",
+    "correta": false,
+    "porque": "O desenho universal é para todos."
+   },
+   {
+    "texto": "adaptados caso a caso, mediante pedido.",
+    "correta": false,
+    "porque": "Isso se aproxima de adaptação razoável."
+   },
+   {
+    "texto": "voltados apenas a edificações públicas.",
+    "correta": false,
+    "porque": "Abrange também produtos, programas e serviços."
+   },
+   {
+    "texto": "que dispensam tecnologia assistiva em qualquer caso.",
+    "correta": false,
+    "porque": "O conceito inclui recursos de tecnologia assistiva."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 13.146/2015, art. 3º",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-pcd-02",
+  "materia": "cidadania",
+  "topico": "pcd",
+  "dificuldade": 2,
+  "enunciado": "A recusa de adaptações razoáveis é considerada discriminação em razão da deficiência.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Art. 4º, § 1º.",
+  "fontes": [
+   {
+    "titulo": "Lei 13.146/2015, art. 4º, § 1º",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-pcd-03",
+  "materia": "cidadania",
+  "topico": "pcd",
+  "dificuldade": 2,
+  "enunciado": "A Resolução CNJ 401/2021 adota, como regra geral para a acessibilidade:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "o desenho universal, com adaptação razoável quando justificável.",
+    "correta": true,
+    "porque": "Art. 1º, § 1º."
+   },
+   {
+    "texto": "a adaptação individual, dispensado o desenho universal.",
+    "correta": false,
+    "porque": "Inverte a regra."
+   },
+   {
+    "texto": "a criação de ambientes separados.",
+    "correta": false,
+    "porque": "Contraria a inclusão."
+   },
+   {
+    "texto": "o atendimento apenas remoto.",
+    "correta": false,
+    "porque": "Não previsto como regra."
+   },
+   {
+    "texto": "a acessibilidade somente em obras novas.",
+    "correta": false,
+    "porque": "Não há essa limitação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 401/2021, art. 1º, § 1º",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/3987",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-sustentabilidade-01",
+  "materia": "cidadania",
+  "topico": "sustentabilidade",
+  "dificuldade": 1,
+  "enunciado": "Pela Resolução CNJ 400/2021, o instrumento que os órgãos do Judiciário usam para planejar as ações de sustentabilidade é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Plano de Logística Sustentável (PLS).",
+    "correta": true,
+    "porque": "Arts. 4º e 5º."
+   },
+   {
+    "texto": "Plano Diretor de TIC.",
+    "correta": false,
+    "porque": "É da área de tecnologia."
+   },
+   {
+    "texto": "Plano de Contratações Anual, isoladamente.",
+    "correta": false,
+    "porque": "Não é o instrumento de sustentabilidade."
+   },
+   {
+    "texto": "Balanço patrimonial.",
+    "correta": false,
+    "porque": "É contábil."
+   },
+   {
+    "texto": "Plano de Contingência.",
+    "correta": false,
+    "porque": "Trata de continuidade."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 400/2021, arts. 4º e 5º",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/3986",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-sustentabilidade-02",
+  "materia": "cidadania",
+  "topico": "sustentabilidade",
+  "dificuldade": 2,
+  "enunciado": "O Plano de Logística Sustentável é documento interno do órgão, dispensada a sua publicação.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "O art. 8º manda instituir o PLS por ato do presidente e publicá-lo no sítio eletrônico.",
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 400/2021, art. 8º",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/3986",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "cidadania-sustentabilidade-03",
+  "materia": "cidadania",
+  "topico": "sustentabilidade",
+  "dificuldade": 2,
+  "enunciado": "As contratações do Poder Judiciário devem observar critérios de sustentabilidade apenas em obras.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "O art. 21 abrange bens, serviços e obras.",
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 400/2021, art. 21",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/3986",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-ia-judiciario-01",
+  "materia": "cidadania",
+  "topico": "ia-judiciario",
+  "dificuldade": 1,
+  "enunciado": "A norma do CNJ vigente sobre o desenvolvimento e o uso de inteligência artificial no Judiciário é a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Resolução 615/2025.",
+    "correta": true,
+    "porque": "O art. 46 dela revogou a 332/2020."
+   },
+   {
+    "texto": "Resolução 332/2020.",
+    "correta": false,
+    "porque": "Revogada. O edital do TRF4 de 2025 ainda a citava."
+   },
+   {
+    "texto": "Resolução 400/2021.",
+    "correta": false,
+    "porque": "Trata de sustentabilidade."
+   },
+   {
+    "texto": "Resolução 401/2021.",
+    "correta": false,
+    "porque": "Trata de acessibilidade."
+   },
+   {
+    "texto": "Resolução 91/2009.",
+    "correta": false,
+    "porque": "Trata de sistemas de gestão de processos e documentos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 615/2025, art. 46",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/6001",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-ia-judiciario-02",
+  "materia": "cidadania",
+  "topico": "ia-judiciario",
+  "dificuldade": 2,
+  "enunciado": "Pela Resolução CNJ 615/2025, é vedada, por risco excessivo, a solução de IA que:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "não possibilite a revisão humana dos resultados propostos.",
+    "correta": true,
+    "porque": "Art. 10, I."
+   },
+   {
+    "texto": "ajude a redigir minutas com supervisão.",
+    "correta": false,
+    "porque": "O uso supervisionado não é vedado por si só."
+   },
+   {
+    "texto": "classifique documentos por assunto.",
+    "correta": false,
+    "porque": "Atividade auxiliar não vedada."
+   },
+   {
+    "texto": "resuma textos para o servidor.",
+    "correta": false,
+    "porque": "Uso auxiliar."
+   },
+   {
+    "texto": "seja desenvolvida pelo próprio tribunal.",
+    "correta": false,
+    "porque": "O desenvolvimento próprio é permitido."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 615/2025, art. 10",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/6001",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-ia-judiciario-03",
+  "materia": "cidadania",
+  "topico": "ia-judiciario",
+  "dificuldade": 2,
+  "enunciado": "Soluções de IA de alto risco devem passar por avaliação de impacto algorítmico.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Art. 14.",
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 615/2025, art. 14",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/6001",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-ia-judiciario-04",
+  "materia": "cidadania",
+  "topico": "ia-judiciario",
+  "dificuldade": 2,
+  "enunciado": "É permitido usar IA generativa privada e externa ao Judiciário para finalidades de alto risco.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "O art. 19 veda o uso de LLMs privados ou externos para finalidades de risco excessivo ou alto.",
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 615/2025, art. 19",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/6001",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-ia-judiciario-05",
+  "materia": "cidadania",
+  "topico": "ia-judiciario",
+  "dificuldade": 2,
+  "enunciado": "A plataforma em que os tribunais cadastram suas soluções de IA é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Sinapses.",
+    "correta": true,
+    "porque": "Citada na Resolução 615 para o registro das soluções."
+   },
+   {
+    "texto": "PJe.",
+    "correta": false,
+    "porque": "É o processo judicial eletrônico."
+   },
+   {
+    "texto": "DataJud.",
+    "correta": false,
+    "porque": "Base nacional de dados processuais."
+   },
+   {
+    "texto": "Keycloak.",
+    "correta": false,
+    "porque": "Servidor de autenticação."
+   },
+   {
+    "texto": "PLS-Jud.",
+    "correta": false,
+    "porque": "Sistema de dados de sustentabilidade."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 615/2025",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/6001",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-inovacao-01",
+  "materia": "cidadania",
+  "topico": "inovacao",
+  "dificuldade": 1,
+  "enunciado": "No design thinking, a etapa que busca compreender as necessidades e o contexto das pessoas é a de:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "empatia.",
+    "correta": true,
+    "porque": "Vem antes de definir o problema e idear."
+   },
+   {
+    "texto": "prototipação.",
+    "correta": false,
+    "porque": "Materializa ideias."
+   },
+   {
+    "texto": "teste.",
+    "correta": false,
+    "porque": "Avalia o protótipo."
+   },
+   {
+    "texto": "ideação.",
+    "correta": false,
+    "porque": "Gera alternativas."
+   },
+   {
+    "texto": "implantação.",
+    "correta": false,
+    "porque": "Coloca em uso."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-inovacao-02",
+  "materia": "cidadania",
+  "topico": "inovacao",
+  "dificuldade": 2,
+  "enunciado": "Inovação aberta é a abordagem em que a organização:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "combina ideias internas e externas, colaborando com outros atores.",
+    "correta": true,
+    "porque": "Conceito associado a Henry Chesbrough."
+   },
+   {
+    "texto": "publica obrigatoriamente todo o seu código.",
+    "correta": false,
+    "porque": "Isso seria código aberto."
+   },
+   {
+    "texto": "inova apenas com equipe própria e em sigilo.",
+    "correta": false,
+    "porque": "É o modelo fechado."
+   },
+   {
+    "texto": "dispensa o usuário do processo.",
+    "correta": false,
+    "porque": "É o oposto."
+   },
+   {
+    "texto": "compra somente soluções prontas.",
+    "correta": false,
+    "porque": "Não é a definição."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-sustentabilidade-04",
+  "materia": "cidadania",
+  "topico": "sustentabilidade",
+  "dificuldade": 1,
+  "enunciado": "Os Objetivos de Desenvolvimento Sustentável da Agenda 2030 da ONU são:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "17",
+    "correta": true,
+    "porque": "Desdobrados em 169 metas."
+   },
+   {
+    "texto": "8",
+    "correta": false,
+    "porque": "Eram os Objetivos do Milênio."
+   },
+   {
+    "texto": "10",
+    "correta": false,
+    "porque": "Não."
+   },
+   {
+    "texto": "21",
+    "correta": false,
+    "porque": "Confunde com a Agenda 21."
+   },
+   {
+    "texto": "30",
+    "correta": false,
+    "porque": "Confunde com o ano."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "cidadania-pcd-04",
+  "materia": "cidadania",
+  "topico": "pcd",
+  "dificuldade": 2,
+  "enunciado": "Na Lei 13.146/2015, as barreiras existentes nos sistemas e meios de tecnologia da informação são classificadas como barreiras:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "tecnológicas.",
+    "correta": true,
+    "porque": "Art. 3º, IV."
+   },
+   {
+    "texto": "urbanísticas.",
+    "correta": false,
+    "porque": "Vias e espaços públicos."
+   },
+   {
+    "texto": "arquitetônicas.",
+    "correta": false,
+    "porque": "Edifícios."
+   },
+   {
+    "texto": "nos transportes.",
+    "correta": false,
+    "porque": "Sistemas e meios de transporte."
+   },
+   {
+    "texto": "atitudinais.",
+    "correta": false,
+    "porque": "Atitudes e comportamentos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 13.146/2015, art. 3º",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ }
+]

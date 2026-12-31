@@ -1,0 +1,37 @@
+[
+ {
+  "id": "fc-ingles-tecnico-vocabulario-01",
+  "materia": "ingles-tecnico",
+  "topico": "vocabulario",
+  "frente": "deprecated",
+  "verso": "desaconselhado, pode ser removido"
+ },
+ {
+  "id": "fc-ingles-tecnico-vocabulario-02",
+  "materia": "ingles-tecnico",
+  "topico": "vocabulario",
+  "frente": "throughput x latency",
+  "verso": "vazão x tempo de resposta"
+ },
+ {
+  "id": "fc-ingles-tecnico-vocabulario-03",
+  "materia": "ingles-tecnico",
+  "topico": "vocabulario",
+  "frente": "outage",
+  "verso": "indisponibilidade"
+ },
+ {
+  "id": "fc-ingles-tecnico-vocabulario-04",
+  "materia": "ingles-tecnico",
+  "topico": "vocabulario",
+  "frente": "rollback",
+  "verso": "reversão para o estado anterior"
+ },
+ {
+  "id": "fc-ingles-tecnico-vocabulario-05",
+  "materia": "ingles-tecnico",
+  "topico": "vocabulario",
+  "frente": "eventually",
+  "verso": "com o tempo, por fim (não \"eventualmente\")"
+ }
+]

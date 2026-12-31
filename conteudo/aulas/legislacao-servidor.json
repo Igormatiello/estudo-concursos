@@ -1,0 +1,122 @@
+[
+ {
+  "id": "aula-legislacao-servidor-lei-8112-01",
+  "materia": "legislacao-servidor",
+  "topico": "lei-8112",
+  "titulo": "Lei 8.112: do provimento ao exercício",
+  "minutos": 8,
+  "texto": [
+   "A sequência é nomeação, posse e exercício. A posse ocorre em até 30 dias da publicação do ato de provimento e só existe no provimento por nomeação.",
+   "Empossado, o servidor tem 15 dias para entrar em exercício. Sem posse no prazo, o ato fica sem efeito; sem exercício no prazo, há exoneração."
+  ],
+  "exemplo": "Nomeação publicada em 1º de março: posse até 30 dias depois. Posse em 10 de março: exercício em até 15 dias.",
+  "pontos": [
+   "Posse: 30 dias. Exercício: 15 dias.",
+   "Provimento: nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução."
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 8.112/1990, arts. 8º a 15",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida"
+ },
+ {
+  "id": "aula-legislacao-servidor-lei-8112-02",
+  "materia": "legislacao-servidor",
+  "topico": "lei-8112",
+  "titulo": "Lei 8.112: regime disciplinar",
+  "minutos": 9,
+  "texto": [
+   "As penalidades são advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e de função comissionada.",
+   "A prescrição da ação disciplinar é de 5 anos para demissão, 2 anos para suspensão e 180 dias para advertência, contada de quando o fato se tornou conhecido."
+  ],
+  "exemplo": "Fato punível com suspensão conhecido em 2026: a Administração tem 2 anos, interrompidos pela abertura de sindicância ou PAD.",
+  "pontos": [
+   "Abandono de cargo e inassiduidade habitual dão demissão.",
+   "Exoneração não é penalidade."
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 8.112/1990, arts. 127 a 143",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida"
+ },
+ {
+  "id": "aula-legislacao-servidor-processo-9784-01",
+  "materia": "legislacao-servidor",
+  "topico": "processo-9784",
+  "titulo": "Processo administrativo: o essencial",
+  "minutos": 6,
+  "texto": [
+   "A Lei 9.784/1999 regula o processo na Administração Federal. Não podem ser delegados atos normativos, decisão de recursos e matérias de competência exclusiva.",
+   "A Administração decai em 5 anos do direito de anular atos com efeitos favoráveis, salvo má-fé."
+  ],
+  "exemplo": "Um benefício concedido há 7 anos a servidor de boa-fé não pode mais ser anulado.",
+  "pontos": [
+   "NO.DE.CEX não se delega: NOrmativos, DEcisão de recursos, Competência EXclusiva."
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 9.784/1999",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida"
+ },
+ {
+  "id": "aula-legislacao-servidor-constituicao-01",
+  "materia": "legislacao-servidor",
+  "topico": "constituicao",
+  "titulo": "Art. 37 e estabilidade",
+  "minutos": 6,
+  "texto": [
+   "O art. 37 traz legalidade, impessoalidade, moralidade, publicidade e eficiência. O concurso vale até 2 anos, prorrogável uma vez por igual período.",
+   "A estabilidade vem após 3 anos de efetivo exercício (art. 41)."
+  ],
+  "exemplo": "Concurso com validade de 2 anos prorrogado uma vez pode chegar a 4 anos.",
+  "pontos": [
+   "LIMPE.",
+   "Estabilidade: 3 anos."
+  ],
+  "fontes": [
+   {
+    "titulo": "Constituição Federal de 1988, arts. 37 e 41",
+    "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida"
+ },
+ {
+  "id": "aula-legislacao-servidor-improbidade-01",
+  "materia": "legislacao-servidor",
+  "topico": "improbidade",
+  "titulo": "Improbidade administrativa",
+  "minutos": 7,
+  "texto": [
+   "A Lei 8.429/1992, reescrita em boa parte pela Lei 14.230/2021, só pune condutas dolosas. São três grupos: enriquecimento ilícito (art. 9º), lesão ao erário (art. 10) e atentado contra princípios (art. 11).",
+   "A ação prescreve em 8 anos."
+  ],
+  "exemplo": "Receber presente de fornecedor interessado é enriquecimento ilícito.",
+  "pontos": [
+   "Elemento exigido: dolo",
+   "Prazo de prescrição: 8 anos",
+   "Os três grupos: arts. 9º (enriquecimento), 10 (erário) e 11 (princípios)"
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 8.429/1992, arts. 1º, 9º a 11 e 23",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1992/lei-8429-2-junho-1992-357452-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida"
+ }
+]

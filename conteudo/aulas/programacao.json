@@ -1,0 +1,184 @@
+[
+ {
+  "id": "aula-programacao-logica-01",
+  "materia": "programacao",
+  "topico": "logica",
+  "titulo": "Complexidade e busca",
+  "minutos": 7,
+  "texto": [
+   "A notação O descreve como o custo cresce com a entrada. Busca sequencial é O(n); busca binária é O(log n), mas exige dados ordenados.",
+   "Ordenações simples (bolha, inserção) são O(n²); merge sort é O(n log n); quicksort é O(n log n) em média e O(n²) no pior caso."
+  ],
+  "exemplo": "Em 1.000.000 de registros ordenados, a busca binária resolve em cerca de 20 comparações.",
+  "pontos": [
+   "Binária exige ordem.",
+   "Quicksort: pior caso O(n²)."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-programacao-estruturas-01",
+  "materia": "programacao",
+  "topico": "estruturas",
+  "titulo": "Pilha, fila, lista e árvore",
+  "minutos": 7,
+  "texto": [
+   "Pilha é LIFO; fila é FIFO. Lista encadeada insere no início sem deslocar elementos, mas não tem acesso direto por índice.",
+   "Na árvore binária de busca, o percurso em ordem devolve as chaves ordenadas."
+  ],
+  "exemplo": "O botão \"desfazer\" usa pilha; a fila de impressão usa fila.",
+  "pontos": [
+   "LIFO = pilha; FIFO = fila."
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Python, estruturas de dados",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-programacao-python-01",
+  "materia": "programacao",
+  "topico": "python",
+  "titulo": "Python: listas, fatias e armadilhas",
+  "minutos": 8,
+  "texto": [
+   "Atribuir uma lista a outro nome não copia. A fatia x[i:j] inclui i e exclui j.",
+   "O valor padrão de um parâmetro é avaliado uma única vez, na definição da função."
+  ],
+  "exemplo": "Para copiar: b = a[:] ou b = list(a).",
+  "codigo": "a = [1, 2, 3]\ncopia = a[:]\ncopia.append(4)\nprint(a)  # [1, 2, 3]",
+  "pontos": [
+   "Tupla é imutável; lista é mutável.",
+   "Evite valor padrão mutável."
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Python, estruturas de dados",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-programacao-java-01",
+  "materia": "programacao",
+  "topico": "java",
+  "titulo": "Java: herança, interfaces e exceções",
+  "minutos": 9,
+  "texto": [
+   "Java tem herança simples de classes e implementação múltipla de interfaces. Classe abstrata não se instancia, mas pode ter código.",
+   "Sobrescrita redefine um método herdado com a mesma assinatura; sobrecarga cria métodos de mesmo nome com parâmetros diferentes. Exceções verificadas precisam ser capturadas ou declaradas."
+  ],
+  "exemplo": "IOException é verificada; NullPointerException não é.",
+  "codigo": "abstract class Forma {\n  abstract double area();\n}\nclass Quadrado extends Forma {\n  double lado = 2;\n  @Override double area() { return lado * lado; }\n}",
+  "pontos": [
+   "extends: uma classe; implements: várias interfaces."
+  ],
+  "fontes": [
+   {
+    "titulo": "Tutorial Java (Oracle), classes abstratas",
+    "url": "https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-programacao-php-01",
+  "materia": "programacao",
+  "topico": "php",
+  "titulo": "PHP: comparação e referências",
+  "minutos": 6,
+  "texto": [
+   "== compara após possíveis conversões; === exige mesmo tipo e valor. No PHP 8, comparar número com texto não numérico passou a converter o número em texto."
+  ],
+  "exemplo": "0 == \"a\" é false no PHP 8.",
+  "pontos": [
+   "Prefira ===."
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual do PHP, operadores de comparação",
+    "url": "https://www.php.net/manual/en/language.operators.comparison.php",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-programacao-csharp-01",
+  "materia": "programacao",
+  "topico": "csharp",
+  "titulo": "C#: tipos de valor e propriedades",
+  "minutos": 6,
+  "texto": [
+   "Struct e enum são tipos de valor; class, interface, delegate e array são de referência. Propriedades encapsulam campos com get e set."
+  ],
+  "exemplo": "public int Idade { get; private set; } permite ler de fora e alterar só na classe.",
+  "pontos": [
+   "Atribuir um struct copia; atribuir um objeto copia a referência."
+  ],
+  "fontes": [
+   {
+    "titulo": "Referência do C#, tipos de valor",
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-programacao-javascript-01",
+  "materia": "programacao",
+  "topico": "javascript",
+  "titulo": "JavaScript: tipos e closures",
+  "minutos": 6,
+  "texto": [
+   "Com texto, + concatena; os outros operadores aritméticos convertem para número. typeof null devolve \"object\".",
+   "Uma closure é uma função que mantém acesso às variáveis do escopo onde foi criada."
+  ],
+  "exemplo": "Um contador privado sem variável global.",
+  "pontos": [
+   "\"2\" + 2 = \"22\"; \"2\" * 2 = 4."
+  ],
+  "fontes": [
+   {
+    "titulo": "Resultado conferido executando o código",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-codigo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-programacao-linguagem-c-01",
+  "materia": "programacao",
+  "topico": "linguagem-c",
+  "titulo": "C: ponteiros e memória",
+  "minutos": 7,
+  "texto": [
+   "Ponteiro guarda um endereço: &x obtém o endereço, *p acessa o valor. Memória dinâmica vem de malloc e volta com free. String é vetor de char terminado em nulo."
+  ],
+  "exemplo": "int x = 5; int *p = &x; *p = 7; faz x valer 7.",
+  "pontos": [
+   "Operador &: endereço de",
+   "Operador *: valor apontado"
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

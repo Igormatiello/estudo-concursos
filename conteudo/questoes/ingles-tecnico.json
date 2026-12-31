@@ -1,0 +1,314 @@
+[
+ {
+  "id": "ingles-tecnico-leitura-01",
+  "materia": "ingles-tecnico",
+  "topico": "leitura",
+  "dificuldade": 1,
+  "enunciado": "Text: \"A service should fail fast when a dependency is unavailable. Waiting indefinitely holds threads and connections, and the failure may spread to other services. A circuit breaker stops sending requests for a while, giving the dependency time to recover.\"\n\nAccording to the text, waiting indefinitely:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "may spread the failure to other services.",
+    "correta": true,
+    "porque": "É dito na segunda frase."
+   },
+   {
+    "texto": "makes the dependency recover faster.",
+    "correta": false,
+    "porque": "O texto diz o contrário."
+   },
+   {
+    "texto": "frees connections.",
+    "correta": false,
+    "porque": "A espera as retém."
+   },
+   {
+    "texto": "is recommended.",
+    "correta": false,
+    "porque": "O texto recomenda falhar rápido."
+   },
+   {
+    "texto": "only affects the user interface.",
+    "correta": false,
+    "porque": "Não é mencionado."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ingles-tecnico-leitura-02",
+  "materia": "ingles-tecnico",
+  "topico": "leitura",
+  "dificuldade": 2,
+  "enunciado": "Text: \"A service should fail fast when a dependency is unavailable. Waiting indefinitely holds threads and connections, and the failure may spread to other services. A circuit breaker stops sending requests for a while, giving the dependency time to recover.\"\n\nThe purpose of a circuit breaker is to:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "stop requests temporarily so the dependency can recover.",
+    "correta": true,
+    "porque": "É a última frase."
+   },
+   {
+    "texto": "increase the number of threads.",
+    "correta": false,
+    "porque": "Não é dito."
+   },
+   {
+    "texto": "retry forever.",
+    "correta": false,
+    "porque": "É o oposto."
+   },
+   {
+    "texto": "encrypt the requests.",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "remove the dependency permanently.",
+    "correta": false,
+    "porque": "A pausa é temporária."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ingles-tecnico-leitura-03",
+  "materia": "ingles-tecnico",
+  "topico": "leitura",
+  "dificuldade": 2,
+  "enunciado": "Text: \"A service should fail fast when a dependency is unavailable. Waiting indefinitely holds threads and connections, and the failure may spread to other services. A circuit breaker stops sending requests for a while, giving the dependency time to recover.\"\n\nIn the text, \"fail fast\" means reporting the error quickly instead of waiting.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "É o sentido explicado pela segunda frase.",
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ingles-tecnico-vocabulario-01",
+  "materia": "ingles-tecnico",
+  "topico": "vocabulario",
+  "dificuldade": 1,
+  "enunciado": "In software, a \"deprecated\" feature is one that:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "is still available but discouraged and may be removed.",
+    "correta": true,
+    "porque": "É o sentido usual."
+   },
+   {
+    "texto": "was just released.",
+    "correta": false,
+    "porque": "Não."
+   },
+   {
+    "texto": "is mandatory.",
+    "correta": false,
+    "porque": "Não."
+   },
+   {
+    "texto": "has no bugs.",
+    "correta": false,
+    "porque": "Não."
+   },
+   {
+    "texto": "is faster.",
+    "correta": false,
+    "porque": "Não."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ingles-tecnico-vocabulario-02",
+  "materia": "ingles-tecnico",
+  "topico": "vocabulario",
+  "dificuldade": 2,
+  "enunciado": "The word \"throughput\" refers to the amount of work processed per unit of time.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Vazão; difere de latency, o tempo de resposta.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ingles-tecnico-vocabulario-03",
+  "materia": "ingles-tecnico",
+  "topico": "vocabulario",
+  "dificuldade": 2,
+  "enunciado": "In the sentence \"The patch mitigates the vulnerability\", \"mitigates\" means:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "reduces the impact of.",
+    "correta": true,
+    "porque": "Atenua, sem necessariamente eliminar."
+   },
+   {
+    "texto": "creates.",
+    "correta": false,
+    "porque": "Sentido oposto."
+   },
+   {
+    "texto": "ignores.",
+    "correta": false,
+    "porque": "Não."
+   },
+   {
+    "texto": "documents.",
+    "correta": false,
+    "porque": "Não."
+   },
+   {
+    "texto": "copies.",
+    "correta": false,
+    "porque": "Não."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ingles-tecnico-vocabulario-04",
+  "materia": "ingles-tecnico",
+  "topico": "vocabulario",
+  "dificuldade": 2,
+  "enunciado": "\"Backward compatible\" means that a new version still works with things made for older versions.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Compatibilidade retroativa.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ingles-tecnico-leitura-04",
+  "materia": "ingles-tecnico",
+  "topico": "leitura",
+  "dificuldade": 2,
+  "enunciado": "Text: \"Backups are only useful if they can be restored. Teams should schedule restore drills and record how long recovery takes.\"\n\nThe text recommends:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "practicing restoration and measuring recovery time.",
+    "correta": true,
+    "porque": "\"Restore drills\" são simulados de restauração."
+   },
+   {
+    "texto": "deleting old backups weekly.",
+    "correta": false,
+    "porque": "Não é dito."
+   },
+   {
+    "texto": "trusting backups without testing.",
+    "correta": false,
+    "porque": "É o oposto."
+   },
+   {
+    "texto": "recording only the backup size.",
+    "correta": false,
+    "porque": "O registro é do tempo de recuperação."
+   },
+   {
+    "texto": "avoiding scheduled tasks.",
+    "correta": false,
+    "porque": "É o oposto."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "ingles-tecnico-leitura-05",
+  "materia": "ingles-tecnico",
+  "topico": "leitura",
+  "dificuldade": 2,
+  "enunciado": "Text: \"The new release is backward compatible, but the legacy endpoint is deprecated and will be removed next year.\"\n\nIt is correct to say that the legacy endpoint:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "still works now but should be replaced.",
+    "correta": true,
+    "porque": "Deprecated, com remoção futura."
+   },
+   {
+    "texto": "has already been removed.",
+    "correta": false,
+    "porque": "A remoção é no próximo ano."
+   },
+   {
+    "texto": "is the recommended option.",
+    "correta": false,
+    "porque": "É o contrário."
+   },
+   {
+    "texto": "breaks older clients today.",
+    "correta": false,
+    "porque": "A versão é compatível."
+   },
+   {
+    "texto": "was created in the new release.",
+    "correta": false,
+    "porque": "É legado."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

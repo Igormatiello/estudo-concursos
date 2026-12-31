@@ -1,0 +1,65 @@
+[
+ {
+  "id": "fc-banco-de-dados-modelo-er-01",
+  "materia": "banco-de-dados",
+  "topico": "modelo-er",
+  "frente": "Relacionamento N:M no relacional",
+  "verso": "Tabela associativa"
+ },
+ {
+  "id": "fc-banco-de-dados-normalizacao-01",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "frente": "2FN",
+  "verso": "Sem dependência parcial da chave"
+ },
+ {
+  "id": "fc-banco-de-dados-normalizacao-02",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "frente": "3FN",
+  "verso": "Sem dependência transitiva"
+ },
+ {
+  "id": "fc-banco-de-dados-sql-agregacao-01",
+  "materia": "banco-de-dados",
+  "topico": "sql-agregacao",
+  "frente": "WHERE x HAVING",
+  "verso": "Filtra linhas x filtra grupos"
+ },
+ {
+  "id": "fc-banco-de-dados-sql-consultas-01",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "frente": "Testar nulo",
+  "verso": "IS NULL"
+ },
+ {
+  "id": "fc-banco-de-dados-ddl-restricoes-01",
+  "materia": "banco-de-dados",
+  "topico": "ddl-restricoes",
+  "frente": "DCL",
+  "verso": "GRANT e REVOKE"
+ },
+ {
+  "id": "fc-banco-de-dados-transacoes-01",
+  "materia": "banco-de-dados",
+  "topico": "transacoes",
+  "frente": "ACID",
+  "verso": "Atomicidade, consistência, isolamento, durabilidade"
+ },
+ {
+  "id": "fc-banco-de-dados-plsql-sgbd-01",
+  "materia": "banco-de-dados",
+  "topico": "plsql-sgbd",
+  "frente": "Seções do bloco",
+  "verso": "DECLARE, BEGIN, EXCEPTION, END"
+ },
+ {
+  "id": "fc-banco-de-dados-plsql-sgbd-02",
+  "materia": "banco-de-dados",
+  "topico": "plsql-sgbd",
+  "frente": "Mecanismo padrão do MySQL",
+  "verso": "InnoDB"
+ }
+]

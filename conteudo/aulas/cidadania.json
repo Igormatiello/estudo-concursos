@@ -1,0 +1,115 @@
+[
+ {
+  "id": "aula-cidadania-lgpd-01",
+  "materia": "cidadania",
+  "topico": "lgpd",
+  "titulo": "LGPD: papéis e princípios",
+  "minutos": 8,
+  "texto": [
+   "Titular é a pessoa a quem os dados se referem. Controlador decide sobre o tratamento; operador trata em nome dele; o encarregado faz a comunicação com titulares e com a ANPD.",
+   "Entre os princípios estão finalidade, adequação, necessidade, livre acesso, qualidade, transparência, segurança, prevenção, não discriminação e responsabilização."
+  ],
+  "exemplo": "Um tribunal que coleta biometria para controle de acesso é controlador de um dado sensível; a empresa que processa a folha em nome dele é operadora.",
+  "pontos": [
+   "Sensível: origem racial, religião, opinião política, saúde, vida sexual, genético, biométrico, filiação sindical.",
+   "Consentimento é só uma das bases legais."
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 13.709/2018 (LGPD), arts. 5º a 7º",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida"
+ },
+ {
+  "id": "aula-cidadania-ia-judiciario-01",
+  "materia": "cidadania",
+  "topico": "ia-judiciario",
+  "titulo": "Resolução CNJ 615/2025",
+  "minutos": 9,
+  "texto": [
+   "A 615 substituiu a 332/2020. Ela classifica soluções por risco, veda as de risco excessivo (art. 10) e exige governança para as de alto risco, incluindo avaliação de impacto algorítmico.",
+   "Há supervisão humana obrigatória, um Comitê Nacional de IA do Judiciário e o registro das soluções no Sinapses."
+  ],
+  "exemplo": "Um sistema que ranqueie pessoas pelo comportamento para avaliar a plausibilidade de direitos é vedado.",
+  "pontos": [
+   "332/2020 revogada.",
+   "LLM externo não serve para finalidade de alto risco."
+  ],
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 615/2025",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/6001",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida"
+ },
+ {
+  "id": "aula-cidadania-pcd-01",
+  "materia": "cidadania",
+  "topico": "pcd",
+  "titulo": "Inclusão da pessoa com deficiência",
+  "minutos": 7,
+  "texto": [
+   "A Lei 13.146/2015 (Estatuto) define barreiras, acessibilidade, desenho universal e adaptação razoável. Recusar adaptação razoável é discriminação."
+  ],
+  "exemplo": "Um portal sem leitor de tela compatível é uma barreira nas comunicações e na tecnologia.",
+  "pontos": [
+   "Desenho universal é a regra; adaptação razoável, o complemento."
+  ],
+  "fontes": [
+   {
+    "titulo": "Lei 13.146/2015, arts. 3º e 4º",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida"
+ },
+ {
+  "id": "aula-cidadania-sustentabilidade-01",
+  "materia": "cidadania",
+  "topico": "sustentabilidade",
+  "titulo": "Resolução CNJ 400/2021",
+  "minutos": 5,
+  "texto": [
+   "Ela define a política de sustentabilidade no Judiciário. Cada órgão mantém um Plano de Logística Sustentável, com indicadores, metas e plano de ações, publicado no site."
+  ],
+  "exemplo": "Meta de reduzir consumo de papel, com indicador anual acompanhado no PLS.",
+  "pontos": [
+   "PLS é o instrumento central."
+  ],
+  "fontes": [
+   {
+    "titulo": "Resolução CNJ 400/2021",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/3986",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida"
+ },
+ {
+  "id": "aula-cidadania-inovacao-01",
+  "materia": "cidadania",
+  "topico": "inovacao",
+  "titulo": "Inovação e design thinking",
+  "minutos": 5,
+  "texto": [
+   "O design thinking passa por empatia, definição, ideação, prototipação e teste, em ciclos. Inovação aberta combina ideias de dentro e de fora. Laboratórios de inovação são espaços para experimentar."
+  ],
+  "exemplo": "Antes de redesenhar um formulário, observar quem o preenche.",
+  "pontos": [
+   "Primeira etapa do design thinking: empatia",
+   "Inovação aberta: ideias internas e externas"
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

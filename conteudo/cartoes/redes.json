@@ -1,0 +1,65 @@
+[
+ {
+  "id": "fc-redes-modelos-01",
+  "materia": "redes",
+  "topico": "modelos",
+  "frente": "Camada do roteador",
+  "verso": "Rede (3)"
+ },
+ {
+  "id": "fc-redes-enderecamento-01",
+  "materia": "redes",
+  "topico": "enderecamento",
+  "frente": "Hosts em um /26",
+  "verso": "62"
+ },
+ {
+  "id": "fc-redes-enderecamento-02",
+  "materia": "redes",
+  "topico": "enderecamento",
+  "frente": "Faixas privadas",
+  "verso": "10/8, 172.16/12, 192.168/16"
+ },
+ {
+  "id": "fc-redes-protocolos-01",
+  "materia": "redes",
+  "topico": "protocolos",
+  "frente": "Registro MX",
+  "verso": "Servidor de correio do domínio"
+ },
+ {
+  "id": "fc-redes-protocolos-02",
+  "materia": "redes",
+  "topico": "protocolos",
+  "frente": "Handshake TCP",
+  "verso": "SYN, SYN-ACK, ACK"
+ },
+ {
+  "id": "fc-redes-equipamentos-01",
+  "materia": "redes",
+  "topico": "equipamentos",
+  "frente": "802.1Q e 802.1X",
+  "verso": "1Q: VLAN. 1X: autenticação por porta"
+ },
+ {
+  "id": "fc-redes-gerencia-01",
+  "materia": "redes",
+  "topico": "gerencia",
+  "frente": "MIB",
+  "verso": "Base de objetos gerenciados por SNMP"
+ },
+ {
+  "id": "fc-redes-meios-01",
+  "materia": "redes",
+  "topico": "meios",
+  "frente": "Limite do par trançado",
+  "verso": "100 m"
+ },
+ {
+  "id": "fc-redes-meios-02",
+  "materia": "redes",
+  "topico": "meios",
+  "frente": "Fibra de longa distância",
+  "verso": "monomodo"
+ }
+]

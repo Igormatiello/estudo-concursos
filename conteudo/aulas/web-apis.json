@@ -1,0 +1,70 @@
+[
+ {
+  "id": "aula-web-apis-http-rest-01",
+  "materia": "web-apis",
+  "topico": "http-rest",
+  "titulo": "HTTP para APIs REST",
+  "minutos": 8,
+  "texto": [
+   "Métodos seguros não pretendem mudar o estado (GET, HEAD, OPTIONS). Idempotentes são os que, repetidos, têm no servidor o mesmo efeito pretendido de uma única requisição (a resposta pode mudar) (os seguros, PUT e DELETE). POST não é idempotente.",
+   "Status: 2xx sucesso, 3xx redirecionamento, 4xx erro do cliente, 5xx erro do servidor."
+  ],
+  "exemplo": "POST /processos cria e responde 201; PUT /processos/7 substitui e pode ser repetido.",
+  "pontos": [
+   "401 = autenticação; 403 = autorização."
+  ],
+  "fontes": [
+   {
+    "titulo": "RFC 9110 (HTTP Semantics)",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-web-apis-autenticacao-01",
+  "materia": "web-apis",
+  "topico": "autenticacao",
+  "titulo": "OAuth 2.0 e JWT",
+  "minutos": 7,
+  "texto": [
+   "No OAuth 2.0 há proprietário do recurso, cliente, servidor de autorização e servidor de recursos. O cliente recebe um token de acesso, sem conhecer a senha do usuário.",
+   "JWT é um formato de token; assinado, garante integridade, mas não esconde o conteúdo."
+  ],
+  "exemplo": "Keycloak atua como servidor de autorização em ambientes com SSO.",
+  "pontos": [
+   "OAuth autoriza; OpenID Connect autentica."
+  ],
+  "fontes": [
+   {
+    "titulo": "RFC 6749 (OAuth 2.0)",
+    "url": "https://www.rfc-editor.org/rfc/rfc6749.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-web-apis-pdpj-spring-01",
+  "materia": "web-apis",
+  "topico": "pdpj-spring",
+  "titulo": "Microsserviços na PDPJ-Br",
+  "minutos": 8,
+  "texto": [
+   "A plataforma usa serviços pequenos e independentes em Java e Spring. O Service Discovery (Eureka) registra instâncias; o API Gateway (Zuul) é a porta de entrada; o broker integra por mensagens."
+  ],
+  "exemplo": "Um novo módulo registra-se no Eureka e passa a ser chamado pelo gateway.",
+  "pontos": [
+   "Flyway versiona o banco; MapStruct mapeia objetos; Swagger documenta."
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Spring, contêiner IoC",
+    "url": "https://docs.spring.io/spring-framework/reference/core/beans/introduction.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

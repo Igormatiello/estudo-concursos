@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { proximaRevisao, sequencia, somaDias, montarSessaoRapida, filtrar } from '../js/logica.js';
+import { corrigirSimulado, respostaCerta, sortearEquilibrado, proximoCartao, contarLinhas, diasAte, materiasDoDia } from '../js/logica.js';
 
 test('datas atravessam mês e ano', () => {
   assert.equal(somaDias('2026-12-30', 3), '2027-01-02');
@@ -40,4 +41,31 @@ test('filtro por situação usa a última resposta', () => {
   const resp = [{ qid: 'a', acertou: false }, { qid: 'a', acertou: true }];
   assert.deepEqual(filtrar(qs, { situacao: 'erradas' }, resp), []);
   assert.deepEqual(filtrar(qs, { situacao: 'ineditas' }, resp), [{ id: 'b' }]);
+});
+
+test('simulado: média ponderada, em branco e erro que anula', () => {
+  const q = (id) => ({ id, materia: 'x', tipo: 'certo-errado', gabarito: true });
+  const grupos = [{ nome: 'g', peso: 1, questoes: [q('a'), q('b')] }, { nome: 'e', peso: 3, questoes: [q('c'), q('d')] }];
+  const r = corrigirSimulado(grupos, { a: true, c: true, d: true });
+  assert.equal(r.partes[0].nota, 5);
+  assert.equal(r.partes[0].brancos, 1);
+  assert.equal(r.media, (5 + 30) / 4);
+  assert.ok(r.passou);
+  assert.equal(corrigirSimulado(grupos, { c: true, d: false }, { anulaErrada: true }).partes[1].nota, 0);
+  assert.equal(respostaCerta({ tipo: 'multipla', alternativas: [{ correta: false }, { correta: true }] }, 1), true);
+  assert.equal(respostaCerta({ tipo: 'multipla', alternativas: [{ correta: true }] }, undefined), false);
+});
+
+test('sorteio equilibrado, flashcards, linhas e datas', () => {
+  const qs = [...Array(10)].map((_, i) => ({ id: i, materia: i < 8 ? 'a' : 'b' }));
+  const s = sortearEquilibrado(qs, 4);
+  assert.equal(s.filter((x) => x.materia === 'b').length, 2);
+  assert.equal(new Set(sortearEquilibrado(qs, 99).map((x) => x.id)).size, 10);
+  assert.equal(proximoCartao(undefined, 'c', true, '2026-12-30').vence, '2026-12-31');
+  assert.equal(proximoCartao({ caixa: 1 }, 'c', true, '2026-12-30').vence, '2027-01-06');
+  assert.equal(proximoCartao({ caixa: 3 }, 'c', false, '2026-12-30').caixa, 0);
+  assert.equal(contarLinhas(''), 0);
+  assert.equal(contarLinhas(`${'a'.repeat(71)}\nb`), 3);
+  assert.equal(diasAte('2027-01-31', '2026-12-30'), 32);
+  assert.deepEqual(materiasDoDia([[], ['x']], '2027-01-04'), ['x']);
 });

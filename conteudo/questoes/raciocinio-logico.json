@@ -1,0 +1,957 @@
+[
+ {
+  "id": "raciocinio-logico-proposicoes-01",
+  "materia": "raciocinio-logico",
+  "topico": "proposicoes",
+  "dificuldade": 1,
+  "enunciado": "A negação de \"Todos os servidores concluíram o treinamento\" é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Pelo menos um servidor não concluiu o treinamento.",
+    "correta": true,
+    "porque": "Para negar \"todos\", basta existir um que não."
+   },
+   {
+    "texto": "Nenhum servidor concluiu o treinamento.",
+    "correta": false,
+    "porque": "Afirma mais do que o necessário: é o contrário, não a negação."
+   },
+   {
+    "texto": "Todos os servidores não concluíram o treinamento.",
+    "correta": false,
+    "porque": "Equivale a \"nenhum concluiu\"."
+   },
+   {
+    "texto": "Alguns servidores concluíram o treinamento.",
+    "correta": false,
+    "porque": "Pode ser verdade junto com a frase original."
+   },
+   {
+    "texto": "Os servidores que concluíram são todos.",
+    "correta": false,
+    "porque": "É a mesma afirmação reescrita."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-proposicoes-02",
+  "materia": "raciocinio-logico",
+  "topico": "proposicoes",
+  "dificuldade": 2,
+  "enunciado": "A proposição \"Se o sistema caiu, então o alerta foi enviado\" é logicamente equivalente a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Se o alerta não foi enviado, então o sistema não caiu.",
+    "correta": true,
+    "porque": "É a contrapositiva: (p → q) ≡ (¬q → ¬p)."
+   },
+   {
+    "texto": "Se o alerta foi enviado, então o sistema caiu.",
+    "correta": false,
+    "porque": "É a recíproca, que não é equivalente."
+   },
+   {
+    "texto": "Se o sistema não caiu, então o alerta não foi enviado.",
+    "correta": false,
+    "porque": "É a inversa, que não é equivalente."
+   },
+   {
+    "texto": "O sistema caiu e o alerta foi enviado.",
+    "correta": false,
+    "porque": "A conjunção exige que ambos ocorram."
+   },
+   {
+    "texto": "O sistema não caiu e o alerta foi enviado.",
+    "correta": false,
+    "porque": "Não preserva a tabela-verdade do condicional."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-proposicoes-03",
+  "materia": "raciocinio-logico",
+  "topico": "proposicoes",
+  "dificuldade": 2,
+  "enunciado": "A negação de \"Se há backup, então a restauração funciona\" é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Há backup e a restauração não funciona.",
+    "correta": true,
+    "porque": "¬(p → q) ≡ p ∧ ¬q."
+   },
+   {
+    "texto": "Se não há backup, a restauração não funciona.",
+    "correta": false,
+    "porque": "É a inversa, outro condicional."
+   },
+   {
+    "texto": "Não há backup ou a restauração funciona.",
+    "correta": false,
+    "porque": "Isso equivale à frase original."
+   },
+   {
+    "texto": "Não há backup e a restauração não funciona.",
+    "correta": false,
+    "porque": "O antecedente precisa ser verdadeiro na negação."
+   },
+   {
+    "texto": "Se há backup, a restauração não funciona.",
+    "correta": false,
+    "porque": "Um condicional não é negado trocando só o consequente."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-proposicoes-04",
+  "materia": "raciocinio-logico",
+  "topico": "proposicoes",
+  "dificuldade": 2,
+  "enunciado": "A proposição (p ∧ ¬p) é uma tautologia.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "É o contrário: p e não p nunca são verdadeiras juntas, logo é uma contradição.",
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "raciocinio-logico-proposicoes-05",
+  "materia": "raciocinio-logico",
+  "topico": "proposicoes",
+  "dificuldade": 2,
+  "enunciado": "A negação de \"p ou q\" é \"não p ou não q\".",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Pela lei de De Morgan, a negação é \"não p E não q\".",
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-argumentacao-01",
+  "materia": "raciocinio-logico",
+  "topico": "argumentacao",
+  "dificuldade": 2,
+  "enunciado": "Premissas: \"Todo analista conhece SQL\" e \"Carla não conhece SQL\". Conclui-se validamente que:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Carla não é analista.",
+    "correta": true,
+    "porque": "Modus tollens: quem é analista conhece SQL; não conhece, logo não é."
+   },
+   {
+    "texto": "Carla é analista.",
+    "correta": false,
+    "porque": "Contraria as premissas."
+   },
+   {
+    "texto": "Quem conhece SQL é analista.",
+    "correta": false,
+    "porque": "É a recíproca da primeira premissa."
+   },
+   {
+    "texto": "Nenhum analista é como Carla em nada.",
+    "correta": false,
+    "porque": "As premissas só falam de SQL."
+   },
+   {
+    "texto": "Carla conhece outra linguagem.",
+    "correta": false,
+    "porque": "Nada foi dito sobre outras linguagens."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-argumentacao-02",
+  "materia": "raciocinio-logico",
+  "topico": "argumentacao",
+  "dificuldade": 2,
+  "enunciado": "Sabe-se que: se chove, o jogo é adiado; o jogo foi adiado. Logo, é correto concluir que choveu.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "É a falácia da afirmação do consequente: o jogo pode ter sido adiado por outro motivo.",
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-argumentacao-03",
+  "materia": "raciocinio-logico",
+  "topico": "argumentacao",
+  "dificuldade": 3,
+  "enunciado": "Ana, Bia e Caio usam, cada um, uma linguagem diferente: Java, PHP e Python. Ana não usa Java nem PHP. Bia não usa PHP. Quem usa PHP?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Caio.",
+    "correta": true,
+    "porque": "Ana usa Python; Bia não usa PHP, então usa Java; sobra PHP para Caio."
+   },
+   {
+    "texto": "Ana.",
+    "correta": false,
+    "porque": "A primeira pista exclui."
+   },
+   {
+    "texto": "Bia.",
+    "correta": false,
+    "porque": "A segunda pista exclui."
+   },
+   {
+    "texto": "Ana ou Bia.",
+    "correta": false,
+    "porque": "Ambas estão excluídas."
+   },
+   {
+    "texto": "Não é possível saber.",
+    "correta": false,
+    "porque": "As pistas determinam uma única distribuição."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-sequencias-01",
+  "materia": "raciocinio-logico",
+  "topico": "sequencias",
+  "dificuldade": 1,
+  "enunciado": "Qual é o próximo termo de 3, 6, 12, 24, …?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "48",
+    "correta": true,
+    "porque": "Cada termo é o dobro do anterior."
+   },
+   {
+    "texto": "30",
+    "correta": false,
+    "porque": "Somaria 6, mas a diferença dobra."
+   },
+   {
+    "texto": "36",
+    "correta": false,
+    "porque": "Somaria 12; a diferença agora é 24."
+   },
+   {
+    "texto": "42",
+    "correta": false,
+    "porque": "Não segue a razão 2."
+   },
+   {
+    "texto": "96",
+    "correta": false,
+    "porque": "É o sexto termo."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-sequencias-02",
+  "materia": "raciocinio-logico",
+  "topico": "sequencias",
+  "dificuldade": 2,
+  "enunciado": "Na sequência 2, 3, 5, 8, 12, 17, …, o próximo termo é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "23",
+    "correta": true,
+    "porque": "As diferenças são 1, 2, 3, 4, 5 e depois 6."
+   },
+   {
+    "texto": "21",
+    "correta": false,
+    "porque": "Somaria 4."
+   },
+   {
+    "texto": "22",
+    "correta": false,
+    "porque": "Somaria 5, que já foi usado."
+   },
+   {
+    "texto": "24",
+    "correta": false,
+    "porque": "Somaria 7."
+   },
+   {
+    "texto": "29",
+    "correta": false,
+    "porque": "Somaria os dois últimos, outra regra."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-sequencias-03",
+  "materia": "raciocinio-logico",
+  "topico": "sequencias",
+  "dificuldade": 2,
+  "enunciado": "Se hoje é quarta-feira, que dia da semana será daqui a 100 dias?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Sexta-feira.",
+    "correta": true,
+    "porque": "100 = 14 semanas + 2 dias; quarta + 2 = sexta."
+   },
+   {
+    "texto": "Quinta-feira.",
+    "correta": false,
+    "porque": "Seria +1."
+   },
+   {
+    "texto": "Sábado.",
+    "correta": false,
+    "porque": "Seria +3."
+   },
+   {
+    "texto": "Quarta-feira.",
+    "correta": false,
+    "porque": "Seria um múltiplo de 7."
+   },
+   {
+    "texto": "Terça-feira.",
+    "correta": false,
+    "porque": "Seria −1."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-numeros-01",
+  "materia": "raciocinio-logico",
+  "topico": "numeros",
+  "dificuldade": 1,
+  "enunciado": "O menor múltiplo comum de 12 e 18 é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "36",
+    "correta": true,
+    "porque": "12 = 2²·3 e 18 = 2·3²; mmc = 2²·3² = 36."
+   },
+   {
+    "texto": "6",
+    "correta": false,
+    "porque": "É o máximo divisor comum."
+   },
+   {
+    "texto": "18",
+    "correta": false,
+    "porque": "Não é múltiplo de 12."
+   },
+   {
+    "texto": "72",
+    "correta": false,
+    "porque": "É múltiplo comum, mas não o menor."
+   },
+   {
+    "texto": "216",
+    "correta": false,
+    "porque": "É o produto, maior que o mmc."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-numeros-02",
+  "materia": "raciocinio-logico",
+  "topico": "numeros",
+  "dificuldade": 2,
+  "enunciado": "Uma equipe fecha 3/5 dos chamados pela manhã e 1/4 do total à tarde. Que fração fica pendente?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "3/20",
+    "correta": true,
+    "porque": "1 − (3/5 + 1/4) = 1 − 17/20 = 3/20."
+   },
+   {
+    "texto": "17/20",
+    "correta": false,
+    "porque": "É a fração já fechada."
+   },
+   {
+    "texto": "2/5",
+    "correta": false,
+    "porque": "Ignora os chamados da tarde."
+   },
+   {
+    "texto": "3/4",
+    "correta": false,
+    "porque": "Ignora os da manhã."
+   },
+   {
+    "texto": "4/9",
+    "correta": false,
+    "porque": "Somou numeradores e denominadores."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-proporcao-01",
+  "materia": "raciocinio-logico",
+  "topico": "proporcao",
+  "dificuldade": 1,
+  "enunciado": "Se 4 servidores processam 1.200 relatórios por hora, quantos processam 6 servidores iguais?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "1.800",
+    "correta": true,
+    "porque": "Cada um faz 300; 6 × 300."
+   },
+   {
+    "texto": "1.600",
+    "correta": false,
+    "porque": "Somou 400."
+   },
+   {
+    "texto": "800",
+    "correta": false,
+    "porque": "Tratou como grandeza inversa."
+   },
+   {
+    "texto": "2.400",
+    "correta": false,
+    "porque": "Dobrou, o que exigiria 8 servidores."
+   },
+   {
+    "texto": "7.200",
+    "correta": false,
+    "porque": "Multiplicou o total por 6."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-proporcao-02",
+  "materia": "raciocinio-logico",
+  "topico": "proporcao",
+  "dificuldade": 2,
+  "enunciado": "Três técnicos, no mesmo ritmo, configuram um laboratório em 8 horas. Em quantas horas 4 técnicos fariam o mesmo?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "6 horas",
+    "correta": true,
+    "porque": "Grandezas inversas: 3 × 8 = 4 × h."
+   },
+   {
+    "texto": "10 h 40 min",
+    "correta": false,
+    "porque": "Tratou como diretas."
+   },
+   {
+    "texto": "4 horas",
+    "correta": false,
+    "porque": "Exigiria 6 técnicos."
+   },
+   {
+    "texto": "7 horas",
+    "correta": false,
+    "porque": "Subtraiu 1 hora por técnico."
+   },
+   {
+    "texto": "5 horas",
+    "correta": false,
+    "porque": "Não mantém o total de 24 horas-técnico."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-proporcao-03",
+  "materia": "raciocinio-logico",
+  "topico": "proporcao",
+  "dificuldade": 2,
+  "enunciado": "Dividindo R$ 900 em partes diretamente proporcionais a 2, 3 e 4, a maior parte é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "R$ 400",
+    "correta": true,
+    "porque": "Cada parte vale 900/9 = 100; a maior é 4 × 100."
+   },
+   {
+    "texto": "R$ 300",
+    "correta": false,
+    "porque": "É a parte do meio."
+   },
+   {
+    "texto": "R$ 450",
+    "correta": false,
+    "porque": "Divisão pela metade, sem proporção."
+   },
+   {
+    "texto": "R$ 200",
+    "correta": false,
+    "porque": "É a menor."
+   },
+   {
+    "texto": "R$ 360",
+    "correta": false,
+    "porque": "Usou proporção sobre 10 partes."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-porcentagem-01",
+  "materia": "raciocinio-logico",
+  "topico": "porcentagem",
+  "dificuldade": 1,
+  "enunciado": "Um equipamento de R$ 2.000 teve desconto de 15%. O preço final é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "R$ 1.700",
+    "correta": true,
+    "porque": "2.000 × 0,85."
+   },
+   {
+    "texto": "R$ 1.985",
+    "correta": false,
+    "porque": "Subtraiu 15 reais."
+   },
+   {
+    "texto": "R$ 300",
+    "correta": false,
+    "porque": "É o valor do desconto."
+   },
+   {
+    "texto": "R$ 1.850",
+    "correta": false,
+    "porque": "Desconto de 7,5%."
+   },
+   {
+    "texto": "R$ 2.300",
+    "correta": false,
+    "porque": "É um acréscimo."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-porcentagem-02",
+  "materia": "raciocinio-logico",
+  "topico": "porcentagem",
+  "dificuldade": 2,
+  "enunciado": "Um aumento de 20% seguido de um desconto de 20% deixa o preço:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "4% menor que o original.",
+    "correta": true,
+    "porque": "1,2 × 0,8 = 0,96."
+   },
+   {
+    "texto": "igual ao original.",
+    "correta": false,
+    "porque": "Os percentuais incidem sobre bases diferentes."
+   },
+   {
+    "texto": "4% maior que o original.",
+    "correta": false,
+    "porque": "O produto é menor que 1."
+   },
+   {
+    "texto": "2% menor.",
+    "correta": false,
+    "porque": "A perda é de 4%."
+   },
+   {
+    "texto": "40% menor.",
+    "correta": false,
+    "porque": "Somou os percentuais."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-estatistica-01",
+  "materia": "raciocinio-logico",
+  "topico": "estatistica",
+  "dificuldade": 1,
+  "enunciado": "Os tempos, em minutos, de 5 atendimentos foram 4, 6, 6, 9 e 15. A mediana é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "6",
+    "correta": true,
+    "porque": "Com os dados ordenados, é o valor central."
+   },
+   {
+    "texto": "8",
+    "correta": false,
+    "porque": "É a média."
+   },
+   {
+    "texto": "9",
+    "correta": false,
+    "porque": "É o quarto valor."
+   },
+   {
+    "texto": "11",
+    "correta": false,
+    "porque": "É a amplitude."
+   },
+   {
+    "texto": "15",
+    "correta": false,
+    "porque": "É o máximo."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-estatistica-02",
+  "materia": "raciocinio-logico",
+  "topico": "estatistica",
+  "dificuldade": 2,
+  "enunciado": "Em uma média ponderada, as notas 8 (peso 1) e 6 (peso 3) resultam em:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "6,5",
+    "correta": true,
+    "porque": "(8×1 + 6×3) / 4."
+   },
+   {
+    "texto": "7,0",
+    "correta": false,
+    "porque": "É a média simples."
+   },
+   {
+    "texto": "7,5",
+    "correta": false,
+    "porque": "Inverteu os pesos."
+   },
+   {
+    "texto": "6,0",
+    "correta": false,
+    "porque": "Ignorou a primeira nota."
+   },
+   {
+    "texto": "13,0",
+    "correta": false,
+    "porque": "Dividiu por 2 em vez de 4."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-estatistica-03",
+  "materia": "raciocinio-logico",
+  "topico": "estatistica",
+  "dificuldade": 2,
+  "enunciado": "O desvio padrão é a raiz quadrada da variância.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "É a definição: a variância é a média dos quadrados dos desvios, e o desvio padrão volta à unidade original.",
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-estatistica-04",
+  "materia": "raciocinio-logico",
+  "topico": "estatistica",
+  "dificuldade": 2,
+  "enunciado": "Somar 10 a todos os valores de um conjunto aumenta o desvio padrão em 10.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Somar uma constante desloca a média, mas não altera a dispersão.",
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-contagem-01",
+  "materia": "raciocinio-logico",
+  "topico": "contagem",
+  "dificuldade": 2,
+  "enunciado": "De quantas formas é possível escolher 2 pessoas entre 6 para uma comissão?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "15",
+    "correta": true,
+    "porque": "C(6,2) = 6·5/2."
+   },
+   {
+    "texto": "30",
+    "correta": false,
+    "porque": "Considerou a ordem."
+   },
+   {
+    "texto": "12",
+    "correta": false,
+    "porque": "Multiplicou 6 por 2."
+   },
+   {
+    "texto": "36",
+    "correta": false,
+    "porque": "6², com repetição e ordem."
+   },
+   {
+    "texto": "720",
+    "correta": false,
+    "porque": "É 6!."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "raciocinio-logico-contagem-02",
+  "materia": "raciocinio-logico",
+  "topico": "contagem",
+  "dificuldade": 2,
+  "enunciado": "Lançando um dado comum de seis faces, a probabilidade de sair um número primo é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "1/2",
+    "correta": true,
+    "porque": "Primos: 2, 3 e 5, três em seis."
+   },
+   {
+    "texto": "1/3",
+    "correta": false,
+    "porque": "Deixou um primo de fora."
+   },
+   {
+    "texto": "2/3",
+    "correta": false,
+    "porque": "Contou o 1 como primo."
+   },
+   {
+    "texto": "1/6",
+    "correta": false,
+    "porque": "Probabilidade de uma face só."
+   },
+   {
+    "texto": "5/6",
+    "correta": false,
+    "porque": "Todos menos um."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ }
+]

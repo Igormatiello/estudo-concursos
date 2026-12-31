@@ -1,0 +1,64 @@
+[
+ {
+  "id": "aula-sistemas-operacionais-conceitos-01",
+  "materia": "sistemas-operacionais",
+  "topico": "conceitos",
+  "titulo": "Processos, threads e deadlock",
+  "minutos": 8,
+  "texto": [
+   "Processo tem espaço de endereçamento próprio; threads dele o compartilham. Deadlock exige exclusão mútua, posse e espera, não preempção e espera circular."
+  ],
+  "exemplo": "Duas transações, cada uma com um bloqueio que a outra quer.",
+  "pontos": [
+   "Quebrar uma das quatro condições evita deadlock."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-sistemas-operacionais-memoria-01",
+  "materia": "sistemas-operacionais",
+  "topico": "memoria",
+  "titulo": "Memória virtual",
+  "minutos": 6,
+  "texto": [
+   "Paginação usa blocos fixos; segmentação, blocos lógicos de tamanho variável. Página ausente gera page fault."
+  ],
+  "exemplo": "Excesso de page faults degrada o sistema (thrashing).",
+  "pontos": [
+   "Paginação: sem fragmentação externa."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-sistemas-operacionais-linux-01",
+  "materia": "sistemas-operacionais",
+  "topico": "linux",
+  "titulo": "Linux na prova",
+  "minutos": 7,
+  "texto": [
+   "Permissões: r=4, w=2, x=1, para dono, grupo e outros. Comandos frequentes: ls, grep, find, ps, top, df, du, systemctl, journalctl."
+  ],
+  "exemplo": "chmod 750 script.sh: dono tudo, grupo lê e executa.",
+  "pontos": [
+   "SIGKILL não é interceptável."
+  ],
+  "fontes": [
+   {
+    "titulo": "Manual do Linux, chmod",
+    "url": "https://man7.org/linux/man-pages/man1/chmod.1.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

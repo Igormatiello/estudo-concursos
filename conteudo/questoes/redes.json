@@ -1,0 +1,796 @@
+[
+ {
+  "id": "redes-modelos-01",
+  "materia": "redes",
+  "topico": "modelos",
+  "dificuldade": 1,
+  "enunciado": "No modelo OSI, o roteamento de pacotes é função da camada de:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "rede.",
+    "correta": true,
+    "porque": "Camada 3."
+   },
+   {
+    "texto": "enlace.",
+    "correta": false,
+    "porque": "Camada 2, trata quadros."
+   },
+   {
+    "texto": "transporte.",
+    "correta": false,
+    "porque": "Camada 4, ponta a ponta."
+   },
+   {
+    "texto": "sessão.",
+    "correta": false,
+    "porque": "Camada 5."
+   },
+   {
+    "texto": "física.",
+    "correta": false,
+    "porque": "Camada 1, bits."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-modelos-02",
+  "materia": "redes",
+  "topico": "modelos",
+  "dificuldade": 1,
+  "enunciado": "Um switch comum de camada 2 encaminha quadros com base em:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "endereços MAC.",
+    "correta": true,
+    "porque": "Aprende o MAC de cada porta."
+   },
+   {
+    "texto": "endereços IP.",
+    "correta": false,
+    "porque": "É função de roteador ou switch de camada 3."
+   },
+   {
+    "texto": "números de porta TCP.",
+    "correta": false,
+    "porque": "Camada 4."
+   },
+   {
+    "texto": "nomes DNS.",
+    "correta": false,
+    "porque": "Camada de aplicação."
+   },
+   {
+    "texto": "URLs.",
+    "correta": false,
+    "porque": "Camada de aplicação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-enderecamento-01",
+  "materia": "redes",
+  "topico": "enderecamento",
+  "dificuldade": 2,
+  "enunciado": "Quantos endereços de host utilizáveis há em uma sub-rede IPv4 /27?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "30",
+    "correta": true,
+    "porque": "2^5 = 32, menos rede e broadcast."
+   },
+   {
+    "texto": "32",
+    "correta": false,
+    "porque": "Inclui rede e broadcast."
+   },
+   {
+    "texto": "27",
+    "correta": false,
+    "porque": "O número é o prefixo, não a contagem."
+   },
+   {
+    "texto": "62",
+    "correta": false,
+    "porque": "É a conta de um /26."
+   },
+   {
+    "texto": "14",
+    "correta": false,
+    "porque": "É a de um /28."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "redes-enderecamento-02",
+  "materia": "redes",
+  "topico": "enderecamento",
+  "dificuldade": 2,
+  "enunciado": "É um endereço IPv4 privado, conforme o RFC 1918:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "172.20.5.1",
+    "correta": true,
+    "porque": "A faixa 172.16.0.0/12 vai até 172.31.255.255."
+   },
+   {
+    "texto": "172.32.0.1",
+    "correta": false,
+    "porque": "Fica fora da faixa /12."
+   },
+   {
+    "texto": "8.8.8.8",
+    "correta": false,
+    "porque": "Endereço público."
+   },
+   {
+    "texto": "200.10.1.1",
+    "correta": false,
+    "porque": "Público."
+   },
+   {
+    "texto": "169.254.1.1",
+    "correta": false,
+    "porque": "É link-local, não RFC 1918."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "RFC 1918",
+    "url": "https://www.rfc-editor.org/rfc/rfc1918.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "redes-enderecamento-03",
+  "materia": "redes",
+  "topico": "enderecamento",
+  "dificuldade": 2,
+  "enunciado": "Um endereço IPv6 tem 128 bits.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Contra 32 bits do IPv4.",
+  "fontes": [
+   {
+    "titulo": "RFC 4291",
+    "url": "https://www.rfc-editor.org/rfc/rfc4291.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "redes-enderecamento-04",
+  "materia": "redes",
+  "topico": "enderecamento",
+  "dificuldade": 3,
+  "enunciado": "A máscara 255.255.255.192 corresponde ao prefixo:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "/26",
+    "correta": true,
+    "porque": "192 = 11000000: 24 + 2 bits."
+   },
+   {
+    "texto": "/24",
+    "correta": false,
+    "porque": "Seria 255.255.255.0."
+   },
+   {
+    "texto": "/25",
+    "correta": false,
+    "porque": "Seria .128."
+   },
+   {
+    "texto": "/27",
+    "correta": false,
+    "porque": "Seria .224."
+   },
+   {
+    "texto": "/28",
+    "correta": false,
+    "porque": "Seria .240."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Cálculo conferido por programa",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-calculo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "redes-protocolos-01",
+  "materia": "redes",
+  "topico": "protocolos",
+  "dificuldade": 1,
+  "enunciado": "O protocolo que atribui automaticamente endereço IP e outros parâmetros aos hosts é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "DHCP.",
+    "correta": true,
+    "porque": "É sua função."
+   },
+   {
+    "texto": "DNS.",
+    "correta": false,
+    "porque": "Resolve nomes."
+   },
+   {
+    "texto": "ARP.",
+    "correta": false,
+    "porque": "Descobre o MAC a partir do IP."
+   },
+   {
+    "texto": "SNMP.",
+    "correta": false,
+    "porque": "Gerencia equipamentos."
+   },
+   {
+    "texto": "SMTP.",
+    "correta": false,
+    "porque": "Envia correio."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "RFC 2131 (DHCP)",
+    "url": "https://www.rfc-editor.org/rfc/rfc2131.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "redes-protocolos-02",
+  "materia": "redes",
+  "topico": "protocolos",
+  "dificuldade": 2,
+  "enunciado": "O TCP é um protocolo sem conexão, que envia segmentos sem estabelecer comunicação prévia.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "O TCP é orientado a conexão e usa o handshake SYN, SYN-ACK, ACK.",
+  "fontes": [
+   {
+    "titulo": "RFC 9293 (TCP)",
+    "url": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "redes-protocolos-03",
+  "materia": "redes",
+  "topico": "protocolos",
+  "dificuldade": 2,
+  "enunciado": "O UDP garante a entrega e a ordem dos datagramas.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Não há confirmação, retransmissão nem ordenação.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-protocolos-04",
+  "materia": "redes",
+  "topico": "protocolos",
+  "dificuldade": 2,
+  "enunciado": "O tipo de registro DNS que indica os servidores de correio de um domínio é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "MX.",
+    "correta": true,
+    "porque": "Mail exchange."
+   },
+   {
+    "texto": "A.",
+    "correta": false,
+    "porque": "Endereço IPv4."
+   },
+   {
+    "texto": "CNAME.",
+    "correta": false,
+    "porque": "Apelido."
+   },
+   {
+    "texto": "NS.",
+    "correta": false,
+    "porque": "Servidores de nomes."
+   },
+   {
+    "texto": "PTR.",
+    "correta": false,
+    "porque": "Resolução reversa."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "RFC 1034 (DNS)",
+    "url": "https://www.rfc-editor.org/rfc/rfc1034.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "redes-protocolos-05",
+  "materia": "redes",
+  "topico": "protocolos",
+  "dificuldade": 1,
+  "enunciado": "A porta padrão do HTTPS é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "443",
+    "correta": true,
+    "porque": "HTTP sobre TLS."
+   },
+   {
+    "texto": "80",
+    "correta": false,
+    "porque": "HTTP sem TLS."
+   },
+   {
+    "texto": "22",
+    "correta": false,
+    "porque": "SSH."
+   },
+   {
+    "texto": "25",
+    "correta": false,
+    "porque": "SMTP."
+   },
+   {
+    "texto": "53",
+    "correta": false,
+    "porque": "DNS."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-equipamentos-01",
+  "materia": "redes",
+  "topico": "equipamentos",
+  "dificuldade": 2,
+  "enunciado": "O protocolo usado para traduzir um endereço IPv4 no endereço MAC, na mesma rede local, é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "ARP.",
+    "correta": true,
+    "porque": "Consulta por broadcast quem tem o IP."
+   },
+   {
+    "texto": "ICMP.",
+    "correta": false,
+    "porque": "Mensagens de controle e erro."
+   },
+   {
+    "texto": "DHCP.",
+    "correta": false,
+    "porque": "Configura hosts."
+   },
+   {
+    "texto": "BGP.",
+    "correta": false,
+    "porque": "Roteamento entre sistemas autônomos."
+   },
+   {
+    "texto": "NAT.",
+    "correta": false,
+    "porque": "Traduz endereços IP."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-equipamentos-02",
+  "materia": "redes",
+  "topico": "equipamentos",
+  "dificuldade": 2,
+  "enunciado": "OSPF é um protocolo de roteamento interno baseado em estado de enlace; BGP é usado entre sistemas autônomos.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "OSPF é IGP; BGP é o EGP da internet.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-equipamentos-03",
+  "materia": "redes",
+  "topico": "equipamentos",
+  "dificuldade": 2,
+  "enunciado": "O padrão IEEE 802.1Q trata de:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "marcação de VLANs nos quadros.",
+    "correta": true,
+    "porque": "Insere a tag de VLAN."
+   },
+   {
+    "texto": "redes sem fio.",
+    "correta": false,
+    "porque": "É a família 802.11."
+   },
+   {
+    "texto": "autenticação por porta.",
+    "correta": false,
+    "porque": "É o 802.1X."
+   },
+   {
+    "texto": "árvore de cobertura.",
+    "correta": false,
+    "porque": "É o 802.1D."
+   },
+   {
+    "texto": "energia sobre Ethernet.",
+    "correta": false,
+    "porque": "É o 802.3af."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-gerencia-01",
+  "materia": "redes",
+  "topico": "gerencia",
+  "dificuldade": 2,
+  "enunciado": "No SNMP, a base que descreve os objetos gerenciáveis de um equipamento é a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "MIB.",
+    "correta": true,
+    "porque": "Management Information Base."
+   },
+   {
+    "texto": "ACL.",
+    "correta": false,
+    "porque": "Lista de controle de acesso."
+   },
+   {
+    "texto": "VLAN.",
+    "correta": false,
+    "porque": "Rede virtual."
+   },
+   {
+    "texto": "CAM.",
+    "correta": false,
+    "porque": "Tabela de MACs do switch."
+   },
+   {
+    "texto": "ARP.",
+    "correta": false,
+    "porque": "Protocolo de resolução."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "RFC 3411 (SNMP)",
+    "url": "https://www.rfc-editor.org/rfc/rfc3411.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "redes-gerencia-02",
+  "materia": "redes",
+  "topico": "gerencia",
+  "dificuldade": 2,
+  "enunciado": "Em QoS, jitter é a variação do atraso entre pacotes, e afeta especialmente voz sobre IP.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Voz exige chegada regular.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-gerencia-03",
+  "materia": "redes",
+  "topico": "gerencia",
+  "dificuldade": 2,
+  "enunciado": "Para voz sobre IP, o protocolo de sinalização que estabelece e encerra sessões é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "SIP.",
+    "correta": true,
+    "porque": "Session Initiation Protocol."
+   },
+   {
+    "texto": "RTP.",
+    "correta": false,
+    "porque": "Transporta a mídia."
+   },
+   {
+    "texto": "SNMP.",
+    "correta": false,
+    "porque": "Gerência."
+   },
+   {
+    "texto": "LDAP.",
+    "correta": false,
+    "porque": "Diretório."
+   },
+   {
+    "texto": "FTP.",
+    "correta": false,
+    "porque": "Arquivos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-meios-01",
+  "materia": "redes",
+  "topico": "meios",
+  "dificuldade": 2,
+  "enunciado": "Em relação à fibra óptica monomodo, comparada à multimodo, é correto afirmar:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "tem núcleo menor e alcança distâncias maiores.",
+    "correta": true,
+    "porque": "A luz segue praticamente um único caminho."
+   },
+   {
+    "texto": "tem núcleo maior e alcance menor.",
+    "correta": false,
+    "porque": "É a multimodo."
+   },
+   {
+    "texto": "transmite por pulsos elétricos.",
+    "correta": false,
+    "porque": "Transmite luz."
+   },
+   {
+    "texto": "sofre mais interferência eletromagnética.",
+    "correta": false,
+    "porque": "Fibra é imune."
+   },
+   {
+    "texto": "só é usada dentro de um mesmo rack.",
+    "correta": false,
+    "porque": "É usada em longa distância."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-meios-02",
+  "materia": "redes",
+  "topico": "meios",
+  "dificuldade": 1,
+  "enunciado": "O comprimento máximo do canal horizontal em cabeamento de par trançado, na norma de cabeamento estruturado, é de:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "100 metros.",
+    "correta": true,
+    "porque": "Incluindo os cabos de manobra."
+   },
+   {
+    "texto": "10 metros.",
+    "correta": false,
+    "porque": "Muito abaixo."
+   },
+   {
+    "texto": "500 metros.",
+    "correta": false,
+    "porque": "Excede o par trançado."
+   },
+   {
+    "texto": "1 quilômetro.",
+    "correta": false,
+    "porque": "Só com fibra."
+   },
+   {
+    "texto": "200 metros.",
+    "correta": false,
+    "porque": "Excede o limite."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-meios-03",
+  "materia": "redes",
+  "topico": "meios",
+  "dificuldade": 2,
+  "enunciado": "No MPLS, os roteadores do núcleo encaminham os pacotes com base em:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "rótulos inseridos entre os cabeçalhos das camadas 2 e 3.",
+    "correta": true,
+    "porque": "Daí falar-se em camada 2,5."
+   },
+   {
+    "texto": "endereços MAC de origem.",
+    "correta": false,
+    "porque": "É comutação de camada 2."
+   },
+   {
+    "texto": "números de porta.",
+    "correta": false,
+    "porque": "Camada 4."
+   },
+   {
+    "texto": "nomes de domínio.",
+    "correta": false,
+    "porque": "Aplicação."
+   },
+   {
+    "texto": "consultas ao servidor DHCP.",
+    "correta": false,
+    "porque": "Sem relação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "redes-meios-04",
+  "materia": "redes",
+  "topico": "meios",
+  "dificuldade": 2,
+  "enunciado": "O padrão IEEE 802.11g opera na faixa de:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "2,4 GHz, com taxa nominal de até 54 Mbps.",
+    "correta": true,
+    "porque": "Compatível com o 802.11b."
+   },
+   {
+    "texto": "5 GHz, com até 11 Mbps.",
+    "correta": false,
+    "porque": "Combinação inexistente."
+   },
+   {
+    "texto": "900 MHz, com até 1 Gbps.",
+    "correta": false,
+    "porque": "Não é o 11g."
+   },
+   {
+    "texto": "60 GHz, com até 7 Gbps.",
+    "correta": false,
+    "porque": "É o 802.11ad."
+   },
+   {
+    "texto": "2,4 GHz, com até 11 Mbps.",
+    "correta": false,
+    "porque": "É o 802.11b."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

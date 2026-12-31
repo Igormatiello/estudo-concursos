@@ -1,0 +1,707 @@
+[
+ {
+  "id": "seguranca-principios-01",
+  "materia": "seguranca",
+  "topico": "principios",
+  "dificuldade": 1,
+  "enunciado": "Um ataque de negação de serviço atinge principalmente a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "disponibilidade.",
+    "correta": true,
+    "porque": "O serviço deixa de atender."
+   },
+   {
+    "texto": "confidencialidade.",
+    "correta": false,
+    "porque": "Não há necessariamente exposição."
+   },
+   {
+    "texto": "integridade.",
+    "correta": false,
+    "porque": "Não há necessariamente alteração."
+   },
+   {
+    "texto": "autenticidade.",
+    "correta": false,
+    "porque": "Não é o alvo principal."
+   },
+   {
+    "texto": "irretratabilidade.",
+    "correta": false,
+    "porque": "Não é afetada diretamente."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-principios-02",
+  "materia": "seguranca",
+  "topico": "principios",
+  "dificuldade": 2,
+  "enunciado": "Autorização é a etapa que verifica a identidade do usuário, e autenticação define o que ele pode fazer.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Os conceitos estão invertidos.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "seguranca-principios-03",
+  "materia": "seguranca",
+  "topico": "principios",
+  "dificuldade": 2,
+  "enunciado": "Usar senha e, em seguida, um PIN já configura autenticação multifator.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "São dois elementos do mesmo fator (algo que se sabe).",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-criptografia-01",
+  "materia": "seguranca",
+  "topico": "criptografia",
+  "dificuldade": 1,
+  "enunciado": "Na criptografia simétrica:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "a mesma chave cifra e decifra.",
+    "correta": true,
+    "porque": "É a definição."
+   },
+   {
+    "texto": "há um par de chaves pública e privada.",
+    "correta": false,
+    "porque": "É a assimétrica."
+   },
+   {
+    "texto": "não há chave.",
+    "correta": false,
+    "porque": "Seria uma codificação."
+   },
+   {
+    "texto": "o resultado não pode ser revertido.",
+    "correta": false,
+    "porque": "É o hash."
+   },
+   {
+    "texto": "a chave é publicada.",
+    "correta": false,
+    "porque": "Deve ser secreta."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-criptografia-02",
+  "materia": "seguranca",
+  "topico": "criptografia",
+  "dificuldade": 2,
+  "enunciado": "Para enviar uma mensagem sigilosa com criptografia assimétrica, o remetente a cifra com:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "a chave pública do destinatário.",
+    "correta": true,
+    "porque": "Só a chave privada dele decifra."
+   },
+   {
+    "texto": "a chave privada do remetente.",
+    "correta": false,
+    "porque": "Isso permitiria a qualquer um ler com a pública."
+   },
+   {
+    "texto": "a chave privada do destinatário.",
+    "correta": false,
+    "porque": "O remetente não a possui."
+   },
+   {
+    "texto": "a chave pública do remetente.",
+    "correta": false,
+    "porque": "O destinatário não conseguiria decifrar."
+   },
+   {
+    "texto": "o hash da mensagem.",
+    "correta": false,
+    "porque": "Hash não cifra."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-criptografia-03",
+  "materia": "seguranca",
+  "topico": "criptografia",
+  "dificuldade": 2,
+  "enunciado": "São, respectivamente, algoritmo simétrico, assimétrico e de resumo (hash):",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "AES, RSA e SHA-256.",
+    "correta": true,
+    "porque": "Cada um no seu papel."
+   },
+   {
+    "texto": "RSA, AES e MD5.",
+    "correta": false,
+    "porque": "Invertidos os dois primeiros."
+   },
+   {
+    "texto": "SHA-256, RSA e AES.",
+    "correta": false,
+    "porque": "SHA é hash."
+   },
+   {
+    "texto": "AES, SHA-256 e RSA.",
+    "correta": false,
+    "porque": "RSA não é hash."
+   },
+   {
+    "texto": "DES, AES e RSA.",
+    "correta": false,
+    "porque": "DES e AES são simétricos."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-criptografia-04",
+  "materia": "seguranca",
+  "topico": "criptografia",
+  "dificuldade": 2,
+  "enunciado": "A assinatura digital é gerada com a chave pública do signatário, para garantir o sigilo da mensagem.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Assina-se com a chave privada; a assinatura dá autenticidade e integridade, não sigilo.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "seguranca-criptografia-05",
+  "materia": "seguranca",
+  "topico": "criptografia",
+  "dificuldade": 2,
+  "enunciado": "Um certificado digital vincula uma chave pública à identidade do titular, com assinatura de uma autoridade certificadora.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "No Brasil, a cadeia oficial é a ICP-Brasil.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-normas-01",
+  "materia": "seguranca",
+  "topico": "normas",
+  "dificuldade": 2,
+  "enunciado": "A ABNT NBR ISO/IEC 27001 especifica:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "requisitos para um sistema de gestão de segurança da informação.",
+    "correta": true,
+    "porque": "É a norma certificável."
+   },
+   {
+    "texto": "apenas algoritmos de criptografia.",
+    "correta": false,
+    "porque": "Não é norma de algoritmos."
+   },
+   {
+    "texto": "o processo de gestão de serviços de TI.",
+    "correta": false,
+    "porque": "É a ISO/IEC 20000."
+   },
+   {
+    "texto": "métricas de tamanho de software.",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "o modelo de qualidade de produto.",
+    "correta": false,
+    "porque": "É a ISO/IEC 25010."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "ABNT NBR ISO/IEC 27001 (norma paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-normas-02",
+  "materia": "seguranca",
+  "topico": "normas",
+  "dificuldade": 2,
+  "enunciado": "A ISO/IEC 27002 é um guia de controles de segurança da informação.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "A 27001 traz requisitos; a 27002 orienta os controles.",
+  "fontes": [
+   {
+    "titulo": "ABNT NBR ISO/IEC 27001 (norma paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-normas-03",
+  "materia": "seguranca",
+  "topico": "normas",
+  "dificuldade": 2,
+  "enunciado": "A norma da família 27000 dedicada à gestão de riscos de segurança da informação é a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "ISO/IEC 27005.",
+    "correta": true,
+    "porque": "Trata de riscos."
+   },
+   {
+    "texto": "ISO/IEC 27001.",
+    "correta": false,
+    "porque": "Requisitos do SGSI."
+   },
+   {
+    "texto": "ISO/IEC 27002.",
+    "correta": false,
+    "porque": "Controles."
+   },
+   {
+    "texto": "ISO/IEC 27701.",
+    "correta": false,
+    "porque": "Privacidade."
+   },
+   {
+    "texto": "ISO/IEC 27017.",
+    "correta": false,
+    "porque": "Controles para nuvem."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "ABNT NBR ISO/IEC 27005 (norma paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-normas-04",
+  "materia": "seguranca",
+  "topico": "normas",
+  "dificuldade": 2,
+  "enunciado": "Contratar um seguro contra incidentes é exemplo de qual opção de tratamento de risco?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "compartilhar (transferir) o risco.",
+    "correta": true,
+    "porque": "Parte do impacto passa a terceiro."
+   },
+   {
+    "texto": "evitar o risco.",
+    "correta": false,
+    "porque": "Seria deixar de fazer a atividade."
+   },
+   {
+    "texto": "reter o risco.",
+    "correta": false,
+    "porque": "Seria aceitá-lo."
+   },
+   {
+    "texto": "modificar o risco por controle técnico.",
+    "correta": false,
+    "porque": "O seguro não reduz a probabilidade."
+   },
+   {
+    "texto": "ignorar o risco.",
+    "correta": false,
+    "porque": "Há tratamento."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "ABNT NBR ISO/IEC 27005 (norma paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-ataques-01",
+  "materia": "seguranca",
+  "topico": "ataques",
+  "dificuldade": 2,
+  "enunciado": "O ataque em que comandos maliciosos são inseridos em consultas ao banco por entradas não tratadas é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "SQL injection.",
+    "correta": true,
+    "porque": "Consultas parametrizadas o previnem."
+   },
+   {
+    "texto": "phishing.",
+    "correta": false,
+    "porque": "Engana o usuário."
+   },
+   {
+    "texto": "XSS.",
+    "correta": false,
+    "porque": "Injeta script no navegador."
+   },
+   {
+    "texto": "DDoS.",
+    "correta": false,
+    "porque": "Esgota recursos."
+   },
+   {
+    "texto": "man-in-the-middle.",
+    "correta": false,
+    "porque": "Intercepta a comunicação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-ataques-02",
+  "materia": "seguranca",
+  "topico": "ataques",
+  "dificuldade": 2,
+  "enunciado": "No OWASP Top 10:2025, a primeira categoria é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Broken Access Control.",
+    "correta": true,
+    "porque": "A01:2025."
+   },
+   {
+    "texto": "Injection.",
+    "correta": false,
+    "porque": "É a A05:2025."
+   },
+   {
+    "texto": "Security Misconfiguration.",
+    "correta": false,
+    "porque": "É a A02:2025."
+   },
+   {
+    "texto": "Cryptographic Failures.",
+    "correta": false,
+    "porque": "É a A04:2025."
+   },
+   {
+    "texto": "Insecure Design.",
+    "correta": false,
+    "porque": "É a A06:2025."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "OWASP Top 10:2025",
+    "url": "https://owasp.org/Top10/2025/",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-ataques-03",
+  "materia": "seguranca",
+  "topico": "ataques",
+  "dificuldade": 2,
+  "enunciado": "Ransomware cifra os dados da vítima e exige pagamento; backups isolados e testados reduzem o impacto.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Sem cópia recuperável, o dano é muito maior.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-ataques-04",
+  "materia": "seguranca",
+  "topico": "ataques",
+  "dificuldade": 2,
+  "enunciado": "Cross-site scripting (XSS) ocorre quando:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "a aplicação devolve ao navegador dados do usuário sem tratá-los, permitindo executar script.",
+    "correta": true,
+    "porque": "O alvo é o navegador de outro usuário."
+   },
+   {
+    "texto": "o atacante adivinha senhas por tentativas.",
+    "correta": false,
+    "porque": "É força bruta."
+   },
+   {
+    "texto": "há muitas requisições simultâneas.",
+    "correta": false,
+    "porque": "É DoS."
+   },
+   {
+    "texto": "o e-mail imita um órgão.",
+    "correta": false,
+    "porque": "É phishing."
+   },
+   {
+    "texto": "o servidor está sem atualização.",
+    "correta": false,
+    "porque": "É falha de configuração."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-protecao-01",
+  "materia": "seguranca",
+  "topico": "protecao",
+  "dificuldade": 2,
+  "enunciado": "Um IDS, instalado em linha, bloqueia o tráfego malicioso, enquanto o IPS apenas gera alertas.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "É o contrário: o IDS detecta e alerta; o IPS pode bloquear.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "seguranca-protecao-02",
+  "materia": "seguranca",
+  "topico": "protecao",
+  "dificuldade": 2,
+  "enunciado": "O equipamento voltado a proteger aplicações web contra ataques na camada HTTP é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "WAF.",
+    "correta": true,
+    "porque": "Web Application Firewall."
+   },
+   {
+    "texto": "NAC.",
+    "correta": false,
+    "porque": "Controla quem entra na rede."
+   },
+   {
+    "texto": "proxy de saída.",
+    "correta": false,
+    "porque": "Controla a navegação dos usuários."
+   },
+   {
+    "texto": "switch.",
+    "correta": false,
+    "porque": "Camada 2."
+   },
+   {
+    "texto": "UPS.",
+    "correta": false,
+    "porque": "Energia."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-protecao-03",
+  "materia": "seguranca",
+  "topico": "protecao",
+  "dificuldade": 2,
+  "enunciado": "Uma DMZ serve para:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "expor serviços à internet em uma rede separada da rede interna.",
+    "correta": true,
+    "porque": "Limita o alcance de um comprometimento."
+   },
+   {
+    "texto": "guardar backups offline.",
+    "correta": false,
+    "porque": "Não é sua função."
+   },
+   {
+    "texto": "aumentar a velocidade do Wi-Fi.",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "substituir o firewall.",
+    "correta": false,
+    "porque": "Depende de firewalls."
+   },
+   {
+    "texto": "cifrar o disco.",
+    "correta": false,
+    "porque": "Sem relação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-protecao-04",
+  "materia": "seguranca",
+  "topico": "protecao",
+  "dificuldade": 2,
+  "enunciado": "No Wi-Fi, o WEP é considerado inseguro e não deve ser usado.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Tem falhas conhecidas; use WPA2 ou WPA3.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "seguranca-protecao-05",
+  "materia": "seguranca",
+  "topico": "protecao",
+  "dificuldade": 2,
+  "enunciado": "A ferramenta que centraliza e correlaciona eventos de segurança de várias fontes para gerar alertas é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "SIEM",
+    "correta": true,
+    "porque": "Security Information and Event Management."
+   },
+   {
+    "texto": "NAC",
+    "correta": false,
+    "porque": "Controla o acesso à rede."
+   },
+   {
+    "texto": "VPN",
+    "correta": false,
+    "porque": "Cria túnel cifrado."
+   },
+   {
+    "texto": "DLP",
+    "correta": false,
+    "porque": "Previne vazamento de dados."
+   },
+   {
+    "texto": "DNS",
+    "correta": false,
+    "porque": "Resolve nomes."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

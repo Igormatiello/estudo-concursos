@@ -1,0 +1,30 @@
+[
+ {
+  "id": "fc-governanca-itil-01",
+  "materia": "governanca",
+  "topico": "itil",
+  "frente": "Incidente x problema",
+  "verso": "Interrupção do serviço x causa de incidentes"
+ },
+ {
+  "id": "fc-governanca-cobit-01",
+  "materia": "governanca",
+  "topico": "cobit",
+  "frente": "Domínio de governança",
+  "verso": "EDM"
+ },
+ {
+  "id": "fc-governanca-cobit-02",
+  "materia": "governanca",
+  "topico": "cobit",
+  "frente": "Domínios de gestão",
+  "verso": "APO, BAI, DSS, MEA"
+ },
+ {
+  "id": "fc-governanca-pmbok-01",
+  "materia": "governanca",
+  "topico": "pmbok",
+  "frente": "IDC e IDP",
+  "verso": "EV/AC e EV/PV"
+ }
+]

@@ -1,0 +1,165 @@
+[
+ {
+  "id": "aula-banco-de-dados-modelo-er-01",
+  "materia": "banco-de-dados",
+  "topico": "modelo-er",
+  "titulo": "Modelo entidade-relacionamento",
+  "minutos": 7,
+  "texto": [
+   "Entidades têm atributos e se ligam por relacionamentos, com cardinalidade 1:1, 1:N ou N:M. No modelo relacional, N:M vira uma tabela associativa."
+  ],
+  "exemplo": "Servidor e Curso (N:M) geram a tabela Matricula(servidor_id, curso_id).",
+  "pontos": [
+   "1:N: a chave estrangeira fica no lado N."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-banco-de-dados-normalizacao-01",
+  "materia": "banco-de-dados",
+  "topico": "normalizacao",
+  "titulo": "Normalização até a 3FN",
+  "minutos": 8,
+  "texto": [
+   "1FN: valores atômicos. 2FN: nenhum atributo depende só de parte da chave composta. 3FN: não há dependência transitiva entre atributos não chave."
+  ],
+  "exemplo": "Em Pedido(item, pedido, nome_cliente), o nome do cliente depende só do pedido: fere a 2FN.",
+  "pontos": [
+   "1FN, 2FN, 3FN: atômico, chave inteira, só a chave."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-banco-de-dados-sql-juncoes-01",
+  "materia": "banco-de-dados",
+  "topico": "sql-juncoes",
+  "titulo": "Junções",
+  "minutos": 7,
+  "texto": [
+   "INNER JOIN traz só os pares que casam; LEFT JOIN preserva as linhas da esquerda, com NULL à direita quando não há par."
+  ],
+  "exemplo": "Listar todos os setores, mesmo sem servidores: setor LEFT JOIN servidor.",
+  "codigo": "SELECT s.nome, COUNT(v.id)\nFROM setor s LEFT JOIN servidor v ON v.setor_id = s.id\nGROUP BY s.nome;",
+  "pontos": [
+   "Filtro da tabela da direita no WHERE pode anular o LEFT JOIN."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-banco-de-dados-sql-agregacao-01",
+  "materia": "banco-de-dados",
+  "topico": "sql-agregacao",
+  "titulo": "GROUP BY e HAVING",
+  "minutos": 6,
+  "texto": [
+   "WHERE filtra linhas antes de agrupar; HAVING filtra grupos depois. COUNT(coluna) ignora NULL."
+  ],
+  "exemplo": "Setores com mais de 5 pessoas: GROUP BY setor HAVING COUNT(*) > 5.",
+  "pontos": [
+   "WHERE antes, HAVING depois."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-banco-de-dados-sql-consultas-01",
+  "materia": "banco-de-dados",
+  "topico": "sql-consultas",
+  "titulo": "SELECT e NULL",
+  "minutos": 6,
+  "texto": [
+   "NULL é ausência de valor: compare com IS NULL. Comparações com = NULL resultam em desconhecido."
+  ],
+  "exemplo": "WHERE saida IS NULL.",
+  "pontos": [
+   "NOT IN com NULL na lista não devolve linhas."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-banco-de-dados-ddl-restricoes-01",
+  "materia": "banco-de-dados",
+  "topico": "ddl-restricoes",
+  "titulo": "DDL, DML e DCL",
+  "minutos": 5,
+  "texto": [
+   "DDL define estruturas (CREATE, ALTER, DROP); DML manipula dados (SELECT, INSERT, UPDATE, DELETE); DCL controla acesso (GRANT, REVOKE)."
+  ],
+  "exemplo": "UNIQUE permite nulos em muitos bancos; PRIMARY KEY não.",
+  "pontos": [
+   "DCL: GRANT e REVOKE."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-banco-de-dados-transacoes-01",
+  "materia": "banco-de-dados",
+  "topico": "transacoes",
+  "titulo": "Transações e ACID",
+  "minutos": 8,
+  "texto": [
+   "ACID: atomicidade, consistência, isolamento e durabilidade. Níveis de isolamento controlam leitura suja, não repetível e fantasma."
+  ],
+  "exemplo": "Transferência: debitar e creditar na mesma transação.",
+  "pontos": [
+   "COMMIT confirma; ROLLBACK desfaz."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-banco-de-dados-plsql-sgbd-01",
+  "materia": "banco-de-dados",
+  "topico": "plsql-sgbd",
+  "titulo": "PL/SQL e os SGBDs do edital",
+  "minutos": 8,
+  "texto": [
+   "O bloco PL/SQL tem DECLARE, BEGIN, EXCEPTION e END. Procedimentos executam ações; funções devolvem valor; triggers disparam com eventos; cursores percorrem várias linhas.",
+   "No Oracle há SEQUENCE; no MySQL o mecanismo padrão é o InnoDB."
+  ],
+  "exemplo": "BEGIN ... EXCEPTION WHEN NO_DATA_FOUND THEN ... END;",
+  "pontos": [
+   "Seções do bloco: DECLARE, BEGIN, EXCEPTION, END",
+   "Mecanismo padrão do MySQL: InnoDB"
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

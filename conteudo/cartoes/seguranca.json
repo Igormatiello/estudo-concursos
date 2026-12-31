@@ -1,0 +1,51 @@
+[
+ {
+  "id": "fc-seguranca-principios-01",
+  "materia": "seguranca",
+  "topico": "principios",
+  "frente": "Tríade",
+  "verso": "Confidencialidade, integridade, disponibilidade"
+ },
+ {
+  "id": "fc-seguranca-criptografia-01",
+  "materia": "seguranca",
+  "topico": "criptografia",
+  "frente": "Cifrar para sigilo",
+  "verso": "Chave pública do destinatário"
+ },
+ {
+  "id": "fc-seguranca-criptografia-02",
+  "materia": "seguranca",
+  "topico": "criptografia",
+  "frente": "Assinar",
+  "verso": "Chave privada do signatário"
+ },
+ {
+  "id": "fc-seguranca-normas-01",
+  "materia": "seguranca",
+  "topico": "normas",
+  "frente": "27001 x 27002",
+  "verso": "Requisitos do SGSI x guia de controles"
+ },
+ {
+  "id": "fc-seguranca-normas-02",
+  "materia": "seguranca",
+  "topico": "normas",
+  "frente": "27005",
+  "verso": "Gestão de riscos"
+ },
+ {
+  "id": "fc-seguranca-protecao-01",
+  "materia": "seguranca",
+  "topico": "protecao",
+  "frente": "IDS x IPS",
+  "verso": "Detecta x detecta e bloqueia"
+ },
+ {
+  "id": "fc-seguranca-ataques-01",
+  "materia": "seguranca",
+  "topico": "ataques",
+  "frente": "Defesa contra SQL injection",
+  "verso": "Consultas parametrizadas"
+ }
+]

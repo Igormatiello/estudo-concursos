@@ -1,0 +1,123 @@
+[
+ {
+  "id": "aula-portugues-crase-regencia-01",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "titulo": "Crase sem decoreba",
+  "minutos": 8,
+  "texto": [
+   "Crase é a fusão da preposição \"a\" com o artigo \"a\". Só ocorre se o termo anterior pede \"a\" e o seguinte aceita o artigo feminino.",
+   "Teste: troque a palavra feminina por uma masculina; se aparecer \"ao\", há crase."
+  ],
+  "exemplo": "Fui à secretaria (fui ao setor). Comecei a trabalhar (verbo: sem artigo).",
+  "pontos": [
+   "Não há crase antes de verbo nem, em regra, antes de masculino."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-portugues-concordancia-01",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "titulo": "Concordância verbal: casos cobrados",
+  "minutos": 8,
+  "texto": [
+   "O verbo concorda com o núcleo do sujeito. \"Haver\" no sentido de existir e \"fazer\" indicando tempo são impessoais e ficam no singular."
+  ],
+  "exemplo": "Houve falhas. Faz dois anos. Existem falhas.",
+  "pontos": [
+   "Haver impessoal não vai para o plural."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-portugues-pontuacao-01",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "titulo": "Vírgula",
+  "minutos": 7,
+  "texto": [
+   "Não se separa sujeito de verbo nem verbo de complemento. Isolam-se apostos, vocativos e termos deslocados longos. Orações adjetivas explicativas ficam entre vírgulas; restritivas, não."
+  ],
+  "exemplo": "\"Os servidores que fizeram o curso receberão certificado\" (só eles).",
+  "pontos": [
+   "Com vírgulas, a adjetiva generaliza."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-portugues-sintaxe-01",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "titulo": "Períodos e conectivos",
+  "minutos": 7,
+  "texto": [
+   "Coordenadas são independentes; subordinadas exercem função em outra oração. O conectivo indica a relação: embora (concessão), porque (causa), portanto (conclusão), contudo (oposição)."
+  ],
+  "exemplo": "\"Embora chovesse, saímos\": concessão.",
+  "pontos": [
+   "Troque o conectivo e veja se o sentido se mantém."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-portugues-interpretacao-01",
+  "materia": "portugues",
+  "topico": "interpretacao",
+  "titulo": "Como ler o enunciado",
+  "minutos": 5,
+  "texto": [
+   "A resposta precisa sair do texto. Desconfie de alternativas com \"sempre\", \"nunca\" e \"apenas\" quando o texto não é categórico. Diferencie o que está dito do que se pode inferir."
+  ],
+  "exemplo": "Se o texto diz \"pode reduzir custos\", \"reduz custos\" já exagera.",
+  "pontos": [
+   "Volte ao trecho antes de marcar."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-portugues-morfologia-01",
+  "materia": "portugues",
+  "topico": "morfologia",
+  "titulo": "Classes e formação de palavras",
+  "minutos": 6,
+  "texto": [
+   "Classes variáveis: substantivo, adjetivo, artigo, numeral, pronome e verbo. Invariáveis: advérbio, preposição, conjunção e interjeição. Formação: derivação e composição."
+  ],
+  "exemplo": "\"Infelizmente\": prefixo e sufixo.",
+  "pontos": [
+   "A classe depende do uso na frase."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

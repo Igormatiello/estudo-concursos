@@ -1,0 +1,1028 @@
+[
+ {
+  "id": "programacao-logica-01",
+  "materia": "programacao",
+  "topico": "logica",
+  "dificuldade": 1,
+  "enunciado": "A busca binária exige que a sequência esteja:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "ordenada.",
+    "correta": true,
+    "porque": "A cada passo ela descarta metade com base na ordem."
+   },
+   {
+    "texto": "sem elementos repetidos.",
+    "correta": false,
+    "porque": "Repetidos não impedem a busca."
+   },
+   {
+    "texto": "armazenada em lista encadeada.",
+    "correta": false,
+    "porque": "Precisa de acesso direto ao meio para ser eficiente."
+   },
+   {
+    "texto": "com tamanho par.",
+    "correta": false,
+    "porque": "Funciona com qualquer tamanho."
+   },
+   {
+    "texto": "apenas com inteiros.",
+    "correta": false,
+    "porque": "Serve a qualquer tipo comparável."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "programacao-logica-02",
+  "materia": "programacao",
+  "topico": "logica",
+  "dificuldade": 2,
+  "enunciado": "A complexidade de tempo, no pior caso, da busca binária em um vetor ordenado de n elementos é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "O(log n)",
+    "correta": true,
+    "porque": "O intervalo cai pela metade a cada comparação."
+   },
+   {
+    "texto": "O(n)",
+    "correta": false,
+    "porque": "É a busca sequencial."
+   },
+   {
+    "texto": "O(n log n)",
+    "correta": false,
+    "porque": "Custo típico de ordenações eficientes."
+   },
+   {
+    "texto": "O(1)",
+    "correta": false,
+    "porque": "Não se acha o elemento em número fixo de passos."
+   },
+   {
+    "texto": "O(n²)",
+    "correta": false,
+    "porque": "Custo de ordenações simples."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "programacao-logica-03",
+  "materia": "programacao",
+  "topico": "logica",
+  "dificuldade": 2,
+  "enunciado": "No pior caso, o quicksort tem complexidade O(n log n).",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "O pior caso é O(n²); O(n log n) é o caso médio.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 2
+ },
+ {
+  "id": "programacao-estruturas-01",
+  "materia": "programacao",
+  "topico": "estruturas",
+  "dificuldade": 1,
+  "enunciado": "A estrutura que segue a política LIFO (o último a entrar é o primeiro a sair) é a:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "pilha.",
+    "correta": true,
+    "porque": "Inserção e remoção no topo."
+   },
+   {
+    "texto": "fila.",
+    "correta": false,
+    "porque": "É FIFO."
+   },
+   {
+    "texto": "árvore binária.",
+    "correta": false,
+    "porque": "É hierárquica."
+   },
+   {
+    "texto": "tabela hash.",
+    "correta": false,
+    "porque": "Acesso por chave."
+   },
+   {
+    "texto": "lista de prioridade.",
+    "correta": false,
+    "porque": "Sai o de maior prioridade."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Python, estruturas de dados",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-estruturas-02",
+  "materia": "programacao",
+  "topico": "estruturas",
+  "dificuldade": 2,
+  "enunciado": "Considere o código JavaScript. O que é impresso?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "codigo": "const p = [];\np.push(1); p.push(2); p.push(3);\np.pop();\np.push(4);\nconsole.log(p.pop(), p.pop());",
+  "alternativas": [
+   {
+    "texto": "4 2",
+    "correta": true,
+    "porque": "Sai o 3; entra o 4; os dois últimos pop devolvem 4 e 2."
+   },
+   {
+    "texto": "4 3",
+    "correta": false,
+    "porque": "O 3 já tinha sido removido."
+   },
+   {
+    "texto": "1 2",
+    "correta": false,
+    "porque": "Isso seria uma fila."
+   },
+   {
+    "texto": "3 4",
+    "correta": false,
+    "porque": "Ordem e elementos errados."
+   },
+   {
+    "texto": "2 4",
+    "correta": false,
+    "porque": "A ordem é do topo para baixo."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resultado conferido executando o código",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-codigo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-estruturas-03",
+  "materia": "programacao",
+  "topico": "estruturas",
+  "dificuldade": 2,
+  "enunciado": "Em uma árvore binária de busca, o percurso em ordem (esquerda, raiz, direita) visita as chaves em ordem crescente.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "É consequência da propriedade: menores à esquerda, maiores à direita.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "programacao-estruturas-04",
+  "materia": "programacao",
+  "topico": "estruturas",
+  "dificuldade": 2,
+  "enunciado": "A inserção no início de uma lista encadeada exige deslocar todos os elementos.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Basta ajustar ponteiros; o deslocamento é próprio de vetores.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "programacao-python-01",
+  "materia": "programacao",
+  "topico": "python",
+  "dificuldade": 2,
+  "enunciado": "Qual é a saída do código Python?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "codigo": "a = [1, 2, 3]\nb = a\nb.append(4)\nprint(len(a))",
+  "alternativas": [
+   {
+    "texto": "4",
+    "correta": true,
+    "porque": "b = a não copia: os dois nomes apontam para a mesma lista."
+   },
+   {
+    "texto": "3",
+    "correta": false,
+    "porque": "Valeria se b fosse uma cópia."
+   },
+   {
+    "texto": "1",
+    "correta": false,
+    "porque": "append não substitui a lista."
+   },
+   {
+    "texto": "7",
+    "correta": false,
+    "porque": "Não há soma de tamanhos."
+   },
+   {
+    "texto": "Ocorre um erro.",
+    "correta": false,
+    "porque": "O código é válido."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resultado conferido executando o código",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-codigo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-python-02",
+  "materia": "programacao",
+  "topico": "python",
+  "dificuldade": 2,
+  "enunciado": "Qual é a saída do código Python?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "codigo": "x = [10, 20, 30, 40, 50]\nprint(x[1:3])",
+  "alternativas": [
+   {
+    "texto": "[20, 30]",
+    "correta": true,
+    "porque": "O índice inicial entra e o final não: posições 1 e 2."
+   },
+   {
+    "texto": "[10, 20, 30]",
+    "correta": false,
+    "porque": "Os índices começam em 0."
+   },
+   {
+    "texto": "[20, 30, 40]",
+    "correta": false,
+    "porque": "O índice 3 não é incluído."
+   },
+   {
+    "texto": "[10, 20]",
+    "correta": false,
+    "porque": "Começa no índice 1."
+   },
+   {
+    "texto": "[30, 40]",
+    "correta": false,
+    "porque": "Começa no índice 1, não 2."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resultado conferido executando o código",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-codigo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-python-03",
+  "materia": "programacao",
+  "topico": "python",
+  "dificuldade": 3,
+  "enunciado": "Qual é a saída do código Python?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "codigo": "def add(v, acc=[]):\n    acc.append(v)\n    return acc\n\nadd(1)\nprint(add(2))",
+  "alternativas": [
+   {
+    "texto": "[1, 2]",
+    "correta": true,
+    "porque": "O valor padrão é criado uma vez, na definição, e reaproveitado."
+   },
+   {
+    "texto": "[2]",
+    "correta": false,
+    "porque": "Seria assim se a lista fosse recriada a cada chamada."
+   },
+   {
+    "texto": "[1]",
+    "correta": false,
+    "porque": "A impressão é da segunda chamada."
+   },
+   {
+    "texto": "[2, 1]",
+    "correta": false,
+    "porque": "append põe no fim."
+   },
+   {
+    "texto": "Ocorre um erro.",
+    "correta": false,
+    "porque": "Valor padrão mutável é permitido."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resultado conferido executando o código",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-codigo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-python-04",
+  "materia": "programacao",
+  "topico": "python",
+  "dificuldade": 2,
+  "enunciado": "Qual é a saída do código Python?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "codigo": "print(sum(n * n for n in range(4) if n % 2 == 1))",
+  "alternativas": [
+   {
+    "texto": "10",
+    "correta": true,
+    "porque": "Ímpares de 0 a 3: 1 e 3; 1 + 9 = 10."
+   },
+   {
+    "texto": "14",
+    "correta": false,
+    "porque": "Somou todos os quadrados."
+   },
+   {
+    "texto": "4",
+    "correta": false,
+    "porque": "Somou os ímpares sem elevar."
+   },
+   {
+    "texto": "35",
+    "correta": false,
+    "porque": "Incluiu o 5, fora do range."
+   },
+   {
+    "texto": "5",
+    "correta": false,
+    "porque": "Não é a soma dos quadrados."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resultado conferido executando o código",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-codigo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-python-05",
+  "materia": "programacao",
+  "topico": "python",
+  "dificuldade": 1,
+  "enunciado": "Em Python, é possível alterar um elemento de uma tupla atribuindo a ele pelo índice.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Tuplas são imutáveis; a atribuição gera erro.",
+  "fontes": [
+   {
+    "titulo": "Documentação do Python, estruturas de dados",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "programacao-javascript-01",
+  "materia": "programacao",
+  "topico": "javascript",
+  "dificuldade": 2,
+  "enunciado": "Qual é a saída do código JavaScript?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "codigo": "console.log(typeof null, \"2\" + 2, \"2\" * 2);",
+  "alternativas": [
+   {
+    "texto": "object 22 4",
+    "correta": true,
+    "porque": "typeof null é \"object\"; + concatena; * converte para número."
+   },
+   {
+    "texto": "null 4 4",
+    "correta": false,
+    "porque": "typeof não devolve \"null\"."
+   },
+   {
+    "texto": "object 4 4",
+    "correta": false,
+    "porque": "+ com texto concatena."
+   },
+   {
+    "texto": "object 22 22",
+    "correta": false,
+    "porque": "* não concatena."
+   },
+   {
+    "texto": "undefined 22 4",
+    "correta": false,
+    "porque": "null não é undefined."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resultado conferido executando o código",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-codigo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-javascript-02",
+  "materia": "programacao",
+  "topico": "javascript",
+  "dificuldade": 2,
+  "enunciado": "Qual é a saída do código JavaScript?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "codigo": "function contador() {\n  let n = 0;\n  return () => ++n;\n}\nconst c = contador();\nc();\nconsole.log(c());",
+  "alternativas": [
+   {
+    "texto": "2",
+    "correta": true,
+    "porque": "A função retornada mantém acesso a n (closure)."
+   },
+   {
+    "texto": "1",
+    "correta": false,
+    "porque": "É a segunda chamada."
+   },
+   {
+    "texto": "0",
+    "correta": false,
+    "porque": "Há pré-incremento."
+   },
+   {
+    "texto": "undefined",
+    "correta": false,
+    "porque": "A seta retorna o valor."
+   },
+   {
+    "texto": "Ocorre um erro.",
+    "correta": false,
+    "porque": "O código é válido."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resultado conferido executando o código",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-codigo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-javascript-03",
+  "materia": "programacao",
+  "topico": "javascript",
+  "dificuldade": 1,
+  "enunciado": "TypeScript acrescenta tipagem estática opcional ao JavaScript e é convertido em JavaScript para executar no navegador.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "O compilador remove as anotações de tipo na conversão.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "programacao-java-01",
+  "materia": "programacao",
+  "topico": "java",
+  "dificuldade": 2,
+  "enunciado": "Sobre classes abstratas em Java, é correto afirmar:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "não podem ser instanciadas, mas podem ter métodos implementados.",
+    "correta": true,
+    "porque": "É o que as distingue: servem de base e podem trazer código."
+   },
+   {
+    "texto": "só podem conter métodos abstratos.",
+    "correta": false,
+    "porque": "Podem ter métodos concretos."
+   },
+   {
+    "texto": "não podem ter atributos.",
+    "correta": false,
+    "porque": "Podem."
+   },
+   {
+    "texto": "permitem herança múltipla de classes.",
+    "correta": false,
+    "porque": "Java só estende uma classe."
+   },
+   {
+    "texto": "não podem ter subclasses.",
+    "correta": false,
+    "porque": "Elas existem para ser estendidas."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Tutorial Java (Oracle), classes abstratas",
+    "url": "https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-java-02",
+  "materia": "programacao",
+  "topico": "java",
+  "dificuldade": 2,
+  "enunciado": "Em Java, uma classe pode estender várias classes, mas implementar apenas uma interface.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "É o contrário: estende uma classe e pode implementar várias interfaces.",
+  "fontes": [
+   {
+    "titulo": "Tutorial Java (Oracle), classes abstratas",
+    "url": "https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "programacao-java-03",
+  "materia": "programacao",
+  "topico": "java",
+  "dificuldade": 3,
+  "enunciado": "Quando uma subclasse declara um método de instância com a mesma assinatura de um método da superclasse, ocorre:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "sobrescrita (overriding).",
+    "correta": true,
+    "porque": "A chamada usa o tipo real do objeto."
+   },
+   {
+    "texto": "sobrecarga (overloading).",
+    "correta": false,
+    "porque": "Exige assinaturas diferentes."
+   },
+   {
+    "texto": "ocultação de atributo.",
+    "correta": false,
+    "porque": "Trata-se de método."
+   },
+   {
+    "texto": "erro de compilação sempre.",
+    "correta": false,
+    "porque": "É permitido."
+   },
+   {
+    "texto": "encapsulamento.",
+    "correta": false,
+    "porque": "É outro conceito."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Tutorial Java (Oracle), sobrescrita",
+    "url": "https://docs.oracle.com/javase/tutorial/java/IandI/override.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-java-04",
+  "materia": "programacao",
+  "topico": "java",
+  "dificuldade": 2,
+  "enunciado": "Em Java, uma exceção verificada (checked) deve ser capturada ou declarada com throws.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "É a regra \"catch or specify\".",
+  "fontes": [
+   {
+    "titulo": "Tutorial Java (Oracle), exceções",
+    "url": "https://docs.oracle.com/javase/tutorial/essential/exceptions/catchOrDeclare.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-java-05",
+  "materia": "programacao",
+  "topico": "java",
+  "dificuldade": 2,
+  "enunciado": "Na API de coleções do Java, a interface que não admite elementos duplicados é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Set.",
+    "correta": true,
+    "porque": "Modela a noção de conjunto."
+   },
+   {
+    "texto": "List.",
+    "correta": false,
+    "porque": "Permite repetidos."
+   },
+   {
+    "texto": "Queue.",
+    "correta": false,
+    "porque": "Permite repetidos."
+   },
+   {
+    "texto": "Deque.",
+    "correta": false,
+    "porque": "Permite repetidos."
+   },
+   {
+    "texto": "Collection.",
+    "correta": false,
+    "porque": "É genérica e não impõe unicidade."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Tutorial Java (Oracle), coleções",
+    "url": "https://docs.oracle.com/javase/tutorial/collections/interfaces/index.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-php-01",
+  "materia": "programacao",
+  "topico": "php",
+  "dificuldade": 2,
+  "enunciado": "Considere o código em PHP 8. A saída é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "codigo": "<?php\nvar_dump(0 == \"a\");\nvar_dump(\"10\" == \"1e1\");",
+  "alternativas": [
+   {
+    "texto": "bool(false) bool(true)",
+    "correta": true,
+    "porque": "No PHP 8, 0 == \"a\" é falso; duas strings numéricas são comparadas como números."
+   },
+   {
+    "texto": "bool(true) bool(true)",
+    "correta": false,
+    "porque": "Era o comportamento de 0 == \"a\" antes do PHP 8."
+   },
+   {
+    "texto": "bool(false) bool(false)",
+    "correta": false,
+    "porque": "\"10\" e \"1e1\" são numericamente iguais."
+   },
+   {
+    "texto": "bool(true) bool(false)",
+    "correta": false,
+    "porque": "As duas comparações estão invertidas."
+   },
+   {
+    "texto": "Um erro fatal.",
+    "correta": false,
+    "porque": "As comparações são válidas."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resultado conferido executando o código",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-codigo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-php-02",
+  "materia": "programacao",
+  "topico": "php",
+  "dificuldade": 2,
+  "enunciado": "Qual é a saída do código PHP?",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "codigo": "<?php\n$v = [1, 2];\nforeach ($v as &$x) { $x *= 10; }\nunset($x);\necho implode(\",\", $v);",
+  "alternativas": [
+   {
+    "texto": "10,20",
+    "correta": true,
+    "porque": "Com & o laço altera o próprio vetor."
+   },
+   {
+    "texto": "1,2",
+    "correta": false,
+    "porque": "Valeria sem a referência."
+   },
+   {
+    "texto": "10,2",
+    "correta": false,
+    "porque": "O laço percorre todos."
+   },
+   {
+    "texto": "20,20",
+    "correta": false,
+    "porque": "O unset evita efeitos colaterais posteriores."
+   },
+   {
+    "texto": "1020",
+    "correta": false,
+    "porque": "implode usa a vírgula."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Resultado conferido executando o código",
+    "url": "https://github.com/Igormatiello/estudo-concursos/blob/main/tests/casos-codigo.mjs",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-php-03",
+  "materia": "programacao",
+  "topico": "php",
+  "dificuldade": 2,
+  "enunciado": "Em PHP, o operador === compara valor e tipo.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "O == pode converter tipos antes de comparar; o === não.",
+  "fontes": [
+   {
+    "titulo": "Manual do PHP, operadores de comparação",
+    "url": "https://www.php.net/manual/en/language.operators.comparison.php",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-csharp-01",
+  "materia": "programacao",
+  "topico": "csharp",
+  "dificuldade": 2,
+  "enunciado": "Em C#, são tipos de valor:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "struct e enum.",
+    "correta": true,
+    "porque": "Copiados por valor na atribuição."
+   },
+   {
+    "texto": "class e interface.",
+    "correta": false,
+    "porque": "São tipos de referência."
+   },
+   {
+    "texto": "string e object.",
+    "correta": false,
+    "porque": "São tipos de referência."
+   },
+   {
+    "texto": "delegate e class.",
+    "correta": false,
+    "porque": "Referência."
+   },
+   {
+    "texto": "array e string.",
+    "correta": false,
+    "porque": "Referência."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Referência do C#, tipos de valor",
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-csharp-02",
+  "materia": "programacao",
+  "topico": "csharp",
+  "dificuldade": 2,
+  "enunciado": "Em C#, uma propriedade com os acessadores get e set permite controlar a leitura e a escrita de um dado da classe.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "É o mecanismo de encapsulamento usado no lugar de campos públicos.",
+  "fontes": [
+   {
+    "titulo": "Guia do C#, propriedades",
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "programacao-linguagem-c-01",
+  "materia": "programacao",
+  "topico": "linguagem-c",
+  "dificuldade": 1,
+  "enunciado": "Em C, se p é um ponteiro para int que aponta para x, a expressão *p representa:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "o valor armazenado em x.",
+    "correta": true,
+    "porque": "O operador * desreferencia."
+   },
+   {
+    "texto": "o endereço de x.",
+    "correta": false,
+    "porque": "O endereço é o próprio p."
+   },
+   {
+    "texto": "o endereço de p.",
+    "correta": false,
+    "porque": "Seria &p."
+   },
+   {
+    "texto": "o tamanho de um int.",
+    "correta": false,
+    "porque": "Seria sizeof."
+   },
+   {
+    "texto": "uma cópia do ponteiro.",
+    "correta": false,
+    "porque": "Não é o efeito."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "programacao-linguagem-c-02",
+  "materia": "programacao",
+  "topico": "linguagem-c",
+  "dificuldade": 1,
+  "enunciado": "Em C, a memória obtida com malloc deve ser liberada com:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "free",
+    "correta": true,
+    "porque": "Caso contrário há vazamento."
+   },
+   {
+    "texto": "delete",
+    "correta": false,
+    "porque": "É do C++."
+   },
+   {
+    "texto": "dispose",
+    "correta": false,
+    "porque": "Não é do C."
+   },
+   {
+    "texto": "remove",
+    "correta": false,
+    "porque": "Apaga arquivos."
+   },
+   {
+    "texto": "o coletor de lixo automático.",
+    "correta": false,
+    "porque": "C não tem."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "programacao-linguagem-c-03",
+  "materia": "programacao",
+  "topico": "linguagem-c",
+  "dificuldade": 2,
+  "enunciado": "Em C, uma cadeia de caracteres (string) é representada por:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "um vetor de char terminado pelo caractere nulo.",
+    "correta": true,
+    "porque": "O '\\0' marca o fim."
+   },
+   {
+    "texto": "um objeto com o atributo length.",
+    "correta": false,
+    "porque": "C não tem objetos."
+   },
+   {
+    "texto": "um tipo primitivo string.",
+    "correta": false,
+    "porque": "Não existe."
+   },
+   {
+    "texto": "um vetor de int sem terminador.",
+    "correta": false,
+    "porque": "Usa-se char."
+   },
+   {
+    "texto": "uma lista encadeada obrigatória.",
+    "correta": false,
+    "porque": "É um vetor."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

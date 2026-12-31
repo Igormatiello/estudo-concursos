@@ -1,0 +1,152 @@
+[
+ {
+  "id": "redacao-01",
+  "tipo": "redacao",
+  "concurso": "geral",
+  "titulo": "Redação (treino opcional): tecnologia e acesso ao serviço público",
+  "linhasMin": 20,
+  "linhasMax": 30,
+  "enunciado": "Redija um texto dissertativo-argumentativo sobre o tema: \"A digitalização dos serviços públicos amplia ou restringe o acesso do cidadão?\"",
+  "esperado": [
+   "Uma tese clara já no primeiro parágrafo.",
+   "Pelo menos dois argumentos desenvolvidos com exemplo.",
+   "Um contraponto: exclusão digital e acessibilidade.",
+   "Conclusão que retome a tese e proponha um caminho."
+  ],
+  "criterios": [
+   {
+    "nome": "Tema e tese",
+    "pontos": 2
+   },
+   {
+    "nome": "Argumentação e progressão",
+    "pontos": 3
+   },
+   {
+    "nome": "Coesão e estrutura em parágrafos",
+    "pontos": 2
+   },
+   {
+    "nome": "Norma culta",
+    "pontos": 3
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Tema original deste app. Não faz parte da prova de TI do TRT-12"
+   }
+  ]
+ },
+ {
+  "id": "redacao-02",
+  "tipo": "redacao",
+  "concurso": "geral",
+  "titulo": "Redação (treino opcional): inteligência artificial e decisão humana",
+  "linhasMin": 20,
+  "linhasMax": 30,
+  "enunciado": "Redija um texto dissertativo-argumentativo sobre o tema: \"Até onde decisões que afetam pessoas podem ser apoiadas por inteligência artificial?\"",
+  "esperado": [
+   "Posição definida sobre o limite.",
+   "Argumento sobre supervisão humana e responsabilidade.",
+   "Argumento sobre viés ou transparência.",
+   "Conclusão coerente, sem generalidades."
+  ],
+  "criterios": [
+   {
+    "nome": "Tema e tese",
+    "pontos": 2
+   },
+   {
+    "nome": "Argumentação e progressão",
+    "pontos": 3
+   },
+   {
+    "nome": "Coesão e estrutura em parágrafos",
+    "pontos": 2
+   },
+   {
+    "nome": "Norma culta",
+    "pontos": 3
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Tema original deste app. Não faz parte da prova de TI do TRT-12"
+   }
+  ]
+ },
+ {
+  "id": "caso-01",
+  "tipo": "estudo-de-caso",
+  "concurso": "trf4",
+  "titulo": "Estudo de caso: lentidão e falha em cascata",
+  "linhasMax": 20,
+  "enunciado": "Um sistema processual em microsserviços fica indisponível nos horários de pico. O serviço de consulta depende de um serviço de documentos que responde lentamente, e as requisições se acumulam até esgotar as conexões. Não há painel nem alerta.\n\nAponte: (a) a causa provável da indisponibilidade em cascata; (b) duas medidas de arquitetura para contê-la; (c) como monitorar o problema.",
+  "esperado": [
+   "Espera sem limite na dependência retém threads e conexões.",
+   "Timeout, circuit breaker, filas ou processamento assíncrono, cache, escala horizontal.",
+   "Métricas de latência, erros e saturação; logs centralizados; alertas (Prometheus, Grafana, Elastic)."
+  ],
+  "criterios": [
+   {
+    "nome": "Diagnóstico",
+    "pontos": 3
+   },
+   {
+    "nome": "Medidas de arquitetura",
+    "pontos": 4
+   },
+   {
+    "nome": "Monitoramento",
+    "pontos": 2
+   },
+   {
+    "nome": "Clareza e norma culta",
+    "pontos": 1
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Caso original deste app"
+   }
+  ]
+ },
+ {
+  "id": "caso-02",
+  "tipo": "estudo-de-caso",
+  "concurso": "trf4",
+  "titulo": "Estudo de caso: vazamento por controle de acesso",
+  "linhasMax": 20,
+  "enunciado": "Descobriu-se que, trocando o número no endereço de uma API, um usuário autenticado consultava processos sigilosos de terceiros, com dados pessoais sensíveis.\n\nExplique: (a) a falha; (b) como corrigir e prevenir no desenvolvimento; (c) as providências à luz da LGPD.",
+  "esperado": [
+   "Quebra de controle de acesso no nível do objeto (A01 do OWASP Top 10:2025).",
+   "Autorização no servidor para cada recurso, testes automatizados, revisão de código, registro de acessos.",
+   "Conter, avaliar o alcance, envolver o encarregado, comunicar a ANPD e os titulares se houver risco ou dano relevante (art. 48)."
+  ],
+  "criterios": [
+   {
+    "nome": "Identificação da falha",
+    "pontos": 3
+   },
+   {
+    "nome": "Correção e prevenção",
+    "pontos": 3
+   },
+   {
+    "nome": "LGPD",
+    "pontos": 3
+   },
+   {
+    "nome": "Clareza e norma culta",
+    "pontos": 1
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Caso original deste app; Lei 13.709/2018, art. 48",
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ]
+ }
+]

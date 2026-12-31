@@ -10,11 +10,19 @@ npm run servir
 
 Abra http://localhost:8123. Testes: `npm install` (uma vez) e `npm test`.
 
-## Acrescentar questões
+## Conteúdo
 
-Edite os arquivos em `conteudo/questoes/`. Cada questão tem `id` único, `topico` existente em
-`conteudo/materias.json` e fonte. Use `"revisao": "nao-revisada"` se não conferiu numa fonte.
-Depois rode `npm test`. Matéria nova entra em `materias.json` e na lista de arquivos de `sw.js`.
+Em `conteudo/`: `questoes/`, `aulas/` e `cartoes/` (um arquivo por matéria), `materias.json` (em qual
+prova cada matéria entra), `concursos.json` (modelos de simulado, situação dos concursos e plano padrão),
+`discursivas.json` e `normas.json`.
+
+Cada questão tem `id` único e fonte. Use `"revisao": "nao-revisada"` se não conferiu numa fonte.
+Depois rode `npm test`. Arquivo novo entra também na lista de `sw.js`.
+
+## Revisão periódica (a cada 6 meses)
+
+Peça ao Claude Code, nesta pasta, para usar o agente `revisor-estudo` (em `.claude/agents/`).
+Confira também os prazos em `concursos.json` e se as normas citadas continuam vigentes.
 
 ## Publicar no GitHub Pages (gratuito)
 

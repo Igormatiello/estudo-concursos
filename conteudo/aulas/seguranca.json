@@ -1,0 +1,86 @@
+[
+ {
+  "id": "aula-seguranca-principios-01",
+  "materia": "seguranca",
+  "topico": "principios",
+  "titulo": "CID, autenticação e controle de acesso",
+  "minutos": 6,
+  "texto": [
+   "Confidencialidade, integridade e disponibilidade são a base. Fatores de autenticação: o que se sabe, o que se tem, o que se é."
+  ],
+  "exemplo": "Senha + aplicativo autenticador é multifator.",
+  "pontos": [
+   "RBAC concede permissões por papel."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-seguranca-criptografia-01",
+  "materia": "seguranca",
+  "topico": "criptografia",
+  "titulo": "Simétrica, assimétrica, hash e assinatura",
+  "minutos": 9,
+  "texto": [
+   "Simétrica (AES): uma chave, rápida. Assimétrica (RSA): par de chaves. Hash (SHA-256): resumo de mão única.",
+   "Sigilo: cifra com a pública do destinatário. Assinatura: assina com a própria privada."
+  ],
+  "exemplo": "O TLS usa assimétrica para autenticar e combinar chaves, e simétrica para os dados.",
+  "pontos": [
+   "Assinatura não dá sigilo."
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-seguranca-normas-01",
+  "materia": "seguranca",
+  "topico": "normas",
+  "titulo": "Família ISO 27000",
+  "minutos": 7,
+  "texto": [
+   "27001: requisitos do SGSI (certificável). 27002: controles. 27005: riscos. 27701: privacidade.",
+   "Opções de tratamento de risco: modificar (mitigar), reter (aceitar), evitar e compartilhar (transferir)."
+  ],
+  "exemplo": "Instalar MFA modifica o risco; fazer seguro o compartilha.",
+  "pontos": [
+   "Confira a edição citada no edital."
+  ],
+  "fontes": [
+   {
+    "titulo": "ABNT NBR ISO/IEC 27005 (norma paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-seguranca-ataques-01",
+  "materia": "seguranca",
+  "topico": "ataques",
+  "titulo": "Ataques comuns e OWASP",
+  "minutos": 8,
+  "texto": [
+   "Injeção explora entradas em comandos; XSS ataca o navegador; phishing ataca a pessoa; DoS/DDoS ataca a disponibilidade. O OWASP Top 10:2025 começa por falhas de controle de acesso."
+  ],
+  "exemplo": "Trocar o número do processo na URL e ver o processo alheio é quebra de controle de acesso.",
+  "pontos": [
+   "Parametrize consultas e escape a saída."
+  ],
+  "fontes": [
+   {
+    "titulo": "OWASP Top 10:2025",
+    "url": "https://owasp.org/Top10/2025/",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

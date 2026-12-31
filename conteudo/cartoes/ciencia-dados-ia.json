@@ -1,0 +1,37 @@
+[
+ {
+  "id": "fc-ciencia-dados-ia-aprendizado-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "aprendizado",
+  "frente": "Overfitting",
+  "verso": "Vai bem no treino e mal em dados novos"
+ },
+ {
+  "id": "fc-ciencia-dados-ia-metricas-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "metricas",
+  "frente": "Precisão",
+  "verso": "VP / (VP + FP)"
+ },
+ {
+  "id": "fc-ciencia-dados-ia-metricas-02",
+  "materia": "ciencia-dados-ia",
+  "topico": "metricas",
+  "frente": "Recall",
+  "verso": "VP / (VP + FN)"
+ },
+ {
+  "id": "fc-ciencia-dados-ia-bi-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "bi",
+  "frente": "Tabela fato",
+  "verso": "Guarda as medidas e chaves das dimensões"
+ },
+ {
+  "id": "fc-ciencia-dados-ia-llm-01",
+  "materia": "ciencia-dados-ia",
+  "topico": "llm",
+  "frente": "RAG",
+  "verso": "Recupera documentos e gera a resposta com eles"
+ }
+]

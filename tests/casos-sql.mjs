@@ -42,7 +42,7 @@ export const CASOS = [
   { id: 'bd-sql-agregacao-02', dados: true, sql: 'SELECT AVG(salario)::int AS n FROM funcionario', linhas: n(6750), resposta: '6750' },
   { id: 'bd-sql-agregacao-03', dados: true, sql: conta('SELECT dep_id, SUM(salario) FROM funcionario GROUP BY dep_id'), linhas: n(3), resposta: '3' },
   { id: 'bd-sql-agregacao-04', dados: true, sql: conta('SELECT dep_id, COUNT(*) FROM funcionario GROUP BY dep_id HAVING COUNT(*) > 1'), linhas: n(1), resposta: '1' },
-  { id: 'bd-sql-agregacao-05', dados: true, sql: 'SELECT dep_id FROM funcionario WHERE COUNT(*) > 1 GROUP BY dep_id', erro: 'aggregate functions are not allowed in WHERE', resposta: true },
+  { id: 'bd-sql-agregacao-05', dados: true, sql: 'SELECT dep_id FROM funcionario WHERE COUNT(*) > 1 GROUP BY dep_id', erro: 'aggregate functions are not allowed in WHERE', resposta: false },
   { id: 'bd-sql-agregacao-06', dados: true, sql: 'SELECT dep_id, nome, COUNT(*) FROM funcionario GROUP BY dep_id', erro: 'must appear in the GROUP BY', resposta: false },
   { id: 'bd-sql-agregacao-07', dados: true, sql: 'SELECT AVG(COALESCE(salario, 0))::int AS n FROM funcionario', linhas: n(5400), resposta: '5400' },
   { id: 'bd-sql-agregacao-08', setup: 'CREATE TABLE v (valor int);', sql: 'SELECT COUNT(*)::int c, SUM(valor) s FROM v', linhas: [{ c: 0, s: null }], resposta: true },

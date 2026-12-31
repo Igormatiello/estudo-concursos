@@ -1,0 +1,58 @@
+[
+ {
+  "id": "fc-eng-software-ageis-01",
+  "materia": "eng-software",
+  "topico": "ageis",
+  "frente": "Compromissos dos artefatos do Scrum",
+  "verso": "Meta do Produto, Meta da Sprint, Definição de Pronto"
+ },
+ {
+  "id": "fc-eng-software-ageis-02",
+  "materia": "eng-software",
+  "topico": "ageis",
+  "frente": "Quem cancela a Sprint",
+  "verso": "Somente o Product Owner"
+ },
+ {
+  "id": "fc-eng-software-modelagem-01",
+  "materia": "eng-software",
+  "topico": "modelagem",
+  "frente": "Diagrama de mensagens no tempo",
+  "verso": "Diagrama de sequência"
+ },
+ {
+  "id": "fc-eng-software-padroes-01",
+  "materia": "eng-software",
+  "topico": "padroes",
+  "frente": "Adapter",
+  "verso": "Converte uma interface na que o cliente espera"
+ },
+ {
+  "id": "fc-eng-software-padroes-02",
+  "materia": "eng-software",
+  "topico": "padroes",
+  "frente": "Observer",
+  "verso": "Notifica dependentes quando o estado muda"
+ },
+ {
+  "id": "fc-eng-software-testes-01",
+  "materia": "eng-software",
+  "topico": "testes",
+  "frente": "Ciclo do TDD",
+  "verso": "Falhar, passar, refatorar"
+ },
+ {
+  "id": "fc-eng-software-apf-01",
+  "materia": "eng-software",
+  "topico": "apf",
+  "frente": "Funções de dados",
+  "verso": "ALI e AIE"
+ },
+ {
+  "id": "fc-eng-software-qualidade-01",
+  "materia": "eng-software",
+  "topico": "qualidade",
+  "frente": "Níveis do MR-MPS-SW",
+  "verso": "De G (inicial) a A (mais alto)"
+ }
+]

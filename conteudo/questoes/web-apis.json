@@ -1,0 +1,685 @@
+[
+ {
+  "id": "web-apis-http-rest-01",
+  "materia": "web-apis",
+  "topico": "http-rest",
+  "dificuldade": 1,
+  "enunciado": "Segundo a semântica do HTTP, é um método seguro (não pretende alterar o estado do servidor):",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "GET",
+    "correta": true,
+    "porque": "GET é definido como seguro."
+   },
+   {
+    "texto": "POST",
+    "correta": false,
+    "porque": "Processa dados e pode criar recursos."
+   },
+   {
+    "texto": "PUT",
+    "correta": false,
+    "porque": "Substitui o recurso."
+   },
+   {
+    "texto": "DELETE",
+    "correta": false,
+    "porque": "Remove o recurso."
+   },
+   {
+    "texto": "PATCH",
+    "correta": false,
+    "porque": "Altera parcialmente; não é seguro."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "RFC 9110 (HTTP Semantics), seção 9.2.1",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-http-rest-02",
+  "materia": "web-apis",
+  "topico": "http-rest",
+  "dificuldade": 2,
+  "enunciado": "É um método idempotente, mas não seguro:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "PUT",
+    "correta": true,
+    "porque": "Repetir a mesma requisição deixa o recurso no mesmo estado."
+   },
+   {
+    "texto": "GET",
+    "correta": false,
+    "porque": "É seguro e idempotente."
+   },
+   {
+    "texto": "POST",
+    "correta": false,
+    "porque": "Não é idempotente."
+   },
+   {
+    "texto": "HEAD",
+    "correta": false,
+    "porque": "É seguro."
+   },
+   {
+    "texto": "OPTIONS",
+    "correta": false,
+    "porque": "É seguro."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "RFC 9110 (HTTP Semantics), seção 9.2.2",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-http-rest-03",
+  "materia": "web-apis",
+  "topico": "http-rest",
+  "dificuldade": 2,
+  "enunciado": "O código de status que indica que o recurso foi criado com sucesso é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "201",
+    "correta": true,
+    "porque": "Created."
+   },
+   {
+    "texto": "200",
+    "correta": false,
+    "porque": "OK, genérico."
+   },
+   {
+    "texto": "204",
+    "correta": false,
+    "porque": "Sem conteúdo."
+   },
+   {
+    "texto": "301",
+    "correta": false,
+    "porque": "Movido permanentemente."
+   },
+   {
+    "texto": "400",
+    "correta": false,
+    "porque": "Requisição inválida."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "RFC 9110 (HTTP Semantics), seção 15.3.2",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-http-rest-04",
+  "materia": "web-apis",
+  "topico": "http-rest",
+  "dificuldade": 2,
+  "enunciado": "O status 403 indica que faltam credenciais válidas, e o 401, que o servidor identificou o usuário mas recusa a operação.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "Está invertido: 401 é falta de autenticação válida; 403 é recusa de autorização.",
+  "fontes": [
+   {
+    "titulo": "RFC 9110 (HTTP Semantics), seções 15.5.2 e 15.5.4",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "web-apis-autenticacao-01",
+  "materia": "web-apis",
+  "topico": "autenticacao",
+  "dificuldade": 2,
+  "enunciado": "No OAuth 2.0, a entidade que emite os tokens de acesso após autenticar o proprietário do recurso é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "servidor de autorização.",
+    "correta": true,
+    "porque": "Definição do RFC 6749."
+   },
+   {
+    "texto": "servidor de recursos.",
+    "correta": false,
+    "porque": "Hospeda os recursos protegidos e aceita tokens."
+   },
+   {
+    "texto": "cliente.",
+    "correta": false,
+    "porque": "É a aplicação que pede acesso."
+   },
+   {
+    "texto": "proprietário do recurso.",
+    "correta": false,
+    "porque": "É quem concede o acesso."
+   },
+   {
+    "texto": "navegador.",
+    "correta": false,
+    "porque": "É apenas o agente do usuário."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "RFC 6749 (OAuth 2.0), seção 1.1",
+    "url": "https://www.rfc-editor.org/rfc/rfc6749.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-autenticacao-02",
+  "materia": "web-apis",
+  "topico": "autenticacao",
+  "dificuldade": 2,
+  "enunciado": "O OAuth 2.0 é um protocolo cuja finalidade é cifrar o tráfego entre cliente e servidor.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "O OAuth 2.0 trata de autorização de acesso; a cifra do transporte fica com o TLS.",
+  "fontes": [
+   {
+    "titulo": "RFC 6749 (OAuth 2.0)",
+    "url": "https://www.rfc-editor.org/rfc/rfc6749.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 2
+ },
+ {
+  "id": "web-apis-autenticacao-03",
+  "materia": "web-apis",
+  "topico": "autenticacao",
+  "dificuldade": 3,
+  "enunciado": "O conteúdo (claims) de um JWT assinado, no formato compacto comum, é sigiloso porque está cifrado.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "A assinatura garante integridade; o conteúdo é apenas codificado em base64url. Sigilo exige JWE.",
+  "fontes": [
+   {
+    "titulo": "RFC 7519 (JWT)",
+    "url": "https://www.rfc-editor.org/rfc/rfc7519.txt",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-pdpj-spring-01",
+  "materia": "web-apis",
+  "topico": "pdpj-spring",
+  "dificuldade": 2,
+  "enunciado": "No Spring, a inversão de controle é realizada principalmente por meio de:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "injeção de dependências pelo contêiner.",
+    "correta": true,
+    "porque": "O contêiner cria os beans e fornece suas dependências."
+   },
+   {
+    "texto": "herança múltipla.",
+    "correta": false,
+    "porque": "Não existe em Java."
+   },
+   {
+    "texto": "reflexão feita pelo código de negócio.",
+    "correta": false,
+    "porque": "Quem gerencia é o contêiner."
+   },
+   {
+    "texto": "variáveis globais.",
+    "correta": false,
+    "porque": "Contrariam o desacoplamento."
+   },
+   {
+    "texto": "compilação condicional.",
+    "correta": false,
+    "porque": "Não é do Spring."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Documentação do Spring, contêiner IoC",
+    "url": "https://docs.spring.io/spring-framework/reference/core/beans/introduction.html",
+    "consultadoEm": "2026-12-30"
+   }
+  ],
+  "revisao": "conferida",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-pdpj-spring-02",
+  "materia": "web-apis",
+  "topico": "pdpj-spring",
+  "dificuldade": 2,
+  "enunciado": "Em uma arquitetura de microsserviços, o componente que recebe as chamadas externas e as encaminha aos serviços é o:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "API Gateway.",
+    "correta": true,
+    "porque": "Ponto único de entrada."
+   },
+   {
+    "texto": "Service Discovery.",
+    "correta": false,
+    "porque": "Registra e localiza instâncias."
+   },
+   {
+    "texto": "Message Broker.",
+    "correta": false,
+    "porque": "Intermedia mensagens assíncronas."
+   },
+   {
+    "texto": "Flyway.",
+    "correta": false,
+    "porque": "Versiona o banco de dados."
+   },
+   {
+    "texto": "Hibernate.",
+    "correta": false,
+    "porque": "Mapeia objetos para o banco."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-pdpj-spring-03",
+  "materia": "web-apis",
+  "topico": "pdpj-spring",
+  "dificuldade": 2,
+  "enunciado": "Na PDPJ-Br, segundo o edital, o Eureka exerce o papel de registro e descoberta de serviços.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "O edital lista Spring Eureka junto de Service Discovery.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-pdpj-spring-04",
+  "materia": "web-apis",
+  "topico": "pdpj-spring",
+  "dificuldade": 2,
+  "enunciado": "A biblioteca usada para versionar mudanças de esquema do banco de dados, citada nos editais do Judiciário, é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "Flyway.",
+    "correta": true,
+    "porque": "Aplica scripts de migração em ordem."
+   },
+   {
+    "texto": "MapStruct.",
+    "correta": false,
+    "porque": "Gera mapeadores entre objetos."
+   },
+   {
+    "texto": "Swagger.",
+    "correta": false,
+    "porque": "Documenta APIs."
+   },
+   {
+    "texto": "Keycloak.",
+    "correta": false,
+    "porque": "Gerencia identidade e acesso."
+   },
+   {
+    "texto": "Zuul.",
+    "correta": false,
+    "porque": "Gateway."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-integracao-01",
+  "materia": "web-apis",
+  "topico": "integracao",
+  "dificuldade": 2,
+  "enunciado": "Um webhook é:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "uma chamada HTTP feita pelo sistema de origem quando um evento ocorre.",
+    "correta": true,
+    "porque": "O fluxo é invertido: quem tem a novidade chama."
+   },
+   {
+    "texto": "uma consulta periódica do cliente ao servidor.",
+    "correta": false,
+    "porque": "Isso é polling."
+   },
+   {
+    "texto": "um banco de dados de eventos.",
+    "correta": false,
+    "porque": "É uma chamada, não armazenamento."
+   },
+   {
+    "texto": "um protocolo de correio.",
+    "correta": false,
+    "porque": "Não tem relação."
+   },
+   {
+    "texto": "um tipo de certificado.",
+    "correta": false,
+    "porque": "Não tem relação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-integracao-02",
+  "materia": "web-apis",
+  "topico": "integracao",
+  "dificuldade": 2,
+  "enunciado": "Em mensageria com broker, como o RabbitMQ, o produtor precisa esperar o consumidor processar a mensagem para continuar.",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": false,
+  "explicacao": "A comunicação é assíncrona: o broker guarda e entrega.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-front-01",
+  "materia": "web-apis",
+  "topico": "front",
+  "dificuldade": 1,
+  "enunciado": "Em JSON, são tipos válidos de valor:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "string, número, booleano, null, objeto e array.",
+    "correta": true,
+    "porque": "São os seis tipos do formato."
+   },
+   {
+    "texto": "string, data, função e objeto.",
+    "correta": false,
+    "porque": "Data e função não existem em JSON."
+   },
+   {
+    "texto": "inteiro, decimal e ponteiro.",
+    "correta": false,
+    "porque": "Há apenas \"número\"."
+   },
+   {
+    "texto": "apenas string e número.",
+    "correta": false,
+    "porque": "Há outros."
+   },
+   {
+    "texto": "símbolo, undefined e array.",
+    "correta": false,
+    "porque": "Não existem em JSON."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-front-02",
+  "materia": "web-apis",
+  "topico": "front",
+  "dificuldade": 2,
+  "enunciado": "Em uma aplicação Angular atual, o padrão de organizar a interface em componentes separa a lógica (TypeScript) do modelo de exibição (template).",
+  "tipo": "certo-errado",
+  "banca": "original (estilo Cebraspe)",
+  "gabarito": true,
+  "explicacao": "Cada componente reúne classe, template e estilos.",
+  "fontes": [
+   {
+    "titulo": "Conhecimento consolidado da área, sem fonte conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-front-03",
+  "materia": "web-apis",
+  "topico": "front",
+  "dificuldade": 2,
+  "enunciado": "Em uma folha de estilos CSS, o seletor de maior especificidade entre as opções é o seletor de:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "ID",
+    "correta": true,
+    "porque": "Vence classe e elemento."
+   },
+   {
+    "texto": "classe",
+    "correta": false,
+    "porque": "Perde para o ID."
+   },
+   {
+    "texto": "elemento",
+    "correta": false,
+    "porque": "É o mais fraco, junto com pseudoelemento."
+   },
+   {
+    "texto": "atributo",
+    "correta": false,
+    "porque": "Equivale a classe."
+   },
+   {
+    "texto": "universal (*)",
+    "correta": false,
+    "porque": "Especificidade zero."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-front-04",
+  "materia": "web-apis",
+  "topico": "front",
+  "dificuldade": 1,
+  "enunciado": "No React, o estado de um componente funcional é normalmente declarado com:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "useState",
+    "correta": true,
+    "porque": "É o hook de estado."
+   },
+   {
+    "texto": "useEffect",
+    "correta": false,
+    "porque": "Trata efeitos colaterais."
+   },
+   {
+    "texto": "setInterval",
+    "correta": false,
+    "porque": "É do navegador."
+   },
+   {
+    "texto": "ngModel",
+    "correta": false,
+    "porque": "É do Angular."
+   },
+   {
+    "texto": "$scope",
+    "correta": false,
+    "porque": "É do AngularJS 1.x."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-front-05",
+  "materia": "web-apis",
+  "topico": "front",
+  "dificuldade": 2,
+  "enunciado": "Um documento XML bem formado precisa:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "ter um único elemento raiz e tags corretamente aninhadas.",
+    "correta": true,
+    "porque": "É a exigência de sintaxe."
+   },
+   {
+    "texto": "obedecer a um XML Schema.",
+    "correta": false,
+    "porque": "Isso é ser válido, não apenas bem formado."
+   },
+   {
+    "texto": "usar apenas atributos.",
+    "correta": false,
+    "porque": "Não."
+   },
+   {
+    "texto": "ter as tags em maiúsculas.",
+    "correta": false,
+    "porque": "XML só exige coerência."
+   },
+   {
+    "texto": "declarar uma folha de estilo.",
+    "correta": false,
+    "porque": "Opcional."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ },
+ {
+  "id": "web-apis-integracao-03",
+  "materia": "web-apis",
+  "topico": "integracao",
+  "dificuldade": 2,
+  "enunciado": "Em um Web Service SOAP, o contrato que descreve operações e tipos costuma ser publicado em:",
+  "tipo": "multipla",
+  "banca": "original (estilo FCC)",
+  "alternativas": [
+   {
+    "texto": "WSDL",
+    "correta": true,
+    "porque": "Web Services Description Language."
+   },
+   {
+    "texto": "YAML obrigatório",
+    "correta": false,
+    "porque": "Comum no OpenAPI, não no SOAP."
+   },
+   {
+    "texto": "WADL, sempre",
+    "correta": false,
+    "porque": "É pouco usado e ligado a REST."
+   },
+   {
+    "texto": "CSV",
+    "correta": false,
+    "porque": "Sem relação."
+   },
+   {
+    "texto": "CSS",
+    "correta": false,
+    "porque": "Sem relação."
+   }
+  ],
+  "fontes": [
+   {
+    "titulo": "Conteúdo original deste app, sem fonte externa conferida"
+   }
+  ],
+  "revisao": "nao-revisada",
+  "versao": 1
+ }
+]

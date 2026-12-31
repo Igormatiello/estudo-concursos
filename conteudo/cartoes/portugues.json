@@ -1,0 +1,37 @@
+[
+ {
+  "id": "fc-portugues-crase-regencia-01",
+  "materia": "portugues",
+  "topico": "crase-regencia",
+  "frente": "Teste da crase",
+  "verso": "Se vira \"ao\" no masculino, há crase"
+ },
+ {
+  "id": "fc-portugues-concordancia-01",
+  "materia": "portugues",
+  "topico": "concordancia",
+  "frente": "Haver = existir",
+  "verso": "Impessoal: fica no singular"
+ },
+ {
+  "id": "fc-portugues-pontuacao-01",
+  "materia": "portugues",
+  "topico": "pontuacao",
+  "frente": "Adjetiva explicativa",
+  "verso": "Entre vírgulas"
+ },
+ {
+  "id": "fc-portugues-sintaxe-01",
+  "materia": "portugues",
+  "topico": "sintaxe",
+  "frente": "embora",
+  "verso": "Concessão"
+ },
+ {
+  "id": "fc-portugues-morfologia-01",
+  "materia": "portugues",
+  "topico": "morfologia",
+  "frente": "Classes invariáveis",
+  "verso": "Advérbio, preposição, conjunção, interjeição"
+ }
+]

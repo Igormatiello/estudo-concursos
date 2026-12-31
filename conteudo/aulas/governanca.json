@@ -1,0 +1,62 @@
+[
+ {
+  "id": "aula-governanca-itil-01",
+  "materia": "governanca",
+  "topico": "itil",
+  "titulo": "ITIL 4: incidentes, problemas e princípios",
+  "minutos": 8,
+  "texto": [
+   "Incidente interrompe ou degrada o serviço; problema é a causa de incidentes; mudança altera algo que pode afetar serviços. Há sete princípios orientadores."
+  ],
+  "exemplo": "Sistema fora do ar: incidente. Investigar por que cai toda segunda: problema.",
+  "pontos": [
+   "Incidente: restaurar rápido."
+  ],
+  "fontes": [
+   {
+    "titulo": "ITIL 4 Foundation (publicação paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-governanca-cobit-01",
+  "materia": "governanca",
+  "topico": "cobit",
+  "titulo": "COBIT 2019",
+  "minutos": 7,
+  "texto": [
+   "Governança: EDM (avaliar, direcionar, monitorar). Gestão: APO, BAI, DSS e MEA."
+  ],
+  "exemplo": "Definir o apetite a risco é governança; operar o service desk é DSS.",
+  "pontos": [
+   "5 domínios, 40 objetivos."
+  ],
+  "fontes": [
+   {
+    "titulo": "COBIT 2019 (ISACA, não consultado)"
+   }
+  ],
+  "revisao": "nao-revisada"
+ },
+ {
+  "id": "aula-governanca-pmbok-01",
+  "materia": "governanca",
+  "topico": "pmbok",
+  "titulo": "PMBOK e valor agregado",
+  "minutos": 8,
+  "texto": [
+   "PMBOK 6: 5 grupos de processos e 10 áreas de conhecimento. Valor agregado: IDC = EV/AC; IDP = EV/PV. Menor que 1 é ruim."
+  ],
+  "exemplo": "EV 80, AC 100, PV 90: acima do custo e atrasado.",
+  "pontos": [
+   "Caminho crítico define a duração."
+  ],
+  "fontes": [
+   {
+    "titulo": "Guia PMBOK (PMI, publicação paga, não consultada)"
+   }
+  ],
+  "revisao": "nao-revisada"
+ }
+]

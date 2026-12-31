@@ -1,0 +1,51 @@
+[
+ {
+  "id": "fc-raciocinio-logico-proposicoes-01",
+  "materia": "raciocinio-logico",
+  "topico": "proposicoes",
+  "frente": "Negação de p → q",
+  "verso": "p ∧ ¬q"
+ },
+ {
+  "id": "fc-raciocinio-logico-proposicoes-02",
+  "materia": "raciocinio-logico",
+  "topico": "proposicoes",
+  "frente": "Contrapositiva de p → q",
+  "verso": "¬q → ¬p (equivalente)"
+ },
+ {
+  "id": "fc-raciocinio-logico-proposicoes-03",
+  "materia": "raciocinio-logico",
+  "topico": "proposicoes",
+  "frente": "Negação de \"nenhum A é B\"",
+  "verso": "Algum A é B"
+ },
+ {
+  "id": "fc-raciocinio-logico-proposicoes-04",
+  "materia": "raciocinio-logico",
+  "topico": "proposicoes",
+  "frente": "p → q escrito com \"ou\"",
+  "verso": "¬p ∨ q"
+ },
+ {
+  "id": "fc-raciocinio-logico-argumentacao-01",
+  "materia": "raciocinio-logico",
+  "topico": "argumentacao",
+  "frente": "Modus tollens",
+  "verso": "p → q; ¬q; logo ¬p"
+ },
+ {
+  "id": "fc-raciocinio-logico-contagem-01",
+  "materia": "raciocinio-logico",
+  "topico": "contagem",
+  "frente": "Combinação C(n,p)",
+  "verso": "n! / (p!·(n−p)!): a ordem não importa"
+ },
+ {
+  "id": "fc-raciocinio-logico-estatistica-01",
+  "materia": "raciocinio-logico",
+  "topico": "estatistica",
+  "frente": "Variância",
+  "verso": "Média dos quadrados dos desvios em relação à média"
+ }
+]

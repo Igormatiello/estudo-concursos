@@ -617,16 +617,16 @@
   "tipo": "certo-errado",
   "banca": "original (estilo Cebraspe)",
   "dificuldade": 2,
-  "enunciado": "Em \"Quando eu vir o resultado, avisarei\", a forma \"vir\" é do verbo \"ver\".",
-  "gabarito": true,
-  "explicacao": "Certo: o futuro do subjuntivo de \"ver\" é vir, vires, vir. O de \"vir\" é vier.",
+  "enunciado": "Em \"Quando eu vir o resultado, avisarei\", a forma \"vir\" é do verbo \"vir\".",
+  "gabarito": false,
+  "explicacao": "É o futuro do subjuntivo de \"ver\". O de \"vir\" seria \"quando eu vier\".",
   "fontes": [
    {
     "titulo": "Gramática normativa (ainda não conferido em fonte)"
    }
   ],
   "revisao": "nao-revisada",
-  "versao": 1
+  "versao": 2
  },
  {
   "id": "pt-morfologia-08",
@@ -855,7 +855,7 @@
     "consultadoEm": "2026-12-30"
    }
   ],
-  "revisao": "conferida",
+  "revisao": "nao-revisada",
   "versao": 1
  },
  {
@@ -1237,7 +1237,7 @@
     "consultadoEm": "2026-12-30"
    }
   ],
-  "revisao": "conferida",
+  "revisao": "nao-revisada",
   "versao": 1
  },
  {
@@ -1257,7 +1257,7 @@
     "consultadoEm": "2026-12-30"
    }
   ],
-  "revisao": "conferida",
+  "revisao": "nao-revisada",
   "versao": 1
  },
  {
@@ -1608,9 +1608,9 @@
   "tipo": "certo-errado",
   "banca": "original (estilo Cebraspe)",
   "dificuldade": 3,
-  "enunciado": "Em \"Precisa-se de analistas\", o verbo fica no singular porque o sujeito é indeterminado.",
-  "gabarito": true,
-  "explicacao": "Certo: com a partícula \"se\" indeterminando o sujeito, o verbo fica no singular.",
+  "enunciado": "Em \"Precisa-se de analistas\", o verbo deveria ir para o plural para concordar com \"analistas\".",
+  "gabarito": false,
+  "explicacao": "Com verbo transitivo indireto e \"se\", o sujeito é indeterminado e o verbo fica no singular.",
   "fontes": [
    {
     "titulo": "Manual de Comunicação do Senado, verbete Concordância verbal",
@@ -1619,7 +1619,7 @@
    }
   ],
   "revisao": "conferida",
-  "versao": 1
+  "versao": 2
  },
  {
   "id": "pt-concordancia-10",
@@ -1819,9 +1819,9 @@
   "tipo": "certo-errado",
   "banca": "original (estilo Cebraspe)",
   "dificuldade": 1,
-  "enunciado": "Na locução \"às vezes\", o emprego do acento grave é correto.",
-  "gabarito": true,
-  "explicacao": "Certo: locuções formadas por substantivo feminino plural levam o acento.",
+  "enunciado": "Na locução \"às vezes\", no sentido de \"de vez em quando\", o acento grave é incorreto.",
+  "gabarito": false,
+  "explicacao": "Locuções adverbiais femininas, como \"às vezes\", levam o acento.",
   "fontes": [
    {
     "titulo": "Manual de Comunicação do Senado, verbete Crase",
@@ -1830,7 +1830,7 @@
    }
   ],
   "revisao": "conferida",
-  "versao": 1
+  "versao": 2
  },
  {
   "id": "pt-crase-regencia-06",

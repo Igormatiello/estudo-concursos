@@ -1,0 +1,79 @@
+[
+ {
+  "id": "fc-legislacao-servidor-lei-8112-01",
+  "materia": "legislacao-servidor",
+  "topico": "lei-8112",
+  "frente": "Prazo para posse (Lei 8.112)",
+  "verso": "30 dias da publicação do ato de provimento"
+ },
+ {
+  "id": "fc-legislacao-servidor-lei-8112-02",
+  "materia": "legislacao-servidor",
+  "topico": "lei-8112",
+  "frente": "Prazo para exercício",
+  "verso": "15 dias da posse"
+ },
+ {
+  "id": "fc-legislacao-servidor-lei-8112-03",
+  "materia": "legislacao-servidor",
+  "topico": "lei-8112",
+  "frente": "Remoção x redistribuição",
+  "verso": "Remoção desloca o servidor no mesmo quadro; redistribuição desloca o cargo para outro órgão do mesmo Poder"
+ },
+ {
+  "id": "fc-legislacao-servidor-lei-8112-04",
+  "materia": "legislacao-servidor",
+  "topico": "lei-8112",
+  "frente": "Prescrição disciplinar",
+  "verso": "5 anos (demissão), 2 anos (suspensão), 180 dias (advertência)"
+ },
+ {
+  "id": "fc-legislacao-servidor-processo-9784-01",
+  "materia": "legislacao-servidor",
+  "topico": "processo-9784",
+  "frente": "O que não se delega",
+  "verso": "Atos normativos, decisão de recursos e competência exclusiva"
+ },
+ {
+  "id": "fc-legislacao-servidor-processo-9784-02",
+  "materia": "legislacao-servidor",
+  "topico": "processo-9784",
+  "frente": "Decadência para anular ato favorável",
+  "verso": "5 anos, salvo má-fé"
+ },
+ {
+  "id": "fc-legislacao-servidor-licitacoes-01",
+  "materia": "legislacao-servidor",
+  "topico": "licitacoes",
+  "frente": "Modalidades da Lei 14.133",
+  "verso": "Pregão, concorrência, concurso, leilão e diálogo competitivo"
+ },
+ {
+  "id": "fc-legislacao-servidor-constituicao-01",
+  "materia": "legislacao-servidor",
+  "topico": "constituicao",
+  "frente": "Princípios do art. 37",
+  "verso": "Legalidade, impessoalidade, moralidade, publicidade, eficiência"
+ },
+ {
+  "id": "fc-legislacao-servidor-improbidade-01",
+  "materia": "legislacao-servidor",
+  "topico": "improbidade",
+  "frente": "Elemento exigido",
+  "verso": "dolo"
+ },
+ {
+  "id": "fc-legislacao-servidor-improbidade-02",
+  "materia": "legislacao-servidor",
+  "topico": "improbidade",
+  "frente": "Prazo de prescrição",
+  "verso": "8 anos"
+ },
+ {
+  "id": "fc-legislacao-servidor-improbidade-03",
+  "materia": "legislacao-servidor",
+  "topico": "improbidade",
+  "frente": "Os três grupos",
+  "verso": "arts. 9º (enriquecimento), 10 (erário) e 11 (princípios)"
+ }
+]

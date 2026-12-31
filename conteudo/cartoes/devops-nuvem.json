@@ -1,0 +1,37 @@
+[
+ {
+  "id": "fc-devops-nuvem-git-cicd-01",
+  "materia": "devops-nuvem",
+  "topico": "git-cicd",
+  "frente": "Delivery x deployment contínuo",
+  "verso": "Delivery: pronto para implantar. Deployment: implanta automaticamente"
+ },
+ {
+  "id": "fc-devops-nuvem-conteineres-01",
+  "materia": "devops-nuvem",
+  "topico": "conteineres",
+  "frente": "Menor unidade do Kubernetes",
+  "verso": "Pod"
+ },
+ {
+  "id": "fc-devops-nuvem-conteineres-02",
+  "materia": "devops-nuvem",
+  "topico": "conteineres",
+  "frente": "Service",
+  "verso": "Endereço estável para um conjunto de Pods"
+ },
+ {
+  "id": "fc-devops-nuvem-observabilidade-01",
+  "materia": "devops-nuvem",
+  "topico": "observabilidade",
+  "frente": "ELK",
+  "verso": "Elasticsearch, Logstash, Kibana"
+ },
+ {
+  "id": "fc-devops-nuvem-nuvem-01",
+  "materia": "devops-nuvem",
+  "topico": "nuvem",
+  "frente": "NIST: 5-3-4",
+  "verso": "5 características, 3 modelos de serviço, 4 de implantação"
+ }
+]

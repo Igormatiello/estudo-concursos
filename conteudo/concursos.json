@@ -1,0 +1,179 @@
+{
+ "atualizadoEm": "2026-12-30",
+ "modelos": [
+  {
+   "id": "trt12",
+   "nome": "Modelo TRT-12",
+   "minutos": 180,
+   "notaMinima": 6,
+   "discursiva": false,
+   "grupos": [
+    {
+     "id": "gerais",
+     "nome": "Conhecimentos gerais",
+     "quantidade": 20,
+     "peso": 1,
+     "cotas": {
+      "portugues": 0.5
+     }
+    },
+    {
+     "id": "especificos",
+     "nome": "Conhecimentos específicos",
+     "quantidade": 40,
+     "peso": 3
+    }
+   ],
+   "observacao": "Edital 001/2023 (FCC): para Analista de TI, só as provas objetivas, em 3 horas; não há redação. Só múltipla escolha. Metade das gerais é de Português por escolha deste app, o edital não informa a divisão."
+  },
+  {
+   "id": "trf4",
+   "nome": "Modelo TRF4",
+   "minutos": 240,
+   "notaMinima": 6,
+   "discursiva": true,
+   "grupos": [
+    {
+     "id": "gerais",
+     "nome": "Conhecimentos gerais",
+     "quantidade": 20,
+     "peso": 1,
+     "cotas": {
+      "portugues": 0.5
+     }
+    },
+    {
+     "id": "especificos",
+     "nome": "Conhecimentos específicos",
+     "quantidade": 30,
+     "peso": 2
+    }
+   ],
+   "observacao": "Edital 01/2025. A prova real inclui um estudo de caso de até 20 linhas, com mínimo 6, dentro das 4 horas. Só múltipla escolha. Metade das gerais é de Português por escolha deste app."
+  }
+ ],
+ "concursos": [
+  {
+   "id": "trt12",
+   "orgao": "TRT-12 (SC)",
+   "situacao": "sem edital novo",
+   "resumo": "Último edital para TI: 001/2023, banca FCC. Um guia de concursos indica validade até 09/04/2028 e não indica novo concurso previsto.",
+   "revisao": "nao-revisada",
+   "fontes": [
+    {
+     "titulo": "Edital 001/2023 (cópia em site de cursinho)",
+     "url": "https://cdn.direcaoconcursos.com.br/uploads/2023/07/editaltrt12.pdf",
+     "consultadoEm": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "trt9",
+   "orgao": "TRT-9 (PR)",
+   "situacao": "comissão formada, segundo a imprensa",
+   "resumo": "Um blog de concursos informa comissão organizadora formada para novo edital de servidores, esperado para 2027. O edital anterior é de 2022.",
+   "revisao": "nao-revisada",
+   "fontes": [
+    {
+     "titulo": "CEISC",
+     "url": "https://ceisc.com.br/blog/post/concurso-trt-9-formada-comissao-organizadora-para-novo-edital-de-servidores",
+     "consultadoEm": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "trf4",
+   "orgao": "TRF4",
+   "situacao": "sem data para o próximo",
+   "resumo": "Há o Edital 01/2025, com o cargo de Análise de Sistemas de Informação. Não encontrei resultado, validade nem previsão confirmada do próximo.",
+   "revisao": "nao-revisada",
+   "fontes": [
+    {
+     "titulo": "Edital 01/2025",
+     "url": "https://www.trf4.jus.br/trf4/upload/editor/2025/apb17_sei_7735144_edital_de_concurso_publico_para_servidores_1--1-.pdf",
+     "consultadoEm": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "trt4",
+   "orgao": "TRT-4 (RS), fora da sua lista",
+   "situacao": "prova marcada, segundo a imprensa",
+   "resumo": "Tem cargo de TI (cadastro de reserva, FCC). Inscrições encerradas; útil como prova recente da FCC para treinar depois.",
+   "revisao": "nao-revisada",
+   "datas": [
+    {
+     "nome": "Prova objetiva",
+     "data": "2027-01-31"
+    }
+   ],
+   "fontes": [
+    {
+     "titulo": "Gran Cursos",
+     "url": "https://blog.grancursosonline.com.br/concurso-trt-rs/",
+     "consultadoEm": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "mpsc",
+   "orgao": "MPSC",
+   "situacao": "em preparação, sem edital",
+   "resumo": "Lei de 2025 criou cargos de Analista em TI; há relato de comissão formada. Sem banca nem datas.",
+   "revisao": "nao-revisada",
+   "fontes": [
+    {
+     "titulo": "Questão de Tempo",
+     "url": "https://www.questaodetempo.com/blog/concurso-mpsc-analista-ti",
+     "consultadoEm": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "tre",
+   "orgao": "TRE-SC e TRE-PR",
+   "situacao": "sem edital",
+   "resumo": "Os últimos concursos aparecem como homologados, com validade até julho de 2027.",
+   "revisao": "nao-revisada",
+   "fontes": [
+    {
+     "titulo": "Estratégia Concursos, panorama dos TREs",
+     "url": "https://www.estrategiaconcursos.com.br/blog/concursos-tre/",
+     "consultadoEm": "2026-12-30"
+    }
+   ]
+  }
+ ],
+ "planoPadrao": [
+  [
+   "ingles-tecnico"
+  ],
+  [
+   "portugues",
+   "banco-de-dados",
+   "sistemas-operacionais"
+  ],
+  [
+   "programacao",
+   "raciocinio-logico"
+  ],
+  [
+   "eng-software",
+   "legislacao-servidor",
+   "cidadania"
+  ],
+  [
+   "redes",
+   "seguranca"
+  ],
+  [
+   "portugues",
+   "web-apis",
+   "ciencia-dados-ia"
+  ],
+  [
+   "governanca",
+   "devops-nuvem"
+  ]
+ ]
+}
